@@ -1,0 +1,40 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Goal Tracker"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "status-heading",
+        "action-alert"
+      ]
+    },
+    "status-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "NO_GOALS",
+        "level": "h2"
+      }
+    },
+    "action-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "Add a '## Goals' section to memory/MEMORY.md"
+      }
+    }
+  }
+}
