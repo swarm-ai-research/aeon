@@ -1,6 +1,6 @@
-*PR Review — 2026-11-25 (merge-gate re-run)*
-Scope: swarm-ai-research/swarm · Reviewed 8 (bot-skipped 4).
-Distribution: **7 APPROVE / 1 REQUEST_CHANGES / 0 BLOCK**.
-- #650 APPROVE 4/5 · #649 APPROVE 5/5 docs · #648 APPROVE 4/5 bugfix · #647 APPROVE 5/5 docs · #646 APPROVE 4/5 · #645 APPROVE 4/5 · #518 APPROVE 4/5 (⚠ Payout-wallet nudge from first-time contrib go165)
-- **#517 REQUEST_CHANGES 2/5** — zero CI ran on head SHA, eager swarm.replay.diff import risks consumers, no e2e for `python -m swarm diff` CLI, unrelated `cast(int, _run_autoresearch)` scope-creep.
-Day-67+ aeon-app write-block on swarm: verdicts logged only; posting still 403s.
+*PR Review — 2026-11-28*
+Reviewed 1, skipped 2 (dup-SHA: 2). Queue shrunk 12→3 since 11-26 (bulk-merge).
+- swarm-ai-research/swarm#664: APPROVE 5/5 — new takeover of #517 by rsavitt, 24/24 CI green, all prior-review regressions fixed on-diff. **34-day non-bot freeze ends.**
+- swarm-ai-research/swarm#518: APPROVE 4/5 carry (dup-SHA; human-nudge: external 'Payout wallet' body)
+- swarm-ai-research/swarm#517: REQUEST_CHANGES carry (dup-SHA) — superseded by #664, recommend close
+Post status: #664 403 (aeon-app write-block Day-68+); #518/#517 not attempted.

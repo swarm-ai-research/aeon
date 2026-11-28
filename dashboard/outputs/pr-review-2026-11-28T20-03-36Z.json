@@ -1,0 +1,193 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review — 2026-11-28"
+      },
+      "children": [
+        "summary-text",
+        "queue-stats",
+        "separator-1",
+        "prs-section",
+        "separator-2",
+        "post-status"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Reviewed 1, skipped 2 (dup-SHA: 2). Queue shrunk 12→3 since 11-26 (bulk-merge).",
+        "variant": "body"
+      }
+    },
+    "queue-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-reviewed",
+        "stat-skipped",
+        "stat-queue"
+      ]
+    },
+    "stat-reviewed": {
+      "type": "Stat",
+      "props": {
+        "label": "Reviewed",
+        "value": "1"
+      }
+    },
+    "stat-skipped": {
+      "type": "Stat",
+      "props": {
+        "label": "Skipped",
+        "value": "2"
+      }
+    },
+    "stat-queue": {
+      "type": "Stat",
+      "props": {
+        "label": "Queue",
+        "value": "3",
+        "delta": "−9",
+        "trend": "down"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "prs-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr-664-container",
+        "pr-518-container",
+        "pr-517-container"
+      ]
+    },
+    "pr-664-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-664-link",
+        "pr-664-status",
+        "pr-664-desc"
+      ]
+    },
+    "pr-664-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#664",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/664"
+      }
+    },
+    "pr-664-status": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE 5/5",
+        "variant": "default"
+      }
+    },
+    "pr-664-desc": {
+      "type": "Text",
+      "props": {
+        "text": "New takeover of #517 by rsavitt, 24/24 CI green, all prior-review regressions fixed on-diff. 34-day non-bot freeze ends.",
+        "variant": "caption"
+      }
+    },
+    "pr-518-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-518-link",
+        "pr-518-status",
+        "pr-518-desc"
+      ]
+    },
+    "pr-518-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#518",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/518"
+      }
+    },
+    "pr-518-status": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE 4/5 carry",
+        "variant": "default"
+      }
+    },
+    "pr-518-desc": {
+      "type": "Text",
+      "props": {
+        "text": "dup-SHA; human-nudge: external 'Payout wallet' body",
+        "variant": "caption"
+      }
+    },
+    "pr-517-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-517-link",
+        "pr-517-status",
+        "pr-517-desc"
+      ]
+    },
+    "pr-517-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#517",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/517"
+      }
+    },
+    "pr-517-status": {
+      "type": "Badge",
+      "props": {
+        "text": "REQUEST_CHANGES carry",
+        "variant": "outline"
+      }
+    },
+    "pr-517-desc": {
+      "type": "Text",
+      "props": {
+        "text": "dup-SHA — superseded by #664, recommend close",
+        "variant": "caption"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "post-status": {
+      "type": "Alert",
+      "props": {
+        "title": "Post Status",
+        "message": "#664 403 (aeon-app write-block Day-68+); #518/#517 not attempted.",
+        "type": "warning"
+      }
+    }
+  }
+}
