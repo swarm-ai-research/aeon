@@ -1,0 +1,87 @@
+{
+  "root": "card-reflect",
+  "state": {},
+  "elements": {
+    "card-reflect": {
+      "type": "Card",
+      "props": {
+        "title": "Memory Consolidated",
+        "description": "2026-11-28"
+      },
+      "children": [
+        "metrics",
+        "separator-main",
+        "details"
+      ]
+    },
+    "metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "metric-label",
+        "metric-value"
+      ]
+    },
+    "metric-label": {
+      "type": "Text",
+      "props": {
+        "text": "Changes:",
+        "variant": "muted"
+      }
+    },
+    "metric-value": {
+      "type": "Badge",
+      "props": {
+        "text": "+3n / +13e",
+        "variant": "outline"
+      }
+    },
+    "separator-main": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "details-intro",
+        "atomic-1",
+        "atomic-2",
+        "atomic-3"
+      ]
+    },
+    "details-intro": {
+      "type": "Text",
+      "props": {
+        "text": "3 new atomics:",
+        "variant": "lead"
+      }
+    },
+    "atomic-1": {
+      "type": "Text",
+      "props": {
+        "text": "ISS-006 n=4 fleet-wide silent day landed 11-27 on exact 5d periodic"
+      }
+    },
+    "atomic-2": {
+      "type": "Text",
+      "props": {
+        "text": "list-price pause extends to 3 scheduled increases Nov 30 → Dec 1"
+      }
+    },
+    "atomic-3": {
+      "type": "Text",
+      "props": {
+        "text": "pr-tracker tuple role-swap-within-identical-composition at n=1"
+      }
+    }
+  }
+}
