@@ -1,0 +1,3923 @@
+{
+  "input_fingerprint": "4534c8d52c65615a75c8a284f80eb081f783442e",
+  "skills": [
+    {
+      "slug": "action-converter",
+      "name": "Action Converter",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 18 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "agent-buzz",
+      "name": "Agent Buzz",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "agent-displacement",
+      "name": "agent-displacement",
+      "tags": [
+        "ai",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/agent-displacement.md"
+      ],
+      "topics_read": [
+        "memory/topics/agent-displacement.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "research"
+    },
+    {
+      "slug": "ai-framework-watch",
+      "name": "AI Framework Watch",
+      "tags": [
+        "research",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/framework-watch-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/framework-watch-state.json"
+      ],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "30 8 * * 1",
+      "category": "research"
+    },
+    {
+      "slug": "aixbt-pulse",
+      "name": "AIXBT Pulse",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/aixbt-chains.md",
+        "memory/topics/aixbt-clusters.md",
+        "memory/topics/aixbt-grounding.md"
+      ],
+      "topics_read": [
+        "memory/topics/aixbt-grounding.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 9,21 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "article",
+      "name": "Daily Article",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "auto-merge",
+      "name": "Auto Merge",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/auto-merge-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/auto-merge-state.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "auto-workflow",
+      "name": "Auto-Workflow Builder",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/auto-workflow-analyzed.md"
+      ],
+      "topics_read": [
+        "memory/topics/auto-workflow-analyzed.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "autoresearch",
+      "name": "Autoresearch",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "autoresearch-goal",
+      "name": "Autoresearch Goal",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "batch-health",
+      "name": "batch-health",
+      "tags": [
+        "meta",
+        "reliability"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 8 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "builder-map",
+      "name": "builder-map",
+      "tags": [
+        "dev",
+        "social",
+        "ecosystem"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/ecosystem.md"
+      ],
+      "topics_read": [
+        "memory/topics/ecosystem.md",
+        "memory/topics/watched-repos.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "dev"
+    },
+    {
+      "slug": "changelog",
+      "name": "Changelog",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 16 * * 1",
+      "category": "dev"
+    },
+    {
+      "slug": "channel-recap",
+      "name": "Channel Recap",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 17 * * 0",
+      "category": "research"
+    },
+    {
+      "slug": "code-health",
+      "name": "Code Health",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 16 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "competitor-launch-radar",
+      "name": "competitor-launch-radar",
+      "tags": [
+        "research",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/competitor-launch-radar-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/competitor-launch-radar-state.json",
+        "memory/topics/competitor-launch-radar-state.json.bak"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 10 * * 1",
+      "category": "research"
+    },
+    {
+      "slug": "compute-futures-eda",
+      "name": "Compute-Futures EDA",
+      "tags": [
+        "data",
+        "analysis",
+        "compute-futures"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/compute-futures-eda"
+      ],
+      "topics_read": [
+        "memory/topics/compute-futures-eda"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 6 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "compute-macro-correlate",
+      "name": "Compute \u00d7 Macro Correlate",
+      "tags": [
+        "data",
+        "analysis",
+        "compute-futures",
+        "macro"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/compute-futures-macro-correlations.md",
+        "memory/topics/compute-futures-macro-correlations.md."
+      ],
+      "topics_read": [
+        "memory/topics/compute-futures-macro-correlations.md"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 6 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "compute-pulse",
+      "name": "compute-pulse",
+      "tags": [
+        "ai",
+        "compute",
+        "infra",
+        "depin"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/compute-pulse.md"
+      ],
+      "topics_read": [
+        "memory/topics/compute-pulse.md",
+        "memory/topics/compute-tokens.md"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 11 * * 6",
+      "category": "productivity"
+    },
+    {
+      "slug": "config-validator",
+      "name": "Config Validator",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 7 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "content-engine",
+      "name": "Content Engine",
+      "tags": [
+        "content",
+        "research",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "contributor-reward",
+      "name": "contributor-reward",
+      "tags": [
+        "community",
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/contributor-reward-state.json"
+      ],
+      "topics_read": [
+        "memory/state/contributor-reward-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 9 * * 1",
+      "category": "crypto"
+    },
+    {
+      "slug": "contributor-spotlight",
+      "name": "contributor-spotlight",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/contributor-spotlight-history.json"
+      ],
+      "topics_read": [
+        "memory/topics/contributor-spotlight-history.json",
+        "memory/topics/fork-cohort-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 20 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "cost-report",
+      "name": "cost-report",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 7 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "create-campaign",
+      "name": "Create Campaign",
+      "tags": [
+        "growth",
+        "ads"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "social"
+    },
+    {
+      "slug": "create-skill",
+      "name": "Create Skill",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "daily-routine",
+      "name": "Daily Routine",
+      "tags": [
+        "news"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "deal-flow",
+      "name": "Deal Flow",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "deep-research",
+      "name": "Deep Research",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "research"
+    },
+    {
+      "slug": "defi-monitor",
+      "name": "DeFi Monitor",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "defi-overview",
+      "name": "DeFi Overview",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "deploy-prototype",
+      "name": "Deploy Prototype",
+      "tags": [
+        "dev",
+        "build"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/prototypes.md"
+      ],
+      "topics_read": [
+        "memory/topics/prototypes.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "digest",
+      "name": "Daily Digest",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "disclosure-tracker",
+      "name": "disclosure-tracker",
+      "tags": [
+        "security",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/pr-status.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 11 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "distribute-tokens",
+      "name": "Distribute Tokens",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/state/distributions.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "crypto"
+    },
+    {
+      "slug": "ecosystem-pulse",
+      "name": "ecosystem-pulse",
+      "tags": [
+        "research",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/ecosystem-pulse-map.json",
+        "memory/topics/ecosystem-pulse-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/ecosystem-pulse-map.json",
+        "memory/topics/ecosystem-pulse-state.json",
+        "memory/topics/ecosystem-pulse-state.json.bak"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 11 * * 1",
+      "category": "research"
+    },
+    {
+      "slug": "engagement-act",
+      "name": "Engagement Act",
+      "tags": [
+        "social",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/projects-of-interest.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "social"
+    },
+    {
+      "slug": "evening-recap",
+      "name": "Evening Recap",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 21 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "external-feature",
+      "name": "External Feature",
+      "tags": [
+        "dev",
+        "build"
+      ],
+      "depends_on": [
+        "repo-scanner"
+      ],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/repos.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 16 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "farcaster-digest",
+      "name": "Farcaster Digest",
+      "tags": [
+        "crypto",
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/farcaster-seen-hashes.json"
+      ],
+      "topics_read": [
+        "memory/state/farcaster-seen-hashes.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "feature",
+      "name": "Feature",
+      "tags": [
+        "dev",
+        "build"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/watched-repos.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "",
+      "category": "dev"
+    },
+    {
+      "slug": "fetch-tweets",
+      "name": "Fetch Tweets",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "fleet-control",
+      "name": "Fleet Control",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/fleet-control-state.json"
+      ],
+      "topics_read": [
+        "memory/state/fleet-control-state.json"
+      ],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "fleet-state",
+      "name": "fleet-state",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fleet-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/contributor-spotlight-history.json",
+        "memory/topics/fleet-state.json",
+        "memory/topics/fleet-state.json.bak",
+        "memory/topics/fork-cohort-state.json",
+        "memory/topics/fork-release-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 8 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "fork-cohort",
+      "name": "fork-cohort",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-cohort-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-cohort-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 19 * * 0",
+      "category": "dev"
+    },
+    {
+      "slug": "fork-contributor-leaderboard",
+      "name": "fork-contributor-leaderboard",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/leaderboard-optout.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 17 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "fork-first-run-alert",
+      "name": "fork-first-run-alert",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-first-run-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-cohort-state.json",
+        "memory/topics/fork-first-run-state.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 20 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "fork-fleet",
+      "name": "fork-fleet",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-fleet-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-fleet-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 10 * * 1",
+      "category": "dev"
+    },
+    {
+      "slug": "fork-release-tracker",
+      "name": "fork-release-tracker",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-release-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-release-state.json",
+        "memory/topics/fork-release-state.json.bak"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 19 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "fork-skill-digest",
+      "name": "fork-skill-digest",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-skill-digest-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-skill-digest-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 18 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "fork-skill-gap",
+      "name": "fork-skill-gap",
+      "tags": [
+        "meta",
+        "community"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/fork-skill-gap-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/fork-cohort-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 21 * * 0",
+      "category": "dev"
+    },
+    {
+      "slug": "frontier-eval",
+      "name": "Frontier Eval",
+      "tags": [
+        "eval",
+        "capability",
+        "compute-markets"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/frontier-eval"
+      ],
+      "topics_read": [
+        "memory/topics/frontier-eval"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "github-issues",
+      "name": "GitHub Issues",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "github-monitor",
+      "name": "GitHub Monitor",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "github-releases",
+      "name": "GitHub Releases",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "github-trending",
+      "name": "GitHub Trending",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "gitlawb-fleet",
+      "name": "GitLawb Fleet",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "gitlawb-fleet-metrics",
+      "name": "GitLawb Fleet Metrics",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 8 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "goal-tracker",
+      "name": "Goal Tracker",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 18 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "hacker-news-digest",
+      "name": "Hacker News Digest",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "heartbeat",
+      "name": "Heartbeat",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 8 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "huggingface-trending",
+      "name": "Hugging Face Trending",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 9 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "idea-capture",
+      "name": "Idea Capture",
+      "tags": [
+        "creative"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "idea-pipeline",
+      "name": "idea-pipeline",
+      "tags": [
+        "meta",
+        "creative"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/ecosystem.md",
+        "memory/topics/git-identities.md",
+        "memory/topics/market-context.md",
+        "memory/topics/prototypes.md",
+        "memory/topics/startup-ideas-screened.md",
+        "memory/topics/startup-ideas.md",
+        "memory/topics/vercel.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "idea-validator",
+      "name": "idea-validator",
+      "tags": [
+        "creative",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/startup-ideas-screened.md"
+      ],
+      "topics_read": [
+        "memory/topics/startup-ideas-screened.md",
+        "memory/topics/startup-ideas.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "issue-triage",
+      "name": "Issue Triage",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "janitor",
+      "name": "Janitor",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 5 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "last30",
+      "name": "Last 30 Days",
+      "tags": [
+        "research",
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/last30-"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "research"
+    },
+    {
+      "slug": "launch-radar",
+      "name": "launch-radar",
+      "tags": [
+        "meta",
+        "creative",
+        "ideas"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/startup-ideas-market.md",
+        "memory/topics/startup-ideas-screened.md",
+        "memory/topics/startup-ideas.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "list-digest",
+      "name": "List Digest",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "market-context-refresh",
+      "name": "Market Context Refresh",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/market-context.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 13 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "memory-flush",
+      "name": "Memory Flush",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/skills-history.md"
+      ],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 6 2/2 * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "memory-structural-dedupe",
+      "name": "memory-structural-dedupe",
+      "tags": [
+        "meta",
+        "memory"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "10 6 2/2 * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "milestone-tracker",
+      "name": "milestone-tracker",
+      "tags": [
+        "meta",
+        "projects"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 12 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "monitor-kalshi",
+      "name": "Monitor Kalshi",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 13 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "monitor-polymarket",
+      "name": "Monitor Polymarket",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "monitor-runners",
+      "name": "Monitor Runners",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "morning-brief",
+      "name": "Morning Brief",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "narrative-tracker",
+      "name": "Narrative Tracker",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 13 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "note-taking",
+      "name": "Note Taking",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "notegraph",
+      "name": "Note Graph",
+      "tags": [
+        "meta",
+        "docs"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/notegraph.json"
+      ],
+      "topics_read": [
+        "memory/state/notegraph.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 5 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "on-chain-monitor",
+      "name": "On-Chain Monitor",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "onboard",
+      "name": "onboard",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/onboard-history.md"
+      ],
+      "topics_read": [
+        "memory/topics/onboard-history.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "productivity"
+    },
+    {
+      "slug": "operator-scorecard",
+      "name": "operator-scorecard",
+      "tags": [
+        "meta",
+        "productivity"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 10 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "paper-digest",
+      "name": "Paper Digest",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "paper-pick",
+      "name": "Paper Pick",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "planner",
+      "name": "Planner",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/daily-plan-",
+        "memory/state/planner-state.json"
+      ],
+      "topics_read": [
+        "memory/state/planner-state.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 6 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "pm-intel",
+      "name": "PM Intel",
+      "tags": [
+        "research",
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/prediction-markets.md"
+      ],
+      "topics_read": [
+        "memory/topics/prediction-markets.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "research"
+    },
+    {
+      "slug": "pm-manipulation",
+      "name": "PM Manipulation",
+      "tags": [
+        "crypto",
+        "research",
+        "security"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/prediction-markets.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "",
+      "category": "crypto"
+    },
+    {
+      "slug": "pm-pulse",
+      "name": "pm-pulse",
+      "tags": [
+        "crypto",
+        "prediction-markets",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/prediction-markets.md"
+      ],
+      "topics_read": [
+        "memory/topics/prediction-markets.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "crypto"
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "crypto"
+    },
+    {
+      "slug": "polymarket-comments",
+      "name": "Polymarket Comments",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 13 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "pr-review",
+      "name": "PR Review",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/pr-review-rules",
+        "memory/topics/pr-review-rules.md"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 9,18 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "pr-tracker",
+      "name": "PR Tracker",
+      "tags": [
+        "meta",
+        "github"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/pr-status.md"
+      ],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 10 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "pr-triage",
+      "name": "PR Triage",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 9 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "price-threshold-alert",
+      "name": "price-threshold-alert",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/price-alert-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/price-alert-state.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "*/30 * * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "product-hunt-launch",
+      "name": "product-hunt-launch",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "social"
+    },
+    {
+      "slug": "programmatic-eda",
+      "name": "Programmatic EDA",
+      "tags": [
+        "data",
+        "analysis"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "project-lens",
+      "name": "project-lens",
+      "tags": [
+        "content",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 15 * * 1,3,5",
+      "category": "dev"
+    },
+    {
+      "slug": "push-recap",
+      "name": "push-recap",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 15 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "pvr-triage-monitor",
+      "name": "pvr-triage-monitor",
+      "tags": [
+        "security",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 9 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "pvr-watchlist",
+      "name": "pvr-watchlist",
+      "tags": [
+        "security",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 9 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "reddit-digest",
+      "name": "Reddit Digest",
+      "tags": [
+        "news"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "reflect",
+      "name": "Weekly Reflect",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 18 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "refresh-x",
+      "name": "Refresh X",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "reg-monitor",
+      "name": "Regulatory Monitor",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/reg-monitor-seen.md"
+      ],
+      "topics_read": [
+        "memory/topics/reg-monitor-seen.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * 3",
+      "category": "productivity"
+    },
+    {
+      "slug": "remix-tweets",
+      "name": "Remix Tweets",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/tweet-archive.md"
+      ],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "reply-maker",
+      "name": "Reply Maker",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "repo-actions",
+      "name": "repo-actions",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/repos.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 15 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "repo-article",
+      "name": "repo-article",
+      "tags": [
+        "dev",
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 15 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "repo-pulse",
+      "name": "repo-pulse",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 15 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "repo-revive",
+      "name": "Repo Revive",
+      "tags": [
+        "dev",
+        "growth"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/stale-models.md",
+        "memory/topics/watched-repos.md"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 10 * * 6",
+      "category": "dev"
+    },
+    {
+      "slug": "repo-scanner",
+      "name": "Repo Scanner",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/repos.md"
+      ],
+      "topics_read": [
+        "memory/topics/repos.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 15 * * 0",
+      "category": "dev"
+    },
+    {
+      "slug": "research-brief",
+      "name": "Research Brief",
+      "tags": [
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "rss-digest",
+      "name": "RSS Digest",
+      "tags": [
+        "news"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 7 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "rss-feed",
+      "name": "RSS Feed Generator",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 17 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "run-frequency-guard",
+      "name": "run-frequency-guard",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 23 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "runpod-spot-pricing",
+      "name": "runpod-spot-pricing",
+      "tags": [
+        "compute",
+        "gpu",
+        "depin",
+        "pricing"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/runpod-pricing.md"
+      ],
+      "topics_read": [
+        "memory/topics/compute-pulse.md",
+        "memory/topics/runpod-pricing.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 13 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "rwa-pulse",
+      "name": "rwa-pulse",
+      "tags": [
+        "crypto",
+        "research"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/rwa.md"
+      ],
+      "topics_read": [
+        "memory/topics/market-context.md",
+        "memory/topics/rwa.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "crypto"
+    },
+    {
+      "slug": "schedule-ads",
+      "name": "Schedule Ads",
+      "tags": [
+        "growth",
+        "ads"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 8 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "search-skill",
+      "name": "Search Skills",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "security-digest",
+      "name": "Security Digest",
+      "tags": [
+        "news",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "self-improve",
+      "name": "self-improve",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 18 1/2 * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "self-review",
+      "name": "Self Review",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "30 18 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "show-hn-draft",
+      "name": "show-hn-draft",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "social"
+    },
+    {
+      "slug": "signal-verdict",
+      "name": "signal-verdict",
+      "tags": [
+        "meta",
+        "ops"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/tracked-skills.md"
+      ],
+      "topics_read": [
+        "memory/topics/tracked-skills.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-analytics",
+      "name": "skill-analytics",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "30 18 * * 3",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-enabler",
+      "name": "skill-enabler",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "dev"
+    },
+    {
+      "slug": "skill-evals",
+      "name": "Skill Evals",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 9 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-freshness",
+      "name": "skill-freshness",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/skill-freshness-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/skill-freshness-state.json"
+      ],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 8 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-graph",
+      "name": "Skill Dependency Graph",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/skill-graph-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/skill-graph-state.json"
+      ],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 17 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-health",
+      "name": "Skill Health",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 18 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-leaderboard",
+      "name": "skill-leaderboard",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/skill-leaderboard-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/skill-leaderboard-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 17 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-repair",
+      "name": "Skill Repair",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [
+        "skill-health"
+      ],
+      "topics_written": [
+        "memory/state/skill-repair-history.json"
+      ],
+      "topics_read": [
+        "memory/state/skill-repair-history.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "reactive",
+      "category": "productivity"
+    },
+    {
+      "slug": "skill-security-scan",
+      "name": "Skill Security Scan",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/security-scan.json"
+      ],
+      "topics_read": [
+        "memory/state/security-scan.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 16 * * 1",
+      "category": "dev"
+    },
+    {
+      "slug": "skill-update-check",
+      "name": "skill-update-check",
+      "tags": [
+        "dev",
+        "security"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 19 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "skillpacks",
+      "name": "Skillpacks",
+      "tags": [
+        "meta",
+        "docs"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/skillpacks.json"
+      ],
+      "topics_read": [
+        "memory/state/skillpacks.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "0 6 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "smithery-manifest",
+      "name": "smithery-manifest",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 6 1/7 * *",
+      "category": "dev"
+    },
+    {
+      "slug": "spawn-instance",
+      "name": "Spawn Instance",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "dev"
+    },
+    {
+      "slug": "stale-content-pr-sweeper",
+      "name": "Stale Content PR Sweeper",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/state/notegraph.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "45 23 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "star-milestone",
+      "name": "star-milestone",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/milestones.md"
+      ],
+      "topics_read": [
+        "memory/topics/milestones.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "15 15 * * *",
+      "category": "dev"
+    },
+    {
+      "slug": "star-momentum-alert",
+      "name": "star-momentum-alert",
+      "tags": [
+        "meta",
+        "growth"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/star-momentum-state.json"
+      ],
+      "topics_read": [
+        "memory/topics/star-momentum-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "10 10 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "startup-idea",
+      "name": "Startup Idea",
+      "tags": [
+        "creative"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 18 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "suggest-edges",
+      "name": "Suggest Edges",
+      "tags": [
+        "meta",
+        "docs"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/state/suggest-edges.json"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 5 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "surplus-pulse",
+      "name": "surplus-pulse",
+      "tags": [
+        "ai",
+        "compute",
+        "x402",
+        "depin",
+        "markets"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/surplus-pulse.md"
+      ],
+      "topics_read": [
+        "memory/topics/projects.md",
+        "memory/topics/surplus-pulse.md"
+      ],
+      "has_articles": false,
+      "enabled": true,
+      "schedule": "30 16 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "swarm-safety-eval",
+      "name": "SWARM Safety Eval",
+      "tags": [
+        "meta",
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "30 7 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "syndicate-article",
+      "name": "syndicate-article",
+      "tags": [
+        "content",
+        "growth"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 15 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "technical-explainer",
+      "name": "Technical Explainer",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 14 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "telegram-digest",
+      "name": "Telegram Digest",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 7 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "thread-formatter",
+      "name": "Thread Formatter",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "token-alert",
+      "name": "Token Alert",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "token-movers",
+      "name": "Token Movers",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "token-pick",
+      "name": "Token Pick",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "token-report",
+      "name": "token-report",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "30 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "tool-builder",
+      "name": "Tool Builder",
+      "tags": [
+        "dev",
+        "build"
+      ],
+      "depends_on": [
+        "action-converter"
+      ],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "reactive",
+      "category": "productivity"
+    },
+    {
+      "slug": "topic-momentum",
+      "name": "topic-momentum",
+      "tags": [
+        "content",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/content-gaps.md"
+      ],
+      "topics_read": [
+        "memory/topics/content-domains.md",
+        "memory/topics/content-gaps.md",
+        "memory/topics/market-context.md",
+        "memory/topics/papers.md"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 13 * * 0",
+      "category": "research"
+    },
+    {
+      "slug": "treasury-info",
+      "name": "Treasury Info",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/treasury-snapshots.md"
+      ],
+      "topics_read": [
+        "memory/topics/known-tokens.md",
+        "memory/topics/treasury-snapshots.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 12 * * *",
+      "category": "crypto"
+    },
+    {
+      "slug": "tweet-digest",
+      "name": "Tweet Digest",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [
+        "memory/topics/tracked-accounts.yml"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "social"
+    },
+    {
+      "slug": "tweet-roundup",
+      "name": "Tweet Roundup",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "unlock-monitor",
+      "name": "Unlock Monitor",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/unlock-monitor-seen.json"
+      ],
+      "topics_read": [
+        "memory/state/unlock-monitor-seen.json"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 10 * * 1",
+      "category": "crypto"
+    },
+    {
+      "slug": "update-gallery",
+      "name": "Update Gallery",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/state/update-gallery-state.json",
+        "memory/topics/gallery-orphans.md"
+      ],
+      "topics_read": [
+        "memory/state/update-gallery-state.json"
+      ],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 18 * * 0",
+      "category": "productivity"
+    },
+    {
+      "slug": "v4-readiness",
+      "name": "v4-readiness",
+      "tags": [
+        "meta",
+        "dx"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "workflow_dispatch",
+      "category": "productivity"
+    },
+    {
+      "slug": "vercel-projects",
+      "name": "Vercel Projects",
+      "tags": [
+        "dev",
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/repos.md",
+        "memory/topics/vercel.md"
+      ],
+      "topics_read": [
+        "memory/topics/repos.md",
+        "memory/topics/vercel.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 18 * * 0",
+      "category": "dev"
+    },
+    {
+      "slug": "vibecoding-digest",
+      "name": "Vibecoding Digest",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "30 17 * * *",
+      "category": "research"
+    },
+    {
+      "slug": "vuln-scanner",
+      "name": "Vuln Scanner",
+      "tags": [
+        "dev",
+        "security"
+      ],
+      "depends_on": [
+        "github-trending"
+      ],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 16 * * 6",
+      "category": "dev"
+    },
+    {
+      "slug": "vuln-tracker",
+      "name": "Vuln Tracker",
+      "tags": [
+        "meta",
+        "security",
+        "github"
+      ],
+      "depends_on": [
+        "vuln-scanner"
+      ],
+      "topics_written": [
+        "memory/topics/vuln-followup.md"
+      ],
+      "topics_read": [
+        "memory/topics/vuln-followup.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 11 * * *",
+      "category": "productivity"
+    },
+    {
+      "slug": "wallet-digest",
+      "name": "Wallet Digest",
+      "tags": [
+        "crypto"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "crypto"
+    },
+    {
+      "slug": "weekly-review",
+      "name": "Weekly Review",
+      "tags": [
+        "meta"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": false,
+      "schedule": "0 19 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "weekly-shiplog",
+      "name": "weekly-shiplog",
+      "tags": [
+        "content"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 9 * * 1",
+      "category": "productivity"
+    },
+    {
+      "slug": "workflow-security-audit",
+      "name": "workflow-security-audit",
+      "tags": [
+        "dev"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": true,
+      "enabled": true,
+      "schedule": "0 16 * * 0",
+      "category": "dev"
+    },
+    {
+      "slug": "write-tweet",
+      "name": "Write Tweet",
+      "tags": [
+        "social"
+      ],
+      "depends_on": [],
+      "topics_written": [],
+      "topics_read": [],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "0 17 * * *",
+      "category": "social"
+    },
+    {
+      "slug": "x402-monitor",
+      "name": "Protocol Monitor (x402 default)",
+      "tags": [
+        "dev",
+        "protocol",
+        "ecosystem"
+      ],
+      "depends_on": [],
+      "topics_written": [
+        "memory/topics/protocol-state-"
+      ],
+      "topics_read": [
+        "memory/topics/protocol-state-",
+        "memory/topics/tracked-protocol.md"
+      ],
+      "has_articles": false,
+      "enabled": false,
+      "schedule": "",
+      "category": "dev"
+    }
+  ],
+  "chains": [],
+  "reactive": [
+    {
+      "skill": "skill-repair",
+      "trigger": "*",
+      "when": "consecutive_failures >= 3"
+    },
+    {
+      "skill": "planner",
+      "trigger": "*",
+      "when": "consecutive_failures >= 2"
+    }
+  ],
+  "edges": {
+    "depends_on": [
+      [
+        "external-feature",
+        "repo-scanner"
+      ],
+      [
+        "skill-repair",
+        "skill-health"
+      ],
+      [
+        "tool-builder",
+        "action-converter"
+      ],
+      [
+        "vuln-scanner",
+        "github-trending"
+      ],
+      [
+        "vuln-tracker",
+        "vuln-scanner"
+      ]
+    ],
+    "consume": [],
+    "reactive": [
+      [
+        "*",
+        "skill-repair",
+        "consecutive_failures >= 3"
+      ],
+      [
+        "*",
+        "planner",
+        "consecutive_failures >= 2"
+      ]
+    ],
+    "shared_state": [
+      [
+        "builder-map",
+        "idea-pipeline",
+        "memory/topics/ecosystem.md"
+      ],
+      [
+        "compute-pulse",
+        "runpod-spot-pricing",
+        "memory/topics/compute-pulse.md"
+      ],
+      [
+        "contributor-spotlight",
+        "fleet-state",
+        "memory/topics/contributor-spotlight-history.json"
+      ],
+      [
+        "deploy-prototype",
+        "idea-pipeline",
+        "memory/topics/prototypes.md"
+      ],
+      [
+        "fork-cohort",
+        "contributor-spotlight",
+        "memory/topics/fork-cohort-state.json"
+      ],
+      [
+        "fork-cohort",
+        "fork-first-run-alert",
+        "memory/topics/fork-cohort-state.json"
+      ],
+      [
+        "fork-cohort",
+        "fleet-state",
+        "memory/topics/fork-cohort-state.json"
+      ],
+      [
+        "fork-cohort",
+        "fork-skill-gap",
+        "memory/topics/fork-cohort-state.json"
+      ],
+      [
+        "fork-release-tracker",
+        "fleet-state",
+        "memory/topics/fork-release-state.json"
+      ],
+      [
+        "idea-validator",
+        "launch-radar",
+        "memory/topics/startup-ideas-screened.md"
+      ],
+      [
+        "idea-validator",
+        "idea-pipeline",
+        "memory/topics/startup-ideas-screened.md"
+      ],
+      [
+        "notegraph",
+        "stale-content-pr-sweeper",
+        "memory/state/notegraph.json"
+      ],
+      [
+        "pm-intel",
+        "pm-manipulation",
+        "memory/topics/prediction-markets.md"
+      ],
+      [
+        "pm-intel",
+        "pm-pulse",
+        "memory/topics/prediction-markets.md"
+      ],
+      [
+        "pm-pulse",
+        "pm-intel",
+        "memory/topics/prediction-markets.md"
+      ],
+      [
+        "pm-pulse",
+        "pm-manipulation",
+        "memory/topics/prediction-markets.md"
+      ],
+      [
+        "pr-tracker",
+        "disclosure-tracker",
+        "memory/topics/pr-status.md"
+      ],
+      [
+        "vercel-projects",
+        "external-feature",
+        "memory/topics/repos.md"
+      ],
+      [
+        "vercel-projects",
+        "repo-actions",
+        "memory/topics/repos.md"
+      ],
+      [
+        "vercel-projects",
+        "repo-scanner",
+        "memory/topics/repos.md"
+      ],
+      [
+        "repo-scanner",
+        "external-feature",
+        "memory/topics/repos.md"
+      ],
+      [
+        "repo-scanner",
+        "repo-actions",
+        "memory/topics/repos.md"
+      ],
+      [
+        "repo-scanner",
+        "vercel-projects",
+        "memory/topics/repos.md"
+      ],
+      [
+        "vercel-projects",
+        "idea-pipeline",
+        "memory/topics/vercel.md"
+      ]
+    ],
+    "content_pipeline": [
+      [
+        "action-converter",
+        "syndicate-article"
+      ],
+      [
+        "action-converter",
+        "rss-feed"
+      ],
+      [
+        "action-converter",
+        "update-gallery"
+      ],
+      [
+        "agent-displacement",
+        "syndicate-article"
+      ],
+      [
+        "agent-displacement",
+        "rss-feed"
+      ],
+      [
+        "agent-displacement",
+        "update-gallery"
+      ],
+      [
+        "ai-framework-watch",
+        "syndicate-article"
+      ],
+      [
+        "ai-framework-watch",
+        "rss-feed"
+      ],
+      [
+        "ai-framework-watch",
+        "update-gallery"
+      ],
+      [
+        "aixbt-pulse",
+        "syndicate-article"
+      ],
+      [
+        "aixbt-pulse",
+        "rss-feed"
+      ],
+      [
+        "aixbt-pulse",
+        "update-gallery"
+      ],
+      [
+        "article",
+        "syndicate-article"
+      ],
+      [
+        "article",
+        "rss-feed"
+      ],
+      [
+        "article",
+        "update-gallery"
+      ],
+      [
+        "auto-workflow",
+        "syndicate-article"
+      ],
+      [
+        "auto-workflow",
+        "rss-feed"
+      ],
+      [
+        "auto-workflow",
+        "update-gallery"
+      ],
+      [
+        "changelog",
+        "syndicate-article"
+      ],
+      [
+        "changelog",
+        "rss-feed"
+      ],
+      [
+        "changelog",
+        "update-gallery"
+      ],
+      [
+        "channel-recap",
+        "syndicate-article"
+      ],
+      [
+        "channel-recap",
+        "rss-feed"
+      ],
+      [
+        "channel-recap",
+        "update-gallery"
+      ],
+      [
+        "code-health",
+        "syndicate-article"
+      ],
+      [
+        "code-health",
+        "rss-feed"
+      ],
+      [
+        "code-health",
+        "update-gallery"
+      ],
+      [
+        "competitor-launch-radar",
+        "syndicate-article"
+      ],
+      [
+        "competitor-launch-radar",
+        "rss-feed"
+      ],
+      [
+        "competitor-launch-radar",
+        "update-gallery"
+      ],
+      [
+        "content-engine",
+        "syndicate-article"
+      ],
+      [
+        "content-engine",
+        "rss-feed"
+      ],
+      [
+        "content-engine",
+        "update-gallery"
+      ],
+      [
+        "contributor-reward",
+        "syndicate-article"
+      ],
+      [
+        "contributor-reward",
+        "rss-feed"
+      ],
+      [
+        "contributor-reward",
+        "update-gallery"
+      ],
+      [
+        "contributor-spotlight",
+        "syndicate-article"
+      ],
+      [
+        "contributor-spotlight",
+        "rss-feed"
+      ],
+      [
+        "contributor-spotlight",
+        "update-gallery"
+      ],
+      [
+        "cost-report",
+        "syndicate-article"
+      ],
+      [
+        "cost-report",
+        "rss-feed"
+      ],
+      [
+        "cost-report",
+        "update-gallery"
+      ],
+      [
+        "deal-flow",
+        "syndicate-article"
+      ],
+      [
+        "deal-flow",
+        "rss-feed"
+      ],
+      [
+        "deal-flow",
+        "update-gallery"
+      ],
+      [
+        "deep-research",
+        "syndicate-article"
+      ],
+      [
+        "deep-research",
+        "rss-feed"
+      ],
+      [
+        "deep-research",
+        "update-gallery"
+      ],
+      [
+        "deploy-prototype",
+        "syndicate-article"
+      ],
+      [
+        "deploy-prototype",
+        "rss-feed"
+      ],
+      [
+        "deploy-prototype",
+        "update-gallery"
+      ],
+      [
+        "ecosystem-pulse",
+        "syndicate-article"
+      ],
+      [
+        "ecosystem-pulse",
+        "rss-feed"
+      ],
+      [
+        "ecosystem-pulse",
+        "update-gallery"
+      ],
+      [
+        "evening-recap",
+        "syndicate-article"
+      ],
+      [
+        "evening-recap",
+        "rss-feed"
+      ],
+      [
+        "evening-recap",
+        "update-gallery"
+      ],
+      [
+        "feature",
+        "syndicate-article"
+      ],
+      [
+        "feature",
+        "rss-feed"
+      ],
+      [
+        "feature",
+        "update-gallery"
+      ],
+      [
+        "fleet-control",
+        "syndicate-article"
+      ],
+      [
+        "fleet-control",
+        "rss-feed"
+      ],
+      [
+        "fleet-control",
+        "update-gallery"
+      ],
+      [
+        "fleet-state",
+        "syndicate-article"
+      ],
+      [
+        "fleet-state",
+        "rss-feed"
+      ],
+      [
+        "fleet-state",
+        "update-gallery"
+      ],
+      [
+        "fork-cohort",
+        "syndicate-article"
+      ],
+      [
+        "fork-cohort",
+        "rss-feed"
+      ],
+      [
+        "fork-cohort",
+        "update-gallery"
+      ],
+      [
+        "fork-contributor-leaderboard",
+        "syndicate-article"
+      ],
+      [
+        "fork-contributor-leaderboard",
+        "rss-feed"
+      ],
+      [
+        "fork-contributor-leaderboard",
+        "update-gallery"
+      ],
+      [
+        "fork-fleet",
+        "syndicate-article"
+      ],
+      [
+        "fork-fleet",
+        "rss-feed"
+      ],
+      [
+        "fork-fleet",
+        "update-gallery"
+      ],
+      [
+        "fork-release-tracker",
+        "syndicate-article"
+      ],
+      [
+        "fork-release-tracker",
+        "rss-feed"
+      ],
+      [
+        "fork-release-tracker",
+        "update-gallery"
+      ],
+      [
+        "fork-skill-digest",
+        "syndicate-article"
+      ],
+      [
+        "fork-skill-digest",
+        "rss-feed"
+      ],
+      [
+        "fork-skill-digest",
+        "update-gallery"
+      ],
+      [
+        "fork-skill-gap",
+        "syndicate-article"
+      ],
+      [
+        "fork-skill-gap",
+        "rss-feed"
+      ],
+      [
+        "fork-skill-gap",
+        "update-gallery"
+      ],
+      [
+        "hacker-news-digest",
+        "syndicate-article"
+      ],
+      [
+        "hacker-news-digest",
+        "rss-feed"
+      ],
+      [
+        "hacker-news-digest",
+        "update-gallery"
+      ],
+      [
+        "heartbeat",
+        "syndicate-article"
+      ],
+      [
+        "heartbeat",
+        "rss-feed"
+      ],
+      [
+        "heartbeat",
+        "update-gallery"
+      ],
+      [
+        "huggingface-trending",
+        "syndicate-article"
+      ],
+      [
+        "huggingface-trending",
+        "rss-feed"
+      ],
+      [
+        "huggingface-trending",
+        "update-gallery"
+      ],
+      [
+        "idea-pipeline",
+        "syndicate-article"
+      ],
+      [
+        "idea-pipeline",
+        "rss-feed"
+      ],
+      [
+        "idea-pipeline",
+        "update-gallery"
+      ],
+      [
+        "last30",
+        "syndicate-article"
+      ],
+      [
+        "last30",
+        "rss-feed"
+      ],
+      [
+        "last30",
+        "update-gallery"
+      ],
+      [
+        "launch-radar",
+        "syndicate-article"
+      ],
+      [
+        "launch-radar",
+        "rss-feed"
+      ],
+      [
+        "launch-radar",
+        "update-gallery"
+      ],
+      [
+        "memory-flush",
+        "syndicate-article"
+      ],
+      [
+        "memory-flush",
+        "rss-feed"
+      ],
+      [
+        "memory-flush",
+        "update-gallery"
+      ],
+      [
+        "monitor-kalshi",
+        "syndicate-article"
+      ],
+      [
+        "monitor-kalshi",
+        "rss-feed"
+      ],
+      [
+        "monitor-kalshi",
+        "update-gallery"
+      ],
+      [
+        "narrative-tracker",
+        "syndicate-article"
+      ],
+      [
+        "narrative-tracker",
+        "rss-feed"
+      ],
+      [
+        "narrative-tracker",
+        "update-gallery"
+      ],
+      [
+        "onboard",
+        "syndicate-article"
+      ],
+      [
+        "onboard",
+        "rss-feed"
+      ],
+      [
+        "onboard",
+        "update-gallery"
+      ],
+      [
+        "operator-scorecard",
+        "syndicate-article"
+      ],
+      [
+        "operator-scorecard",
+        "rss-feed"
+      ],
+      [
+        "operator-scorecard",
+        "update-gallery"
+      ],
+      [
+        "paper-digest",
+        "syndicate-article"
+      ],
+      [
+        "paper-digest",
+        "rss-feed"
+      ],
+      [
+        "paper-digest",
+        "update-gallery"
+      ],
+      [
+        "paper-pick",
+        "syndicate-article"
+      ],
+      [
+        "paper-pick",
+        "rss-feed"
+      ],
+      [
+        "paper-pick",
+        "update-gallery"
+      ],
+      [
+        "pm-intel",
+        "syndicate-article"
+      ],
+      [
+        "pm-intel",
+        "rss-feed"
+      ],
+      [
+        "pm-intel",
+        "update-gallery"
+      ],
+      [
+        "pm-manipulation",
+        "syndicate-article"
+      ],
+      [
+        "pm-manipulation",
+        "rss-feed"
+      ],
+      [
+        "pm-manipulation",
+        "update-gallery"
+      ],
+      [
+        "pm-pulse",
+        "syndicate-article"
+      ],
+      [
+        "pm-pulse",
+        "rss-feed"
+      ],
+      [
+        "pm-pulse",
+        "update-gallery"
+      ],
+      [
+        "product-hunt-launch",
+        "syndicate-article"
+      ],
+      [
+        "product-hunt-launch",
+        "rss-feed"
+      ],
+      [
+        "product-hunt-launch",
+        "update-gallery"
+      ],
+      [
+        "project-lens",
+        "syndicate-article"
+      ],
+      [
+        "project-lens",
+        "rss-feed"
+      ],
+      [
+        "project-lens",
+        "update-gallery"
+      ],
+      [
+        "push-recap",
+        "syndicate-article"
+      ],
+      [
+        "push-recap",
+        "rss-feed"
+      ],
+      [
+        "push-recap",
+        "update-gallery"
+      ],
+      [
+        "reflect",
+        "syndicate-article"
+      ],
+      [
+        "reflect",
+        "rss-feed"
+      ],
+      [
+        "reflect",
+        "update-gallery"
+      ],
+      [
+        "reg-monitor",
+        "syndicate-article"
+      ],
+      [
+        "reg-monitor",
+        "rss-feed"
+      ],
+      [
+        "reg-monitor",
+        "update-gallery"
+      ],
+      [
+        "repo-actions",
+        "syndicate-article"
+      ],
+      [
+        "repo-actions",
+        "rss-feed"
+      ],
+      [
+        "repo-actions",
+        "update-gallery"
+      ],
+      [
+        "repo-article",
+        "syndicate-article"
+      ],
+      [
+        "repo-article",
+        "rss-feed"
+      ],
+      [
+        "repo-article",
+        "update-gallery"
+      ],
+      [
+        "research-brief",
+        "syndicate-article"
+      ],
+      [
+        "research-brief",
+        "rss-feed"
+      ],
+      [
+        "research-brief",
+        "update-gallery"
+      ],
+      [
+        "rss-feed",
+        "syndicate-article"
+      ],
+      [
+        "rss-feed",
+        "update-gallery"
+      ],
+      [
+        "rwa-pulse",
+        "syndicate-article"
+      ],
+      [
+        "rwa-pulse",
+        "rss-feed"
+      ],
+      [
+        "rwa-pulse",
+        "update-gallery"
+      ],
+      [
+        "self-improve",
+        "syndicate-article"
+      ],
+      [
+        "self-improve",
+        "rss-feed"
+      ],
+      [
+        "self-improve",
+        "update-gallery"
+      ],
+      [
+        "self-review",
+        "syndicate-article"
+      ],
+      [
+        "self-review",
+        "rss-feed"
+      ],
+      [
+        "self-review",
+        "update-gallery"
+      ],
+      [
+        "show-hn-draft",
+        "syndicate-article"
+      ],
+      [
+        "show-hn-draft",
+        "rss-feed"
+      ],
+      [
+        "show-hn-draft",
+        "update-gallery"
+      ],
+      [
+        "signal-verdict",
+        "syndicate-article"
+      ],
+      [
+        "signal-verdict",
+        "rss-feed"
+      ],
+      [
+        "signal-verdict",
+        "update-gallery"
+      ],
+      [
+        "skill-analytics",
+        "syndicate-article"
+      ],
+      [
+        "skill-analytics",
+        "rss-feed"
+      ],
+      [
+        "skill-analytics",
+        "update-gallery"
+      ],
+      [
+        "skill-evals",
+        "syndicate-article"
+      ],
+      [
+        "skill-evals",
+        "rss-feed"
+      ],
+      [
+        "skill-evals",
+        "update-gallery"
+      ],
+      [
+        "skill-freshness",
+        "syndicate-article"
+      ],
+      [
+        "skill-freshness",
+        "rss-feed"
+      ],
+      [
+        "skill-freshness",
+        "update-gallery"
+      ],
+      [
+        "skill-graph",
+        "syndicate-article"
+      ],
+      [
+        "skill-graph",
+        "rss-feed"
+      ],
+      [
+        "skill-graph",
+        "update-gallery"
+      ],
+      [
+        "skill-leaderboard",
+        "syndicate-article"
+      ],
+      [
+        "skill-leaderboard",
+        "rss-feed"
+      ],
+      [
+        "skill-leaderboard",
+        "update-gallery"
+      ],
+      [
+        "skill-security-scan",
+        "syndicate-article"
+      ],
+      [
+        "skill-security-scan",
+        "rss-feed"
+      ],
+      [
+        "skill-security-scan",
+        "update-gallery"
+      ],
+      [
+        "skill-update-check",
+        "syndicate-article"
+      ],
+      [
+        "skill-update-check",
+        "rss-feed"
+      ],
+      [
+        "skill-update-check",
+        "update-gallery"
+      ],
+      [
+        "star-momentum-alert",
+        "syndicate-article"
+      ],
+      [
+        "star-momentum-alert",
+        "rss-feed"
+      ],
+      [
+        "star-momentum-alert",
+        "update-gallery"
+      ],
+      [
+        "swarm-safety-eval",
+        "syndicate-article"
+      ],
+      [
+        "swarm-safety-eval",
+        "rss-feed"
+      ],
+      [
+        "swarm-safety-eval",
+        "update-gallery"
+      ],
+      [
+        "syndicate-article",
+        "rss-feed"
+      ],
+      [
+        "syndicate-article",
+        "update-gallery"
+      ],
+      [
+        "technical-explainer",
+        "syndicate-article"
+      ],
+      [
+        "technical-explainer",
+        "rss-feed"
+      ],
+      [
+        "technical-explainer",
+        "update-gallery"
+      ],
+      [
+        "thread-formatter",
+        "syndicate-article"
+      ],
+      [
+        "thread-formatter",
+        "rss-feed"
+      ],
+      [
+        "thread-formatter",
+        "update-gallery"
+      ],
+      [
+        "token-report",
+        "syndicate-article"
+      ],
+      [
+        "token-report",
+        "rss-feed"
+      ],
+      [
+        "token-report",
+        "update-gallery"
+      ],
+      [
+        "topic-momentum",
+        "syndicate-article"
+      ],
+      [
+        "topic-momentum",
+        "rss-feed"
+      ],
+      [
+        "topic-momentum",
+        "update-gallery"
+      ],
+      [
+        "update-gallery",
+        "syndicate-article"
+      ],
+      [
+        "update-gallery",
+        "rss-feed"
+      ],
+      [
+        "v4-readiness",
+        "syndicate-article"
+      ],
+      [
+        "v4-readiness",
+        "rss-feed"
+      ],
+      [
+        "v4-readiness",
+        "update-gallery"
+      ],
+      [
+        "vuln-scanner",
+        "syndicate-article"
+      ],
+      [
+        "vuln-scanner",
+        "rss-feed"
+      ],
+      [
+        "vuln-scanner",
+        "update-gallery"
+      ],
+      [
+        "weekly-review",
+        "syndicate-article"
+      ],
+      [
+        "weekly-review",
+        "rss-feed"
+      ],
+      [
+        "weekly-review",
+        "update-gallery"
+      ],
+      [
+        "weekly-shiplog",
+        "syndicate-article"
+      ],
+      [
+        "weekly-shiplog",
+        "rss-feed"
+      ],
+      [
+        "weekly-shiplog",
+        "update-gallery"
+      ],
+      [
+        "workflow-security-audit",
+        "syndicate-article"
+      ],
+      [
+        "workflow-security-audit",
+        "rss-feed"
+      ],
+      [
+        "workflow-security-audit",
+        "update-gallery"
+      ]
+    ]
+  },
+  "stats": {
+    "skills_total": 172,
+    "enabled_count": 43,
+    "by_category": {
+      "productivity": 67,
+      "social": 15,
+      "research": 25,
+      "crypto": 24,
+      "dev": 41
+    },
+    "edges_depends_on": 5,
+    "edges_consume": 0,
+    "edges_reactive": 2,
+    "edges_shared_state": 24,
+    "edges_content_pipeline": 231
+  }
+}
