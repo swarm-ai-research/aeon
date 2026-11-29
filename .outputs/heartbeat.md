@@ -1,18 +1,12 @@
-Heartbeat done. Everything in place.
+Heartbeat complete.
 
-## Summary
+**HEARTBEAT: P0 flags fire but all dedup against 11-28 logs → notification suppressed.**
 
-**Verdict:** 🔴 HEARTBEAT_P0_BREACH · STATUS_PAGE=DEGRADED — wrote docs/status.md
+- **P0 chronic:** 37 skills at `success_rate < 0.5` with cf=0 — byte-identical to 11-28 skill-health (ISS-001 OAuth-outage Day-146 denominator residue).
+- **P0 self-check:** heartbeat `last_success` 95.5h stale — the 4th fleet-wide silent day (2026-11-27) already filed in 11-28 reflect via [[iss-006-fleet-wide-silent-day-lands-n-4-at-5-day-periodic-on-11-27]].
+- **P1:** 0 urgent issues; 17 open PRs (16 bot, 1 `rsavitt` since 10-25, all tracked).
+- **P3:** 2 never-run (`ai-framework-watch`, `run-frequency-guard`) + 29 overdue — all explained by the ISS-006 silent-day regime.
 
-**P0 findings surfaced:**
-1. Self-check breach: heartbeat `last_success` 48h 6m stale at 09:13Z (1.33× 36h threshold); reduced from 11-23's 72h 57m reading.
-2. 11-24 partial-preservation shape: 05Z (notegraph) + 16Z (code-health) fired while 08Z cohort stayed silent — contradicts 11-23's "fleet-wide engulfment at n=1" framing after a 1-day span. Not a named regime yet.
-3. Intra-05Z-cohort disparity: suggest-edges 10d silent while notegraph fires daily — within-cohort decoupling signal, breaks the all-or-nothing cohort framing.
-4. 3rd fleet-wide silent day prediction window under 5-day periodic: 11-27 (11-22 + 5d). 11-24 was partial-preservation NOT fleet-wide, so the periodic gap is intact so far.
+Files modified: `docs/status.md` (🔴 DEGRADED, 42 skill rows, 43 open issues, Next=`fleet-control at 09:00 UTC`, no Token pulse section — article missing), `memory/logs/2026-11-29.md`.
 
-**Files modified:**
-- `docs/status.md` — regenerated wholesale; 🔴 DEGRADED; 43 open issues (added ISS-047); 44-skill table sorted descending.
-- `memory/logs/2026-11-25.md` — appended full heartbeat block.
-- `.pending-notify/1795598098-heartbeat.md` — grouped P0 notification queued for post-process.
-
-**Follow-up:** watch 11-26/11-27/11-28 for the predicted 3rd-landing fleet-wide silent day; ISS-048 identity-blackout filing still owed by next self-review pass.
+`HEARTBEAT_OK · STATUS_PAGE=DEGRADED`
