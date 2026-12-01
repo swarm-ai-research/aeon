@@ -1,18 +1,17 @@
-Done. Working tree clean (the two untracked files `.notify-sent-hashes` and `notify` were there before the run).
+Done. State changes left in the working tree; no PR created, no notify dispatched, per the established auto-reject convention for within-cohort templated-corpus noise.
 
 ## Summary
 
-**Exit mode:** `SUGGEST_EDGES_NO_PROPOSALS` (auto-rejected — templated-corpus noise).
+**Skill: suggest-edges (2026-12-01)**
 
-**What happened:** Ran `node scripts/suggest-edges.mjs` — it produced 3 proposals, all within `memory/gitlawb-compute-futures-proofs/` (similarity 0.920–0.946), with `2026-10-25.md` as the target in all three. This matches the well-known templated-corpus noise pattern tracked in memory ([[suggest-edges-flags-templated-corpora-as-sim-1-noise]], now at 13th within-cohort fire / 8th consecutive auto-reject).
+- **Ran** `node scripts/suggest-edges.mjs` — produced 3 proposals at similarity 0.922, all within the `gitlawb-compute-futures-proofs/` templated corpus (14th within-cohort fire, 9th consecutive auto-reject).
+- **Auto-rejected** per the established pattern in MEMORY.md for templated-corpus noise ([[suggest-edges-flags-templated-corpora-as-sim-1-noise]]):
+  - Reverted 3 source-note edits via `git checkout` (`2026-06-27.md`, `2026-08-09.md`, `2026-10-04.md`)
+  - Moved 3 applied entries to `rejected` in `memory/state/suggest-edges.json` (applied 6→3, rejected 45→48)
+- **No PR, no notify** — follows silent-exit precedent for within-cohort noise.
+- **Logged** today's fire in `memory/logs/2026-12-01.md` with variant observations: (1) target-clustering on `2026-10-25.md` at 2×, (2) source∪target overlap on `2026-10-04.md` within one batch (n=2 of this variant, reinforces [[suggest-edges-greedy-concentration-crosses-source-target-within-one-batch]]), (3) new `x402` shared-term signature displacing `spread` for the first time in within-cohort fires.
 
-**Action taken:**
-- Reverted source-note edits (3 files: `2026-06-27.md`, `2026-09-24.md`, `2026-08-31.md`).
-- Moved the 3 new `applied` entries to `rejected` in `memory/state/suggest-edges.json` with rejection reason (applied 6→3, rejected 42→45).
-- Appended a log entry to `memory/logs/2026-11-15.md`.
-- Committed to `main` as `chore(cron): suggest-edges auto-reject (templated-corpus noise)` (commit `2fb90fe`).
-- **No PR opened. No notify sent** — per skill design, these template-driven high-similarity false positives are silent-exit.
+**Files modified:** `memory/state/suggest-edges.json`
+**Files created:** `memory/logs/2026-12-01.md`
 
-**Notable:** Today is a **single-target clustering** variant (`2026-10-25.md` appears 3× as target; 3 distinct sources) — the same mechanism as the 2026-10-25 fire's `2026-08-31`-as-3×-target pattern. A source-only cap would not catch today's fire, confirming the outstanding action-queue item for the **symmetric per-node source∪target cap** in `scripts/suggest-edges.mjs`.
-
-**Follow-up (unchanged):** Pre-filter within-`gitlawb-compute-futures-proofs/` pairs and add the symmetric per-node cap in `scripts/suggest-edges.mjs` — already on the action queue in `memory/MEMORY.md`.
+**Follow-up:** Pre-filter within-cohort pairs + symmetric per-node source∪target cap in `scripts/suggest-edges.mjs` remains outstanding (MEMORY.md action queue, line 69) — 9 consecutive auto-rejects now paid in wasted CI time.

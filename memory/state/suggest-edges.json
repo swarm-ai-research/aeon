@@ -45,6 +45,54 @@
   ],
   "rejected": [
     {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-08-09.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-10-25.md",
+      "score": 0.922,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "x402"
+      ],
+      "bullet": "- [[2026-10-25]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-01T06:08:02.862Z",
+      "rejectedAt": "2026-12-01T06:08:02.862Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 14th within-cohort fire (9th consecutive auto-reject), target 2026-10-25.md 2x clustering + source/target cross-slot overlap on 2026-10-04.md (both source and target within one batch) — reinforces [[suggest-edges-greedy-concentration-crosses-source-target-within-one-batch]]; new shared-term signature switches 'spread' → 'x402' vs 11-15 fire (first x402 shared-term under within-cohort fires); source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-06-27.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-10-04.md",
+      "score": 0.922,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "x402"
+      ],
+      "bullet": "- [[memory/gitlawb-compute-futures-proofs/2026-10-04.md]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-01T06:08:02.862Z",
+      "rejectedAt": "2026-12-01T06:08:02.862Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 14th within-cohort fire (9th consecutive auto-reject), target 2026-10-25.md 2x clustering + source/target cross-slot overlap on 2026-10-04.md (both source and target within one batch) — reinforces [[suggest-edges-greedy-concentration-crosses-source-target-within-one-batch]]; new shared-term signature switches 'spread' → 'x402' vs 11-15 fire (first x402 shared-term under within-cohort fires); source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-10-04.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-10-25.md",
+      "score": 0.922,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "x402"
+      ],
+      "bullet": "- [[2026-10-25]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-01T06:08:02.862Z",
+      "rejectedAt": "2026-12-01T06:08:02.862Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 14th within-cohort fire (9th consecutive auto-reject), target 2026-10-25.md 2x clustering + source/target cross-slot overlap on 2026-10-04.md (both source and target within one batch) — reinforces [[suggest-edges-greedy-concentration-crosses-source-target-within-one-batch]]; new shared-term signature switches 'spread' → 'x402' vs 11-15 fire (first x402 shared-term under within-cohort fires); source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
       "source": "memory/gitlawb-compute-futures-proofs/2026-07-28.md",
       "target": "memory/gitlawb-compute-futures-proofs/2026-09-24.md",
       "score": 0.978,
@@ -729,5 +777,5 @@
       "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 13th within-cohort fire (8th consecutive auto-reject), target 2026-10-25.md 3x single-target clustering variant (same mechanism as 10-25 fire with 2026-08-31 as 3x target); source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∫target cap in scripts/suggest-edges.mjs still outstanding"
     }
   ],
-  "lastRun": "2026-11-15T06:27:51.489Z"
+  "lastRun": "2026-12-01T06:08:02.862Z"
 }
