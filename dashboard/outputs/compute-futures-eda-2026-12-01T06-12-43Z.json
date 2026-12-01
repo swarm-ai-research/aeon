@@ -1,0 +1,298 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Compute-Futures EDA",
+        "description": "2026-11-18"
+      },
+      "children": [
+        "stats-row",
+        "sep-1",
+        "findings-grid",
+        "sep-2",
+        "report-section"
+      ]
+    },
+    "stats-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-rows",
+        "stat-modes"
+      ]
+    },
+    "stat-rows": {
+      "type": "Stat",
+      "props": {
+        "label": "Total Rows",
+        "value": "144"
+      }
+    },
+    "stat-modes": {
+      "type": "Stat",
+      "props": {
+        "label": "Modes",
+        "value": "4"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "findings-grid": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "finding-basket",
+        "finding-ceiling",
+        "finding-spread",
+        "finding-realizedabs",
+        "finding-conservation",
+        "finding-retail",
+        "finding-pairs"
+      ]
+    },
+    "finding-basket": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-basket",
+        "text-basket-new",
+        "text-basket-values",
+        "text-basket-growth"
+      ]
+    },
+    "heading-basket": {
+      "type": "Heading",
+      "props": {
+        "text": "Basket Synth Multiplier",
+        "level": "h4"
+      }
+    },
+    "text-basket-new": {
+      "type": "Text",
+      "props": {
+        "text": "3 NEW values added in 4-day gap",
+        "variant": "lead"
+      }
+    },
+    "text-basket-values": {
+      "type": "Text",
+      "props": {
+        "text": "Values: 1.47375 / 3.10125 / 3.325",
+        "variant": "body"
+      }
+    },
+    "text-basket-growth": {
+      "type": "Badge",
+      "props": {
+        "text": "Set grows 21→24",
+        "variant": "secondary"
+      }
+    },
+    "finding-ceiling": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-ceiling",
+        "text-ceiling-value",
+        "text-ceiling-prior"
+      ]
+    },
+    "heading-ceiling": {
+      "type": "Heading",
+      "props": {
+        "text": "Ceiling Break",
+        "level": "h4"
+      }
+    },
+    "text-ceiling-value": {
+      "type": "Stat",
+      "props": {
+        "label": "New Ceiling",
+        "value": "3.325×"
+      }
+    },
+    "text-ceiling-prior": {
+      "type": "Text",
+      "props": {
+        "text": "Prior attractor: 2.96875×",
+        "variant": "caption"
+      }
+    },
+    "finding-spread": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-spread",
+        "stat-spread-outlier",
+        "text-spread-context"
+      ]
+    },
+    "heading-spread": {
+      "type": "Heading",
+      "props": {
+        "text": "Spread maxCurve",
+        "level": "h4"
+      }
+    },
+    "stat-spread-outlier": {
+      "type": "Stat",
+      "props": {
+        "label": "Outlier Rate",
+        "value": "33.33%"
+      }
+    },
+    "text-spread-context": {
+      "type": "Text",
+      "props": {
+        "text": "Highest single-column per-mode on record (4th distinct mode-assignment shape in 4 filings)",
+        "variant": "caption"
+      }
+    },
+    "finding-realizedabs": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-realizedabs",
+        "stat-realizedabs"
+      ]
+    },
+    "heading-realizedabs": {
+      "type": "Heading",
+      "props": {
+        "text": "Basket Realized Abs",
+        "level": "h4"
+      }
+    },
+    "stat-realizedabs": {
+      "type": "Stat",
+      "props": {
+        "label": "New Elevated-tail Cluster",
+        "value": "25%"
+      }
+    },
+    "finding-conservation": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-conservation",
+        "badge-conservation"
+      ]
+    },
+    "heading-conservation": {
+      "type": "Heading",
+      "props": {
+        "text": "Conservation Check",
+        "level": "h4"
+      }
+    },
+    "badge-conservation": {
+      "type": "Badge",
+      "props": {
+        "text": "All 4 modes OK (float dust)",
+        "variant": "default"
+      }
+    },
+    "finding-retail": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-retail",
+        "text-retail-value"
+      ]
+    },
+    "heading-retail": {
+      "type": "Heading",
+      "props": {
+        "text": "Retail Top-6 Purity",
+        "level": "h4"
+      }
+    },
+    "text-retail-value": {
+      "type": "Text",
+      "props": {
+        "text": "6/6 holds maintained (streak: n=13 filed + 7 unfiled)",
+        "variant": "body"
+      }
+    },
+    "finding-pairs": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading-pairs",
+        "text-pairs-value"
+      ]
+    },
+    "heading-pairs": {
+      "type": "Heading",
+      "props": {
+        "text": "Within-Mode Correlation",
+        "level": "h4"
+      }
+    },
+    "text-pairs-value": {
+      "type": "Text",
+      "props": {
+        "text": "Zero |r|≥0.8 pairs extends to n=33",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "report-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "report-link"
+      ]
+    },
+    "report-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report",
+        "href": "memory/topics/compute-futures-eda/2026-11-18.md",
+        "source": "Memory"
+      }
+    }
+  }
+}
