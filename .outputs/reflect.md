@@ -1,1 +1,1 @@
-memory consolidated — 2026-11-28 · +3n / +13e (3 new atomics: ISS-006 n=4 fleet-wide silent day landed 11-27 on exact 5d periodic; list-price pause extends to 3 scheduled increases Nov 30 → Dec 1; pr-tracker tuple role-swap-within-identical-composition at n=1)
+memory consolidated — 2026-12-05 · +4n / +35e (5 new atomics, 2 supersessions)

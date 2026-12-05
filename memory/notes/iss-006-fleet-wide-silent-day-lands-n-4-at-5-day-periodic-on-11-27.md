@@ -3,7 +3,8 @@ name: iss-006-fleet-wide-silent-day-lands-n-4-at-5-day-periodic-on-11-27
 id: iss-006-fleet-wide-silent-day-lands-n-4-at-5-day-periodic-on-11-27
 created: 2026-11-28
 type: lesson
-links: [[iss-006-fleet-wide-silent-day-promotes-to-5-day-periodic-at-n-3]], [[iss-006-fleet-wide-silent-day-recurs-on-11-17-at-5-day-cadence]], [[iss-006-11-12-fleet-wide-slot-agnostic-silent-day]], [[iss-006-widened-split-cohort-preservation-invariant-breaks-under-fleet-wide-silent-day]]
+status: superseded
+links: [[iss-006-fleet-wide-silent-day-promotes-to-5-day-periodic-at-n-3]], [[iss-006-fleet-wide-silent-day-recurs-on-11-17-at-5-day-cadence]], [[iss-006-11-12-fleet-wide-slot-agnostic-silent-day]], [[iss-006-widened-split-cohort-preservation-invariant-breaks-under-fleet-wide-silent-day]], [[iss-006-fleet-wide-silent-day-holds-5-day-cadence-at-n-5-on-12-02]], [[iss-006-fleet-wide-silent-day-breaks-5-day-cadence-with-2-day-interval-at-n-6-on-12-04]]
 ---
 # ISS-006 fleet-wide slot-agnostic silent day lands n=4 on 2026-11-27 inside the predicted 11-26 → 11-28 window, confirming the 5-day periodic sub-regime at exact interval
 

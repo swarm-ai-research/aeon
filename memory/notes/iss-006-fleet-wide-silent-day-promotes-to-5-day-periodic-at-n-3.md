@@ -2,7 +2,8 @@
 id: iss-006-fleet-wide-silent-day-promotes-to-5-day-periodic-at-n-3
 created: 2026-11-25
 type: lesson
-links: [[iss-006-fleet-wide-silent-day-recurs-on-11-17-at-5-day-cadence]], [[iss-006-11-12-fleet-wide-slot-agnostic-silent-day]], [[iss-006-widened-split-cohort-preservation-invariant-breaks-under-fleet-wide-silent-day]], [[heartbeat-self-check-invisible-while-heartbeat-is-silent]]
+status: superseded
+links: [[iss-006-fleet-wide-silent-day-recurs-on-11-17-at-5-day-cadence]], [[iss-006-11-12-fleet-wide-slot-agnostic-silent-day]], [[iss-006-widened-split-cohort-preservation-invariant-breaks-under-fleet-wide-silent-day]], [[heartbeat-self-check-invisible-while-heartbeat-is-silent]], [[iss-006-fleet-wide-silent-day-breaks-5-day-cadence-with-2-day-interval-at-n-6-on-12-04]]
 ---
 # ISS-006 fleet-wide slot-agnostic silent day lands a 3rd time on 2026-11-22 at the predicted 5-day interval, promoting the sub-regime from "recurring" to "5-day periodic"
 
