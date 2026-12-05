@@ -1,0 +1,155 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review — 2026-12-05"
+      },
+      "children": [
+        "summary-text",
+        "separator-1",
+        "pr-stack",
+        "alert-403"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Reviewed 1 (swarm-ai-research/swarm), skipped 0.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "pr-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr-link",
+        "status-row",
+        "production-stack"
+      ]
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#670",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/670",
+        "source": "GitHub"
+      },
+      "children": []
+    },
+    "status-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-approve",
+        "stat-score",
+        "stat-critical",
+        "stat-issues",
+        "stat-ci"
+      ]
+    },
+    "badge-approve": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "stat-score": {
+      "type": "Stat",
+      "props": {
+        "label": "Score",
+        "value": "5/5"
+      },
+      "children": []
+    },
+    "stat-critical": {
+      "type": "Stat",
+      "props": {
+        "label": "Critical",
+        "value": "0"
+      },
+      "children": []
+    },
+    "stat-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Issues",
+        "value": "0"
+      },
+      "children": []
+    },
+    "stat-ci": {
+      "type": "Stat",
+      "props": {
+        "label": "CI Checks",
+        "value": "23",
+        "delta": "all green",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "production-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "prod-label",
+        "prod-file",
+        "prod-verification"
+      ]
+    },
+    "prod-label": {
+      "type": "Text",
+      "props": {
+        "text": "Production surface: one additive change",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "prod-file": {
+      "type": "Text",
+      "props": {
+        "text": "File: swarm/detection/degradation.py",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "prod-verification": {
+      "type": "Text",
+      "props": {
+        "text": "Verification: bit-identical default verified by seed=0 prefix test",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "alert-403": {
+      "type": "Alert",
+      "props": {
+        "title": "Review Post Blocked",
+        "message": "403 error (aeon-app Day-68+ write-block on swarm); verdict logged locally only.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
