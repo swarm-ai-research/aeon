@@ -1,6 +1,6 @@
 # Compute Pulse Tracker
 
-*Last run: 2026-11-28*
+*Last run: 2026-12-05*
 
 ## Durable claims
 - [[inference-cost-1000x-collapse]] — ~1,000× aggregate inference cost collapse since 2022 with 50–75% frontier-vs-prior-flagship spread per cycle; inference now >$50B market in 2026, growing faster than training for first time
@@ -32,11 +32,11 @@ Current prices ($/1M tokens in/out) as of 2026-11-28:
 | Claude Haiku 5.5 | $0.10 | $0.50 | Oct 7, 2026; −90% vs Haiku 4.5 ($1/$5); adjustable perf settings |
 | Claude Sonnet 5 | $3.00 | $15.00 | Standard rate (introductory $2/$10 expired Aug 31); superseded by Sonnet 5.5 |
 | Claude Haiku 4.5 | $1.00 | $5.00 | Budget tier; superseded by Haiku 5.5 |
-| Gemini 4 Argon | $2.00→$4.00 | $10.00→$20.00 | Intro doubles Dec 1, 2026 (promo ends Nov 30) |
-| Gemini 4 Carbon | $2.00→$4.00 | $10.00→$20.00 | Also doubles Dec 1, 2026 |
+| Gemini 4 Argon | $4.00 | $20.00 | Intro doubled Dec 1, 2026 (promo $2/$10 expired Nov 30); now at standard rate |
+| Gemini 4 Carbon | $4.00 | $20.00 | Doubled Dec 1, 2026 (intro $2/$10 expired Nov 30) |
 | Gemini 4 Hydrogen | low / free | — | Launched Nov 17, 2026; lowest-cost Gemini 4 tier; powers free-tier AI features |
 | Gemini Omni 1.2 Flash | −30% | — | Now GA (Nov 2026); video/multimodal inference; 30% price cut vs prior rate |
-| GPT-5.6 Sol | $5.00 | $30.00 | Promo $4/$20 ends Nov 30, 2026 → reverts to $5/$30 list rate (promo ran Aug 21–Nov 30; prior run thought Nov 21 cutoff; corrected) |
+| GPT-5.6 Sol | $5.00 | $30.00 | Promo $4/$20 expired Nov 30, 2026; now at list rate $5/$30 |
 | GPT-5.6 Terra | $2.00 | $12.00 | CUT Jul 30 from $2.50/$15 (−20%) |
 | GPT-5.6 Luna | $0.20 | $1.20 | CUT Jul 30 from $1.00/$6.00 (−80%) |
 | GPT 5.4 | $1.25 | $7.50 | Mid-tier |
@@ -56,20 +56,20 @@ Current prices ($/1M tokens in/out) as of 2026-11-28:
 | DeepSeek V4-Pro | ~$0.44 | ~$0.87 | Price raised August 2026 (was $0.27/$0.89 post-75%-cut; hike executed); still below OpenAI/Anthropic |
 | DeepSeek V4-Flash | ~$0.14+ | ~$0.28+ | Price raised August 2026 (was $0.15/M; exact post-hike rate unconfirmed); open weights V4-Flash-0731 released Jul 31 |
 
-*Structural signal: 1,000× aggregate cost collapse since late 2022. **Fable 5.2** (Nov 9, 2026): $8/$40, −20% vs Fable 5.1 — permanent list-price cut, breaks Anthropic's post-Oct stasis. **Gemini Omni 1.2 Flash** −30% GA. Two simultaneous promo expirations: GPT-5.6 Sol reverts to $5/$30 Nov 30; Gemini 4 Argon + Carbon double to $4/$20 Dec 1 — promo-vs-list price split widening. **Gemini 4 Hydrogen** (Nov 17) lowest-cost Gemini 4 entry. Fable 5.2 + Gemini Flash −30% confirm structural compression holds even as US labs raise promo-off prices. Counter-signals: DeepSeek V4 raised Aug 2026, Grok output reportedly increased Aug 20. Vera Rubin 350+ factories — 10× tokens/MW structural deflationary pressure ongoing. AMD CEO: inference ~60% of AI compute. OpenAI 20% SW optimization still undeployed as list-price cut.*
+*Structural signal: 1,000× aggregate cost collapse since late 2022. **Fable 5.2** (Nov 9, 2026): $8/$40, −20% vs Fable 5.1 — permanent list-price cut. **Gemini Omni 1.2 Flash** −30% GA. Dec 1 price increases landed as scheduled: GPT-5.6 Sol promo expired Nov 30 → $5/$30 list; Gemini 4 Argon + Carbon both doubled Dec 1 → $4/$20 — first scheduled US-lab list-price increases in the compression era, promo-vs-list split now at direction-reversal test (n=1). **Gemini 4 Hydrogen** (Nov 17) lowest-cost Gemini 4 entry. **Xiaomi MiMo-V2.6-Pro** open-weight (MIT), claimed top open-weights benchmark; V2.6-Flash $0.14/$0.28/M — open-source pressure on the spread continues. Structural compression: Vera Rubin 350+ factories, 10× tokens/MW. Counter-signals: DeepSeek V4 raised Aug 2026, Grok output reportedly increased Aug 20. AMD CEO: inference ~60% of AI compute. OpenAI 20% SW optimization still undeployed as list-price cut.*
 
 ## Decentralized Compute Tokens
 
-Prices as of 2026-11-28:
+Prices as of 2026-12-05:
 
 | Symbol | Project | Price | Signal |
 |--------|---------|-------|--------|
-| RENDER | Render Network | ~$1.37–2.53 | Wide range; flat-mixed; no milestone this week |
-| TAO | Bittensor | ~$217–441 | Very wide range; CoinMarketCap snapshot suggests possible bounce from Nov 21 $212 low (unconfirmed); data unreliable |
-| IO | io.net | ~$0.10–0.17 | Flat/slight recovery from slide; no milestone |
-| AKT | Akash Network | ~$0.064–0.68 | Still wide conflicting range; no confirmed update |
+| RENDER | Render Network | ~$1.37 | Flat-mixed; prior range persists; no milestone |
+| TAO | Bittensor | ~$259–297 | Firming from $212 Nov 21 low (CoinGecko $259, Kraken $297); no confirmed milestone |
+| IO | io.net | ~$0.11 | Flat/slight decline from prior $0.13–0.18 range; no milestone |
+| AKT | Akash Network | n/a | No confirmed Dec 2026 price; Jun 2026 basis $0.064–0.68 carry-forward |
 
-*DePIN narrative Nov 28, 2026: TAO wide range $217–441 — if CoinMarketCap +11% 24h signal is current, represents bounce from Nov 21 $212 low but data unconfirmed. RENDER flat-mixed. IO flat. DePIN sector mcap ~$9.4B (CoinGecko). No individual DePIN milestones. Centralized capex deepening: Stargate Abilene ~1.02M H100-eq (Epoch AI Nov 1), xAI Colossus heading to 1.44M, Vera Rubin wave ongoing.*
+*DePIN narrative Dec 5, 2026: TAO firming $259–297 from $212 Nov 21 low — bounce tentatively confirmed but still wide range. RENDER flat. IO declining. No individual DePIN milestones this week. Centralized capex: Stargate Abilene ~1.02M H100-eq, xAI Colossus heading to 1.44M, Vera Rubin wave live. UK/NVIDIA £11B Blackwell cluster (120k GPUs target by end-2026) — first announced Sep 2025, now approaching deployment window.*
 
 ## Hardware Signal Log
 
@@ -91,6 +91,7 @@ Prices as of 2026-11-28:
 - 2026-11-07: no new >10k GPU cluster Oct 25–Nov 7 / Vera Rubin wave continuing (nscale+Microsoft 30k Rubin GPUs, Norway 230 MW campus, delivery 2027) / DePIN: TAO ~$200–335 (wide range, Covenant AI exit −10% headwind, undated), RENDER ~$1.5–2.0 (undated, no milestone), IO ~$0.13–0.18 (declining), AKT ~$0.5–0.7 (Jun 2026 basis) / momentum: quiet (1 pt)
 - 2026-11-21: Oracle×NVIDIA Vera Rubin OCI Superclusters → multi-GW scale (Nov 5) + Google Cloud Vera Rubin A5X GA in Nov + 960k GPU cross-site plan + xAI Colossus ~420k GPUs active Nov heading to 1.44M total / no major DePIN milestone; TAO declining to ~$212 / momentum: accelerating (8 pts)
 - 2026-11-28: Vera Rubin wave continuing (Google A5X GA delivered, Oracle×NVIDIA OCI in deployment) + Stargate Abilene ~1.02M H100-eq (Epoch AI Nov 1 estimate) / TAO possible bounce $212→$441 (unconfirmed) / momentum: breakout (10 pts)
+- 2026-12-05: Vera Rubin volume production ongoing; UK/NVIDIA £11B Blackwell cluster (120k GPUs, Sep 2025 announce) approaching end-2026 deployment window / TAO firming ~$259–297 (bounce from $212 tentatively confirmed) / momentum: building (3 pts)
 
 ## Pricing Signal Log
 
@@ -112,3 +113,4 @@ Prices as of 2026-11-28:
 - 2026-11-07: No new >10% list-price cuts Oct 25–Nov 7. **Two imminent scheduled increases:** GPT-5.6 Sol promo ($4/$20) confirmed through at least Nov 21 — reverts to $5/$30 (original list) at or after expiry. **Gemini 4 Argon** intro ($2/$10) doubles to $4/$20 on Dec 1. Customer email (RuntimeWire) suggests Sol promo may actually end Nov 30. No confirmation from OpenAI on post-expiry pricing. DeepSeek/Grok counter-signals (Aug 2026 price hikes) carry forward. OpenAI 20% SW cost reduction still undeployed as list-price cut. Structural deflationary pressure ongoing (Vera Rubin 350+ factories, 10× tokens/MW). Inference = ~2/3 of AI compute in 2026 (Deloitte/AMD CEO framing solidifying). DePIN sector: $19B market cap, GPU compute = top-3 DePIN revenue category. / read: holding
 - 2026-11-21: GPT-5.6 Sol promo expired today ($4/$20 → $5/$30) + Gemini 4 Argon intro doubles Dec 1 ($2/$10 → $4/$20) — first back-to-back list-price increases from major labs; no new >10% cuts from Anthropic, Google, xAI, or DeepSeek since Nov 7. OpenAI 20% SW optimization still undeployed. Vera Rubin structural deflation ongoing (multi-GW deployments live). / read: advancing (structural deflation intact; list-price compression two-week pause)
 - 2026-11-28: **Claude Fable 5.2 −20%** ($10/$50 → $8/$40, launched Nov 9 — permanent list-price cut; caught up from missed Nov 21 run). **Gemini Omni 1.2 Flash −30%** GA (video inference). GPT-5.6 Sol promo CORRECTED: ends Nov 30 (not Nov 21; promo ran through Nov 30, 2026). Gemini 4 Argon + Carbon double Dec 1. Gemini 4 Hydrogen (Nov 17) new low-cost tier. No new cuts from xAI or DeepSeek. OpenAI 20% SW optimization still undeployed. / read: advancing — structural compression holds; promo-vs-list split widening into December
+- 2026-12-05: GPT-5.6 Sol promo expired Nov 30 → list $5/$30 (+25%); Gemini 4 Argon + Carbon both doubled Dec 1 → $4/$20 (from $2/$10 intro) — first scheduled US-lab list-price increases in the compression era land as predicted; no new cuts from any major lab. **Xiaomi MiMo-V2.6-Pro** open-weight (MIT) debut — claimed top open-weights benchmark, V2.6-Flash $0.14/$0.28/M; open-source pressure on the spread continues. OpenAI 20% SW optimization still undeployed. / read: advancing (structural) — Dec 1 promo expirations confirm direction-reversal test at list-price layer; hardware deflation (Vera Rubin) intact
