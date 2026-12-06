@@ -1,1 +1,1 @@
-*Skill Graph initialized* — 172 skills mapped across 5 categories (43 enabled). Overview + self-healing loop + per-category drill-downs with click-through to each SKILL.md. PR: https://github.com/swarm-ai-research/aeon/pull/120
+*Skill Graph initialized* — 172 skills mapped across 7 categories (41 enabled). PR: https://github.com/swarm-ai-research/aeon/pull/122
