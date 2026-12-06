@@ -1,8 +1,12 @@
-Fleet Control (Health Check mode) stopped at pre-flight: `memory/instances.json` has an empty `instances` array, which is the explicit silent-stop path. Logged `FLEET_EMPTY` to `memory/logs/2026-11-25.md`; no notification sent per spec.
-
 ## Summary
-- Executed `skills/fleet-control/SKILL.md` in Health Check mode (empty `var`).
-- Registry `memory/instances.json` has zero instances → `FLEET_EMPTY` silent-stop path triggered.
-- Appended fleet-control section and updated the end-of-day summary in `memory/logs/2026-11-25.md`.
-- No notification fired (per spec for empty registry); no registry or state writes needed.
-- Follow-up: none — fleet is empty by design. If instances get registered, re-run the skill.
+
+Executed `skills/fleet-control/SKILL.md` in Health Check Mode (empty `var`).
+
+**Outcome:** `FLEET_EMPTY` — pre-flight step 1 short-circuited because `memory/instances.json` holds `{"instances": []}` (no managed instances). Per the skill's explicit rule, I logged and **did not notify**.
+
+**Files modified:**
+- `memory/logs/2026-12-06.md` — created with the `FLEET_EMPTY` log entry.
+
+**Not run (gated by empty registry):** gh auth check, rate-limit probe, per-instance health classification, state-file update, notification.
+
+**Follow-up:** None. The skill is designed to stay silent on an empty fleet; add an entry to `memory/instances.json` (with `host: "gitlawb"` or a `repo` field) before the next run to exercise real health checks.
