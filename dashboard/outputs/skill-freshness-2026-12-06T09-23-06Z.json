@@ -1,0 +1,194 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-06"
+      },
+      "children": [
+        "alert",
+        "issues",
+        "separator",
+        "action"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 FRESHNESS_STALE",
+        "message": "2 of 2 dependencies flagged across 2 of 44 enabled consumers"
+      }
+    },
+    "issues": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "issue1",
+        "issue2"
+      ]
+    },
+    "issue1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i1-title",
+        "i1-link",
+        "i1-meta"
+      ]
+    },
+    "i1-title": {
+      "type": "Heading",
+      "props": {
+        "text": "self-review",
+        "level": "h3"
+      }
+    },
+    "i1-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "articles/skill-evals-2026-09-13.md",
+        "href": "articles/skill-evals-2026-09-13.md"
+      }
+    },
+    "i1-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "i1-age",
+        "i1-type",
+        "i1-status"
+      ]
+    },
+    "i1-age": {
+      "type": "Badge",
+      "props": {
+        "text": "2025h old",
+        "variant": "destructive"
+      }
+    },
+    "i1-type": {
+      "type": "Badge",
+      "props": {
+        "text": "weekly-article",
+        "variant": "secondary"
+      }
+    },
+    "i1-status": {
+      "type": "Badge",
+      "props": {
+        "text": "STALE",
+        "variant": "destructive"
+      }
+    },
+    "issue2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "i2-title",
+        "i2-link",
+        "i2-meta"
+      ]
+    },
+    "i2-title": {
+      "type": "Heading",
+      "props": {
+        "text": "weekly-shiplog",
+        "level": "h3"
+      }
+    },
+    "i2-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "articles/skill-analytics-2026-11-25.md",
+        "href": "articles/skill-analytics-2026-11-25.md"
+      }
+    },
+    "i2-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "i2-age",
+        "i2-type",
+        "i2-status"
+      ]
+    },
+    "i2-age": {
+      "type": "Badge",
+      "props": {
+        "text": "273h old",
+        "variant": "outline"
+      }
+    },
+    "i2-type": {
+      "type": "Badge",
+      "props": {
+        "text": "weekly-article",
+        "variant": "secondary"
+      }
+    },
+    "i2-status": {
+      "type": "Badge",
+      "props": {
+        "text": "WARN",
+        "variant": "outline"
+      }
+    },
+    "separator": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "action": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-heading",
+        "action-cmd",
+        "action-link"
+      ]
+    },
+    "action-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Action",
+        "level": "h3"
+      }
+    },
+    "action-cmd": {
+      "type": "Text",
+      "props": {
+        "text": "Check skill-evals run history — ./scripts/skill-runs --skill skill-evals --hours 672",
+        "variant": "lead"
+      }
+    },
+    "action-link": {
+      "type": "Link",
+      "props": {
+        "label": "Full details: articles/skill-freshness-2026-12-06.md",
+        "href": "articles/skill-freshness-2026-12-06.md"
+      }
+    }
+  }
+}
