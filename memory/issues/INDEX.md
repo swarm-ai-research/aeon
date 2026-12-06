@@ -50,6 +50,7 @@ Open and resolved issues filed by health skills (skill-health, skill-evals, hear
 | [ISS-046](ISS-046.md) | Batch outage — 4 skills missed morning window 2026-11-20 | medium | 2026-11-20 | open |
 | [ISS-047](ISS-047.md) | Batch outage — 3 skills missed morning window 2026-11-23 | medium | 2026-11-23 | open |
 | [ISS-048](ISS-048.md) | Batch outage — 4 skills missed morning window 2026-11-29 | medium | 2026-11-29 | open |
+| [ISS-049](ISS-049.md) | Batch outage — 8 skills missed morning window 2026-12-06 | medium | 2026-12-06 | open |
 
 ## Resolved
 
