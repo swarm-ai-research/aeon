@@ -1,13 +1,15 @@
-*Cost Report — 2026-11-09 (last 7 days)*
+*Cost Report — 2026-12-07 (last 7 days)*
 
-Spent **$76.66** across **14 runs** (↓17.7% WoW); 0 anomalies flagged, projected monthly burn **~$328.53**. ⚠ burn-rate watch
+Spent **$40.75** across **7 runs** (↓0.55% WoW from $40.97); 1 anomaly flagged, projected monthly burn ~$174.64 ⚠.
 
 Top 3 by cost:
-1. vuln-scanner — $20.59 (1 run)
-2. reflect — $16.93 (2 runs)
-3. pr-tracker — $13.34 (2 runs)
+1. reflect — $12.49 (1 run)
+2. pr-tracker — $8.49 (1 run)
+3. compute-futures-eda — $6.74 (1 run)
 
-No optimization levers found this week.
+⚠ 1 anomaly: stale-content-pr-sweeper $5.54 vs $2.49 prior 7d (2.23× — 2 runs this window).
 
-30-day projection: $328.53
-Full: articles/cost-report-2026-11-09.md
+No optimization levers found this week. Cache efficiency healthy (54% of spend via cache_read).
+
+30-day projection: $174.64
+Full: articles/cost-report-2026-12-07.md

@@ -1,0 +1,194 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Cost Report — 2026-12-07 (last 7 days)"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "grid-summary",
+        "separator-1",
+        "section-top3",
+        "separator-2",
+        "alert-anomaly",
+        "separator-3",
+        "section-cache",
+        "separator-4",
+        "link-full-report"
+      ]
+    },
+    "grid-summary": {
+      "type": "Grid",
+      "props": {
+        "columns": 4,
+        "gap": "md"
+      },
+      "children": [
+        "stat-spent",
+        "stat-runs",
+        "stat-wow",
+        "stat-projection"
+      ]
+    },
+    "stat-spent": {
+      "type": "Stat",
+      "props": {
+        "label": "Spent (7d)",
+        "value": "$40.75"
+      }
+    },
+    "stat-runs": {
+      "type": "Stat",
+      "props": {
+        "label": "Runs",
+        "value": "7"
+      }
+    },
+    "stat-wow": {
+      "type": "Stat",
+      "props": {
+        "label": "Week-over-week",
+        "value": "-0.55%",
+        "delta": "from $40.97",
+        "trend": "down"
+      }
+    },
+    "stat-projection": {
+      "type": "Stat",
+      "props": {
+        "label": "Monthly projection",
+        "value": "$174.64"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-top3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-top3",
+        "table-top3"
+      ]
+    },
+    "heading-top3": {
+      "type": "Heading",
+      "props": {
+        "text": "Top 3 by cost",
+        "level": "h3"
+      }
+    },
+    "table-top3": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Cost",
+          "Runs"
+        ],
+        "rows": [
+          [
+            "reflect",
+            "$12.49",
+            "1"
+          ],
+          [
+            "pr-tracker",
+            "$8.49",
+            "1"
+          ],
+          [
+            "compute-futures-eda",
+            "$6.74",
+            "1"
+          ]
+        ]
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert-anomaly": {
+      "type": "Alert",
+      "props": {
+        "title": "1 anomaly detected",
+        "message": "stale-content-pr-sweeper: $5.54 vs $2.49 prior 7d (2.23× — 2 runs this window)",
+        "type": "warning"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-cache": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-cache",
+        "text-cache",
+        "progress-cache"
+      ]
+    },
+    "heading-cache": {
+      "type": "Heading",
+      "props": {
+        "text": "Cache efficiency",
+        "level": "h3"
+      }
+    },
+    "text-cache": {
+      "type": "Text",
+      "props": {
+        "text": "No optimization levers found this week. Cache efficiency healthy.",
+        "variant": "muted"
+      }
+    },
+    "progress-cache": {
+      "type": "Progress",
+      "props": {
+        "value": 54,
+        "max": 100,
+        "label": "54% of spend via cache_read"
+      }
+    },
+    "separator-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full-report": {
+      "type": "Link",
+      "props": {
+        "label": "Full Cost Report",
+        "href": "articles/cost-report-2026-12-07.md"
+      }
+    }
+  }
+}
