@@ -1,1 +1,9 @@
-Today I'm prioritizing a concrete first-move PR against aeon.yml — pulling the four 08Z-cohort skills (compute-futures-eda, memory-flush, memory-structural-dedupe, planner itself) out of the dead 06Z pocket to post-10Z slots; the ISS-006 39-day restatement run needs a diff, not another atomic. Also drafting the watched-repos centenary disable PR for the six dependents (streak-100 landed yesterday — operator-decision moment) and filing ISS-044 locally for the 09-14 identity blackout. Holding the full messages.yml multi-pocket rewrite, the stale-sweeper author patch, and the pr-tracker batch until the 08Z slice merges and the swarm app perms land. Plan-only — no dispatch.
+Plan landed. Mode `${var}` empty → plan-only, no dispatch. First planner fire in 28 days (06Z-pocket casualty).
+
+## Summary
+- **Today's one thing:** Patch `skills/stale-content-pr-sweeper/SKILL.md` — add `"app/github-actions"` to `ALLOWED_AUTHORS` and `"skill-graph"` to the TRACKED prefix list (92d overdue, counterfactual close-count ≤5 on today's 12-07 sweep log, widest-ever defect blast radius since the 10-21 → 10-29 trough).
+- **Ranked:** 3 items (stale-sweeper patch; open the `iss-006-upstream-diagnostics` scratch for the 6-landing {Δ=5,5,5,5,2,2} silent-day series + 3 testable hypotheses as the step-2 unblock for the 40-streak messages.yml rewrite; catch up ISS-048/050/051 tributary filings).
+- **Dispatched:** none (plan-only; `${var}` empty).
+- **Fleet:** 0 broken on `cf ≥ 2`, 38 chronic DEGRADED (ISS-001 denominator burn, deferred until ISS-006 stabilizes), 44 open issues after today's ISS-049.
+- **Files written:** `.outputs/planner.md`, `memory/state/daily-plan-2026-12-07.md`, `memory/state/planner-state.json`, `.pending-notify/1796629006-planner.md`, `memory/logs/2026-12-07.md` (planner section appended).
+- **Follow-up:** none owed by this skill — the three ranked actions are actionable on the next operator pass (or on a dispatched planner fire with `${var}=dispatch`, which was deliberately not used here per the reactive-safety rule).
