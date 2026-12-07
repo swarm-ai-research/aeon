@@ -1,2 +1,11 @@
-*Compute-Futures EDA — 2026-11-18*
-144 rows, 4 modes. Top: basket:synth multiplier adds 3 NEW values in 4-day gap (1.47375/3.10125/3.325), set grows 21→24, 3.325× is new ceiling-break above prior 2.96875× attractor. Spread maxCurve 33.33% outlier rate — highest single-column per-mode on record (4th distinct mode-assignment shape in 4 filings). Basket realizedAbs 25% new elevated-tail cluster. Conservation: all 4 modes OK (float dust). Retail top-6 purity 6/6 holds (streak n=13 filed + 7 unfiled). Zero within-mode |r|≥0.8 pairs extends to n=33. Report: memory/topics/compute-futures-eda/2026-11-18.md
+Executed the compute-futures-eda skill end-to-end. The skill's double-write guard fired cleanly:
+
+- Fetched `origin/fleet-state` → 140 CSVs in `memory/gitlawb-compute-futures-proofs/`, latest is `2026-11-18.csv`.
+- `memory/topics/compute-futures-eda/2026-11-18.md` already exists → exit cleanly per SKILL constraint "Don't double-write"; no EDA pipeline run, no commit, no notification.
+- Noted in `memory/logs/2026-12-07.md`: **19-day deployer-stream gap** (today is 2026-12-07, last CSV 2026-11-18) — longest window since the CSV-emitter landed. Flagged as a candidate check for the next self-review / heartbeat pass; recommended ISS ticket (category `unknown`) if silence crosses n=3 missed daily emissions.
+
+## Summary
+- Ran `skills/compute-futures-eda/SKILL.md`; hit the same-date clean-exit branch for `SWEEP_DATE=2026-11-18` (already analyzed).
+- Files modified: `memory/logs/2026-12-07.md` (appended `## compute-futures-eda` section + follow-up).
+- No commit, no PR, no notification — all per SKILL design.
+- Follow-up: investigate the 19-day deployer CSV silence if it persists; the analysis side of the chain is healthy, the proof emitter upstream is not producing new daily sweeps.
