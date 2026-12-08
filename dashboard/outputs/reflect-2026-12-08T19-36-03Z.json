@@ -1,0 +1,124 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "reflect",
+        "description": "memory consolidated"
+      },
+      "children": [
+        "date-row",
+        "stats-row",
+        "sep-1",
+        "details-stack"
+      ]
+    },
+    "date-row": {
+      "type": "Text",
+      "props": {
+        "text": "2026-12-08",
+        "variant": "lead"
+      }
+    },
+    "stats-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-new-notes",
+        "stat-existing-entries"
+      ]
+    },
+    "stat-new-notes": {
+      "type": "Stat",
+      "props": {
+        "label": "New notes",
+        "value": "+8"
+      }
+    },
+    "stat-existing-entries": {
+      "type": "Stat",
+      "props": {
+        "label": "Existing entries",
+        "value": "+58"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "details-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "atomics-heading",
+        "atomics-items",
+        "timeline-heading",
+        "timeline-text",
+        "streams-heading",
+        "streams-text"
+      ]
+    },
+    "atomics-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "3 New Atomics",
+        "level": "h4"
+      }
+    },
+    "atomics-items": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "atomic-iss006"
+      ]
+    },
+    "atomic-iss006": {
+      "type": "Badge",
+      "props": {
+        "text": "12-06 ISS-006: morning-silent + 09:15Z recovery sub-shape",
+        "variant": "outline"
+      }
+    },
+    "timeline-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Cadence Pattern",
+        "level": "h4"
+      }
+    },
+    "timeline-text": {
+      "type": "Text",
+      "props": {
+        "text": "Δ=2d morning-cohort cadence, n=3 samples: 12-02 / 12-04 / 12-06",
+        "variant": "body"
+      }
+    },
+    "streams-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stream Status",
+        "level": "h4"
+      }
+    },
+    "streams-text": {
+      "type": "Text",
+      "props": {
+        "text": "compute-futures deployer-stream: 19-day silence",
+        "variant": "body"
+      }
+    }
+  }
+}

@@ -1,1 +1,1 @@
-memory consolidated — 2026-12-05 · +4n / +35e (5 new atomics, 2 supersessions)
+memory consolidated — 2026-12-08 · +8n / +58e (3 new atomics: 12-06 ISS-006 morning-silent+09:15Z-recovery sub-shape, Δ=2d morning-cohort cadence n=3 across 12-02/12-04/12-06, compute-futures deployer-stream 19-day silence)
