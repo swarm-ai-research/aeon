@@ -1,24 +1,24 @@
 {
-  "last_run": "2026-12-07T10:30:00Z",
+  "last_run": "2026-12-08T06:30:00Z",
   "top_priority": "stale-content-pr-sweeper-allowed-authors-patch",
   "priority_streak": {
-    "stale-content-pr-sweeper-allowed-authors-patch": 34,
-    "iss-006-upstream-diagnostics-scratch": 1,
-    "iss-tributary-filings-backlog": 1,
+    "stale-content-pr-sweeper-allowed-authors-patch": 35,
+    "iss-006-upstream-diagnostics-scratch": 2,
+    "iss-tributary-filings-backlog": 2,
     "iss-006-08z-cohort-incremental-cron-migration-pr": 1,
     "iss-006-messages-yml-multi-pocket-rewrite": 40,
     "watched-repos-centenary-disable-pr": 1,
     "iss-044-identity-blackout-filing": 6,
     "pr-tracker-item-s-retry-wrapper-promote": 5,
-    "agi-tracker-enabled-false-via-pr": 24,
-    "pr-26-ci-regressed-shellcheck-fail": 9,
-    "docs-status-md-snapshot-rebase-gate": 55,
-    "swarm-repo-app-perm-gap": 60,
-    "suggest-edges-templated-corpus-prefilter": 31,
-    "pr-tracker-patch-batch": 77,
-    "aeon-repo-pr-26-merge-ready": 31
+    "agi-tracker-enabled-false-via-pr": 25,
+    "pr-26-ci-regressed-shellcheck-fail": 10,
+    "docs-status-md-snapshot-rebase-gate": 56,
+    "swarm-repo-app-perm-gap": 61,
+    "suggest-edges-templated-corpus-prefilter": 32,
+    "pr-tracker-patch-batch": 78,
+    "aeon-repo-pr-26-merge-ready": 32
   },
   "dispatched": [],
   "mode": "plan",
-  "notes": "Fortieth planner run; first fire since 2026-11-09 (28-day silence — planner itself a casualty of the 06Z dead-pocket, nominal slot 06:30Z). Rank-1 CHANGED: 2026-11-09's top 'iss-006-08z-cohort-incremental-cron-migration-pr' demoted to held (operator-decision; needs commit to a specific cron slot). Today's top is 'stale-content-pr-sweeper-allowed-authors-patch' — concrete two-line SKILL.md edit at widest-ever defect blast radius (counterfactual close-count ≤5 on today's 12-07 log, prefix-drift hides another 4). Streak carries from 11-09's 33 → 34 for this item, recognising it was planner-top earlier in the autumn before being displaced. Rank-2 'iss-006-upstream-diagnostics-scratch' is the step-2 stuck-goal unblock for the 40-streak 'iss-006-messages-yml-multi-pocket-rewrite' — stop re-nominating the rewrite, write down the three testable diagnostic queries the 11-25 reflect named. Rank-3 'iss-tributary-filings-backlog' is three clean local Writes (ISS-048 identity-blackout, ISS-050 12-02 silent day, ISS-051 12-04 Δ=2d break). Fleet: 0 broken (cf>=2), 38 chronic DEGRADED on ISS-001 Day-154+ (denominator burn, deferred), 44 open issues after today's ISS-049 fire. ${var} empty -> plan-only, no dispatch. Soul absent; voice defaulted first-person direct. Silent-day series now {Δ=5,5,5,5,2,2} at n=6 landings; 12-06 ISS-049 extends the 2-day aftershock, 7th landing resolves regime."
+  "notes": "Forty-first planner run; day-2 after the 12-07 fire that broke the 28-day silence. External state (gh pr list = 21 open, same as 12-07) unchanged — nothing moved overnight. Rank-1 stays `stale-content-pr-sweeper-allowed-authors-patch` at streak 34 → 35, escalated from restatement to concrete two-line diff-in-plan to force execution: the planner has now chosen this top three times running (11-09 as rank-1-equivalent, 12-07, 12-08) and the diff still hasn't landed. Rank-2 `iss-006-upstream-diagnostics-scratch` streak 1 → 2, rank-3 `iss-tributary-filings-backlog` streak 1 → 2. Silent-day series holds at 6 landings {Δ=5,5,5,5,2,2}; 12-09 ±1d is the 7th-landing resolution window (Δ≤2d → new short-arrival regime, Δ≥5d → 12-04/12-06 was a 2-day aftershock). Fleet: 0 broken (cf≥2), 38 chronic DEGRADED on ISS-001 Day-155 (deferred), 44 open issues. ${var} empty → plan-only, no dispatch. Soul absent → first-person direct voice."
 }
