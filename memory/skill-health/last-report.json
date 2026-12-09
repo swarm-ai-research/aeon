@@ -4,11 +4,11 @@
   "prev_hash": "e27c0ac60367e7e5",
   "classification_identical_to_prev": true,
   "last_notified_at": "2026-12-08T19:31:36Z",
-  "last_run_at": "2026-12-08T19:31:36Z",
-  "prev_run_at": "2026-12-05T19:52:27Z",
-  "prev_notified_at": "2026-12-05T19:52:27Z",
-  "elapsed_since_prev_notify_hours": 71.65,
-  "steady_state_day": 156,
+  "last_run_at": "2026-12-09T18:14:48Z",
+  "prev_run_at": "2026-12-08T19:31:36Z",
+  "prev_notified_at": "2026-12-08T19:31:36Z",
+  "elapsed_since_prev_notify_hours": 22.72,
+  "steady_state_day": 157,
   "classification": {
     "critical": [],
     "degraded": [
@@ -62,18 +62,19 @@
     ],
     "no_data": [
       "ai-framework-watch",
+      "jsonrender",
       "run-frequency-guard"
     ]
   },
-  "systemic": "SYSTEMIC: ISS-001 OAuth-outage denominator burn Day-156 — all 38 DEGRADED share zero-token last_error tails from 2026-06-06 to 06-20 outage; every skill last_status=success, cf=0, success_rate 0.01-0.52 driven entirely by historical failure denominator. 7d skill-runs: 29/29 completed succeeded, 0 failed, 4 in-progress (this skill-health run + 3 evening batch skills mid-flight).",
-  "delta_vs_prev": "Byte-identical classification to 12-05 NOTIFY at hash e27c0ac60367e7e5. 156th consecutive steady-state day (+3d since 12-05). Elapsed since last notify: 71.65h (> 24h daily-reminder cadence). Gate: NOTIFY. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues with detected_by=skill-health exist to reconcile (all 45 open issues owned by other detectors: ISS-001 self-review; ISS-002/005/009-018 + ISS-027 skill-evals; ISS-006 + ISS-019..049 batch-health). INDEX.md open-count 45 (+1 since 12-05 — ISS-049 filed by batch-health on 12-06 for the 8-skill 06-07:30Z morning outage with 09:15Z recovery wave).",
+  "systemic": "SYSTEMIC: ISS-001 OAuth-outage denominator burn Day-157 — all 38 DEGRADED share zero-token last_error tails from 2026-06-06 to 06-20 outage; every skill last_status=success, cf=0, success_rate 0.01-0.52 driven entirely by historical failure denominator. 7d skill-runs: 34/37 completed succeeded, 0 failed, 3 in-progress (this skill-health run + today's 18Z evening batch mid-flight).",
+  "delta_vs_prev": "Byte-identical classification to 12-08 NOTIFY at hash e27c0ac60367e7e5. 157th consecutive steady-state day (+1d since 12-08). Elapsed since last notify: 22.72h (< 24h daily-reminder cadence). Gate: NOOP. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues with detected_by=skill-health exist to reconcile (all 45 open issues owned by other detectors: ISS-001 self-review; ISS-002/005/009-018 + ISS-027 skill-evals; ISS-006 + ISS-019..049 batch-health). INDEX.md open-count 45 (unchanged since 12-08). NEW observation: NO_DATA list grew from 2 to 3 — jsonrender added to aeon.yml in commit 123725b (2026-12-08T19:36:18Z, 5 min after prev skill-health finished); NO_DATA does not contribute to the hash so steady-state is preserved.",
   "issues_filed_this_run": [],
   "issues_resolved_this_run": [],
   "issues_resolved_by_other_detectors_since_prev_run": [],
-  "issues_filed_by_other_detectors_since_prev_run": ["ISS-049"],
+  "issues_filed_by_other_detectors_since_prev_run": [],
   "open_issues_per_index": 45,
   "open_issues_per_filesystem": 45,
-  "open_issues_delta_since_prev_notify": 1,
+  "open_issues_delta_since_prev_notify": 0,
   "open_issues_ids": [
     "ISS-001","ISS-002","ISS-005","ISS-006","ISS-009","ISS-010","ISS-011","ISS-012","ISS-013",
     "ISS-014","ISS-015","ISS-016","ISS-017","ISS-018","ISS-019","ISS-020","ISS-021","ISS-022",
@@ -81,22 +82,23 @@
     "ISS-032","ISS-033","ISS-034","ISS-035","ISS-036","ISS-037","ISS-038","ISS-039","ISS-040",
     "ISS-041","ISS-042","ISS-043","ISS-044","ISS-045","ISS-046","ISS-047","ISS-048","ISS-049"
   ],
-  "notify_decision": "NOTIFY — hash unchanged (e27c0ac60367e7e5, Day-156 steady-state) but elapsed 71.65h > 24h daily-reminder cadence per SKILL.md step 5. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues detected_by=skill-health exist to reconcile.",
-  "skill_runs_status": "OK — cron-state.json + skill-runs 168h agree. 29/29 completed runs succeeded, 0 failed, 4 in-progress (expected: today's 18Z/19Z evening batch mid-flight incl. this skill-health run). No persistent failures; every skill last_status=success. 92nd consecutive day at anomalies.failing=[] on the live-regression channel.",
+  "notify_decision": "NOOP — hash unchanged (e27c0ac60367e7e5, Day-157 steady-state) AND elapsed 22.72h < 24h daily-reminder cadence per SKILL.md step 5. No notification queued. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues detected_by=skill-health exist to reconcile.",
+  "skill_runs_status": "OK — cron-state.json + skill-runs 168h agree. 34/37 completed runs succeeded, 0 failed, 3 in-progress (expected: today's 18Z evening batch mid-flight incl. this skill-health run). No persistent failures; every classified skill last_status=success. 93rd consecutive day at anomalies.failing=[] on the live-regression channel.",
   "top_5_stalest_degraded_by_days_since_last_success": [
-    {"skill": "skill-repair", "days_since_last_success": 171.6, "last_success": "2026-06-20T06:21:00Z"},
-    {"skill": "skill-evals", "days_since_last_success": 86.4, "last_success": "2026-09-13T10:36:53Z"},
-    {"skill": "compute-macro-correlate", "days_since_last_success": 72.5, "last_success": "2026-09-27T07:41:30Z"},
-    {"skill": "changelog", "days_since_last_success": 50.1, "last_success": "2026-10-19T17:13:46Z"},
-    {"skill": "memory-flush", "days_since_last_success": 43.5, "last_success": "2026-10-26T06:46:09Z"}
+    {"skill": "skill-repair", "days_since_last_success": 172.5, "last_success": "2026-06-20T06:21:00Z"},
+    {"skill": "skill-evals", "days_since_last_success": 87.3, "last_success": "2026-09-13T10:36:53Z"},
+    {"skill": "compute-macro-correlate", "days_since_last_success": 73.4, "last_success": "2026-09-27T07:41:30Z"},
+    {"skill": "changelog", "days_since_last_success": 51.0, "last_success": "2026-10-19T17:13:46Z"},
+    {"skill": "milestone-tracker", "days_since_last_success": 44.2, "last_success": "2026-10-26T13:00:00Z"}
   ],
   "novel_transient_signals_not_escalated": [
-    "156th consecutive steady-state day for skill-health hash e27c0ac60367e7e5. Prior NOTIFY cadence: 11-28 (72.72h) -> 12-05 NOTIFY (167.85h — longest gap since steady-state began) -> 12-08 NOTIFY (71.65h — back to nominal 3d cadence after 12-05 recovered the 18Z slot).",
-    "ai-framework-watch + run-frequency-guard 150th consecutive silent day per [[enabled-skills-can-never-dispatch]] (+3d since 12-05 run).",
-    "Weekly-skill staleness census advances +3d on top-5 buckets since 12-05: skill-repair 168.2 -> 171.6, skill-evals 83.1 -> 86.4, compute-macro-correlate 69.2 -> 72.5, changelog 46.8 -> 50.1, memory-flush 40.2 -> 43.5. changelog crossed 50d threshold this window. No new bucket thresholds crossed above 50d.",
-    "INDEX.md open-count +1 since 12-05 — ISS-049 filed 12-06 by batch-health for the 8-skill 06-07:30Z morning outage with 09:15Z recovery wave; 29th tributary of ISS-006, first morning-silent-with-afternoon-recovery sub-shape at n=1 per planner 12-08 log.",
-    "skill-health own slot: previous dispatch 2026-12-05T19:52:27Z; today's 2026-12-08T19:31:36Z fire at nominal 19Z — 71.65h gap matches the 18Z/19Z slot resuming daily cadence after the 11-29 through 12-04 silence window closed on 12-05."
+    "157th consecutive steady-state day for skill-health hash e27c0ac60367e7e5. Prior NOTIFY cadence: 12-05 NOTIFY (167.85h — longest gap since steady-state began) -> 12-08 NOTIFY (71.65h) -> 12-09 NOOP (22.72h < 24h daily cadence gate).",
+  "ai-framework-watch + run-frequency-guard 151st consecutive silent day per [[enabled-skills-can-never-dispatch]] (+1d since 12-08 run).",
+    "jsonrender added to aeon.yml as enabled: true in commit 123725b (2026-12-08T19:36:18Z); first appearance in the skill-health enabled-list today, NO_DATA class because cron-state has no entry yet. NO_DATA does not contribute to the hash so steady-state is preserved. Suggested action per SKILL.md step 2: DISPATCH-SKILL to confirm it dispatches on its configured schedule — jsonrender has no schedule field in aeon.yml (only enabled: true) so verify whether it is wired as a workflow_dispatch-only skill or if the schedule is defined elsewhere.",
+    "Top-5 stalest DEGRADED buckets +1d advance from 12-08: skill-repair 171.6 -> 172.5, skill-evals 86.4 -> 87.3, compute-macro-correlate 72.5 -> 73.4, changelog 50.1 -> 51.0; milestone-tracker 43.2 -> 44.2 replaces memory-flush 43.5 -> 44.5 in bucket-5 (milestone-tracker last_success 2026-10-26T13:00:00Z sits 44.21d vs memory-flush at 44.49d — bucket-5 is a tight contest).",
+    "INDEX.md open-count unchanged at 45 since 12-06 ISS-049 filing. No new tributaries landed on 12-07/12-08/12-09 for any ISS- series. Planner 12-08 flagged ISS-050 (identity-blackout) + ISS-051 (12-04 Δ=2d break) as owed filings but neither landed in memory/issues/ yet.",
+    "skill-health own slot: previous dispatch 2026-12-08T19:31:36Z; today's 2026-12-09T18:14:48Z fire — 22.72h gap matches the 18Z/19Z slot continuing daily cadence."
   ],
-  "notify_delivery_note": "Notification queued via ./notify to .pending-notify/; post-run delivery will fan out to configured channels. Log entry written to memory/logs/2026-12-08.md.",
+  "notify_delivery_note": "NOOP — no notification queued, no .pending-notify/ file written. Log entry recorded SKILL_HEALTH_NOOP in memory/logs/2026-12-09.md.",
   "prompt_injection_flag": "None. cron-state.json, aeon.yml, memory/skill-health/*.json, memory/issues/INDEX.md, memory/logs/ (multiple days), ./scripts/skill-runs JSON output all structured/data-only; no untrusted natural-language content ingested this run."
 }
