@@ -1,12 +1,20 @@
-PR review complete.
+## Summary
 
-**Verdict: APPROVE** — `swarm-ai-research/swarm#670` at head `79bcd00e`. Confidence **5/5**.
+Executed `skills/pr-review/SKILL.md` with `var=swarm-ai-research/swarm` under the merge-gate reviewer policy.
 
-**Evidence**
-- All 23 CI checks SUCCESS: lint, type-check (`mypy swarm/`), test (3.10/3.11 compat, 3.12 full), Memory Tests (3.10/3.11/3.12) + Memory Baseline Validation, CodeQL (python + js/ts), invariants, kb-graph-check, core-import, viz, render-verify, agentgit-gate, quality-gate, Vercel preview.
-- Delta since prior 12-05 review at `35a28669`: single commit `fix(experiments): type-check the learned detector packages` — 7 files, +39/-25, mypy annotations + behaviour-preserving `float(...)` casts + 1 local-scope rename (`members` → `suspects` in `experiments/graph_structural_roc.py:generate_overlapping_coalitions`). No audited-path semantics change.
-- PR body documents bit-identical default outputs for both generators vs `main`; new tests added for each new opt-in option (`inbound_ratio`, `cross_coalition_density`, `gaming_from_onset`, `initial_quality_std`, `hard` panel/preset); committed `lite_weights.json` files are the retrained versions.
+**Verdict on swarm-ai-research/swarm#670**: **APPROVE** — 5/5
 
-**Decision rationale** (operator merge-gate mapping): no critical security/correctness risk is present; type-check, lint, and test coverage are green on the change itself; new tests back the new surface → `APPROVE`.
+Key findings:
+- Queue was 1 open PR (#670 at new head `79bcd00e`, +2284/-9 across 22 files); last reviewed 12-05 at `35a28669` so no dedup skip.
+- Production surface is a single file: `swarm/detection/degradation.py` +35/-2. The rest is net-new `experiments/coalition_ml/` + `experiments/degradation_ml/` research code, not installed in the package (`pyproject.toml` only includes `swarm*`/`swarm_gym*`).
+- Default behavior preservation audited: both new `StreamConfig` fields default to no-op, both guarded branches reduce to pre-PR expressions, and both arms of the rewritten branch consume exactly one `rng.normal` call per epoch so the RNG stream is preserved regardless of path. The `elif → if` conversion is semantically identical because the three branches partition on `is_deg`.
+- Test coverage: new tests for both hardening knobs (`test_gaming_from_onset_keeps_benchmark_coupled_before_onset`, `test_initial_quality_std_spreads_starts_and_preserves_drop`, `test_hard_preset_sets_both_options`) plus `test_hardening_knobs_close_the_shortcuts_and_keep_the_default_prefix` which locks in bit-identical-default for the graph generator.
+- CI: all 23 checks SUCCESS at head `79bcd00e` (lint, type-check, test 3.10/3.11/3.12, CodeQL py+js, memory tests + baseline, invariants, kb-graph-check, quality-gate, Vercel).
 
-**Post status**: `addPullRequestReview` returned 403 `Resource not accessible by integration` — standing swarm aeon-app write-block (Day-69+, 34th consecutive skip-post cycle). Review captured to `memory/logs/2026-12-08.md`; notification suppressed since the only PR this run had its post blocked.
+Nothing meets the operator's BLOCK or REQUEST_CHANGES bars; evidence is sufficient and risk is low.
+
+**Posting status**: `gh pr review` returned `403 Resource not accessible by integration` — Day-72+ `aeon-app-no-write-on-swarm-repo` write-block, 34th consecutive full-skip-post cycle. Verdict logged only.
+
+**Files modified**: `memory/logs/2026-12-09.md` (new).
+
+**Follow-up** (unchanged): install the aeon GitHub App with `pull_requests: write` on `swarm-ai-research/swarm` or document the repo as report-only; also the outstanding SKILL patch at MEMORY.md action-queue line 62 (gate `memory/triaged-prs.json` write on successful post confirmation).
