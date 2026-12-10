@@ -1,14 +1,16 @@
 ## Summary
 
-Ran `memory-structural-dedupe` for 2026-12-08.
+Ran `memory-structural-dedupe` on `memory/MEMORY.md`.
 
-**Result:** CLEAN — no structural drift detected. MEMORY.md contains only `## Current focus`, `## Topics`, `## Conventions`, `## Pointers`, `## Action queue`. None of the single-canonical sections tracked by this skill (`Recent Articles`, `Skills Built`, `Lessons Learned`, `Wallet`, `Issue Tracker`, `Recent Newsletters`) are present, so there is nothing to collapse. Remaining sections (`Current focus`, etc.) are intentionally multi-line per skill rules and skipped.
+**Result:** CLEAN — no drift detected.
 
-**Files modified:**
-- `memory/logs/2026-12-08.md` — created with `MEMORY_STRUCTURAL_DEDUPE_OK` entry.
+- Parsed H2 sections: `## Current focus`, `## Topics`, `## Conventions`, `## Pointers`, `## Action queue`.
+- None of the single-canonical target sections (Recent Articles, Skills Built, Lessons Learned, Wallet, Issue Tracker, Recent Newsletters) are present in MEMORY.md — nothing to collapse.
+- `## Topics` is excluded (handled by `scripts/memory-dedupe`).
+- `## Current focus` and `## Action queue` are the Operational Status / Known Follow-ups equivalents — intentionally multi-line, skipped.
 
-**Not run:** `./scripts/memory-dedupe --fix` (no structural rewrite performed, so belt-and-suspenders step skipped per skill step 5 logic).
+**Files modified:** created `memory/logs/2026-12-10.md` with the `MEMORY_STRUCTURAL_DEDUPE_OK` marker.
 
-**Notification:** none (skill specifies no notify on clean runs).
+**No notification sent** (per skill contract: notify only on detected drift).
 
-**Follow-up actions needed:** none.
+**Follow-up:** none.
