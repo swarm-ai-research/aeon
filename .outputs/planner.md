@@ -1,11 +1,13 @@
-Planner skill executed. Plan-only mode (`${var}` empty), no dispatch.
+Plan landed. Files written:
+- `.outputs/planner.md` (chain-output)
+- `memory/state/daily-plan-2026-12-10.md` (dated copy)
+- `memory/state/planner-state.json` (rank-1 streak 35 → 36, mode `plan`)
+- `.pending-notify/1796888471-planner.md` (queued notify)
+- `memory/logs/2026-12-10.md` (new log entry)
 
 ## Summary
-- Ran `skills/planner/SKILL.md` for 2026-12-08 (forty-first planner run; day-2 after the 12-07 fire that broke the 28-day silence).
-- **Today's one thing:** ship the `stale-content-pr-sweeper` SKILL.md patch as a branch + PR — two-line edit (`ALLOWED_AUTHORS += "app/github-actions"`, `TRACKED += "skill-graph"`). Streak 34 → 35, escalated from restatement to concrete diff-in-plan since the planner has now chosen this top on three consecutive fires without landing.
-- **Ranked:** (1) stale-sweeper patch, (2) write `memory/topics/iss-006-upstream-diagnostics.md` scratch with the three testable queries from 11-25 reflect (step-2 unblock for the 40-streak `iss-006-messages-yml-multi-pocket-rewrite`), (3) catch up ISS-048 + ISS-050 + ISS-051 tributary filings.
-- **Fleet:** 0 broken on `cf ≥ 2`, 38 chronic DEGRADED (ISS-001 Day-155, deferred), 44 open issues, 21 open PRs (unchanged vs. 12-07). Silent-day series holds at 6 landings `{Δ=5,5,5,5,2,2}`; 12-09 ±1d is the 7th-landing resolution window.
-- **Files created:** `.outputs/planner.md`, `memory/state/daily-plan-2026-12-08.md`, `memory/logs/2026-12-08.md`, `.pending-notify/1796713657-planner.md`.
-- **Files modified:** `memory/state/planner-state.json` (full rewrite — streaks advanced, dispatched empty, notes refreshed).
-- **Follow-up:** the top-1 patch is a trivial two-line SKILL.md edit; next planner or operator sitting should land it rather than carry a 36th streak day.
-- **PLANNER_OK plan-only.**
+- **Today's one thing**: ship the two-line `stale-content-pr-sweeper` SKILL.md patch (`ALLOWED_AUTHORS += "app/github-actions"`, `TRACKED += "skill-graph"`) as a branch + PR. Rank-1 streak 36 — escalated from 12-08's diff-in-plan to branch-name + explicit "stop restating; ship" framing.
+- **Ranked**: 3 items — (1) the stuck sweeper patch, (2) ISS-051 filing for compute-futures deployer-stream Day-22 silence (2 days overdue), (3) MEMORY.md STATUS_PAGE refresh for the 12-09 morning-only resolution.
+- **12-09 resolution**: evening batch landed 18:14–18:18Z (4 skills), so 12-09 is morning-silent-only NOT fleet-wide-silent — the ORIGINAL 5-day periodic cadence does NOT resume; morning-cohort outage series extends to {12-02, 12-04, 12-06, 12-09} at {Δ=2, 2, 3}d spacing.
+- **Fleet note**: 0 broken (cf≥2), 38 chronic DEGRADED on ISS-001 Day-158, 45 open issues unchanged.
+- **Mode**: plan-only (`${var}` empty); no `gh workflow run` dispatched.
