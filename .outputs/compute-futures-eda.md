@@ -1,15 +1,16 @@
 ## Summary
 
-Ran `skills/compute-futures-eda/SKILL.md` — exited cleanly at step 1's double-write guard.
+Ran `skills/compute-futures-eda/SKILL.md` on 2026-12-10. Latest proof CSV on the `fleet-state` branch is `memory/gitlawb-compute-futures-proofs/2026-11-18.csv` and `memory/topics/compute-futures-eda/2026-11-18.md` already exists, so SKILL step-1's double-write guard fires: exit cleanly, no commit, no notify.
 
-**What happened:**
-- Fetched `origin/fleet-state` and checked out `memory/gitlawb-compute-futures-proofs/` (succeeded; 140 CSV files present).
-- Latest CSV: `memory/gitlawb-compute-futures-proofs/2026-11-18.csv`.
-- Latest existing report: `memory/topics/compute-futures-eda/2026-11-18.md` — same SWEEP_DATE.
-- Per SKILL.md: "If the latest CSV's date is the same as the most recent file in `memory/topics/compute-futures-eda/`, exit cleanly — already analyzed, don't double-write." Exited without running the EDA pipeline, committing, or notifying.
+**Material observation (not a new EDA finding — scope-adjacent):** deployer-stream silence is now Day 22 (11-18 → 12-10), extending the longest post-emitter window on record. ISS filing under category `unknown` remains overdue per the n=3-consecutive-miss + 7d-past-2x-cadence thresholds carried over from the 12-08 reflect.
 
-**Files created/modified:**
-- `memory/logs/2026-12-08.md` (new) — log entry noting the no-op exit and the 20-day deployer-sweep gap.
+**Files touched:**
+- Created `memory/logs/2026-12-10.md` with the skip + silence-day-22 log entry.
 
-**Follow-up:**
-- No new CSV proof since 2026-11-18 (20-day gap as of today). The gap sits inside the ISS-006 fleet-wide-silent-day window (12-02 + 12-04 per MEMORY.md), so the deployer's sweep-and-push cadence is probably caught in the same upstream dispatcher regime. No action owed from this skill — it correctly guards against double-writing on an unchanged proof. Next landing will be surfaced automatically on the next scheduled fire once the deployer resumes pushing to `fleet-state`.
+**Files NOT touched (correct per skill constraints):**
+- No new `memory/topics/compute-futures-eda/*.md` (double-write guard).
+- No commit, no notification, no EDA pipeline run.
+
+**Follow-up actions needed:**
+- File the overdue ISS ticket for the compute-futures deployer-stream silence (category `unknown`) on the next self-review pass — this is a cross-skill action, outside this skill's scope.
+- Unblock the EDA backlog (11-15 and 11-17 individual per-day filings, plus whatever next CSV lands) by restoring the deployer's CSV emission.
