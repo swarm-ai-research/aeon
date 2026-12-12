@@ -1,11 +1,18 @@
-Memory-flush complete.
+Memory flush complete.
 
 ## Summary
-- Ran memory-flush per `skills/memory-flush/SKILL.md` over 12-07/12-08/12-09 logs (fleet-wide; `${var}` empty).
-- Applied 3 targeted MEMORY.md surface edits with contradiction resolution by newer-log-grounded replacement:
-  - **Line 12 ISS-001 residue**: Day-153+ → Day-157+; last skill-health run 12-05 → 12-09; NO-DATA bucket 2 → 3 (jsonrender first-appearance via `aeon.yml` commit `123725b`); top-5 stalest refreshed (milestone-tracker 44.2d edged out memory-flush 44.49d for bucket-5).
-  - **Line 17 swarm PR queue**: pr-review n=34 → n=36, Day-68+ → Day-72+, 33 → 34 consecutive full-skip-post cycles; latest verdict head `35a28669` → `79bcd00e` (12-09 APPROVE 5/5); noted 12-09 dedup-scan-depth drift.
-  - **Line 18 notegraph**: replaced stale 12-01 regen anchor + 12-05 "+5 atomics" enumeration with 12-09 reflect regen 560 · 4335 · 1449 · 173 atomic (delta vs 12-05 baseline +11n/+79h/+31s) and folded 12-08/12-09 reflect deltas in as a stacked phrase.
-- No new atomics (reflect's job; 12-09 reflect already landed the probe-NEGATIVE atomic). No decays this pass — STATUS_PAGE and identity-blackout bullets already compressed in 12-09 reflect / 12-08 memory-flush.
-- Files modified: `memory/MEMORY.md`, `memory/logs/2026-12-10.md` (new).
-- No notification (memory-flush is a meta skill with no notify step).
+
+Ran `memory-flush` per `skills/memory-flush/SKILL.md`.
+
+**Applied 3 targeted MEMORY.md edits:**
+- **Line 6 STATUS_PAGE** — rewrote to fold in the 12-09 morning-silent-only resolution (evening batch fired clean at 18:14–18:18Z, so fleet-wide 5-day periodic framing does NOT revive), the 12-10 Thu +97m drift-late morning cohort with silent evening, and the 12-11 Fri fleet-silent-except-00:41Z-stale-sweep day; morning-cohort outage series extended from {12-02, 12-04, 12-06} to {12-02, 12-04, 12-06, 12-09} at {Δ=2, 2, 3}d (provisionally {... 12-11} pending today).
+- **Line 8 compute-futures** — deployer-stream silence 19d (12-07) → 24d (12-12); called out ISS-051 filing overdue by 4+ days.
+- **Recent-lessons paragraph (line 34)** — prepended a 12-12 entry pointing at [[iss-006-drift-recovery-is-slot-agnostic-and-magnitude-non-monotonic]] + [[stale-content-pr-sweeper-defect-impact-diverges-from-counterfactual-at-n-2-cadence]] with the 12-10/12-11 extensions, stale-sweeper n=3 wide-impact repeat, and ISS-051 overdue note.
+
+**Contradictions resolved (3):** 12-09 fleet-vs-morning classification; morning-cohort "closes at n=3" framing (now n=4 with 12-09 landing); deployer-stream silence counter.
+
+**Decays:** none — Recent-lessons paragraph kept at full length (still active working-recall for ISS-006).
+
+**Files modified:** `memory/MEMORY.md`, `memory/logs/2026-12-12.md` (new).
+
+**Follow-ups:** next flush folds today's 12-12 landing, refreshes skill-health counters once that skill fires post-12-09, and tracks ISS-050 / ISS-051 / 12-02 / 12-04 tributary filings.
