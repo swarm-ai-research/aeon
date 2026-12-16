@@ -1,11 +1,10 @@
+MEMORY.md is clean — none of the single-canonical sections the skill watches (Recent Articles, Skills Built, Lessons Learned, Wallet, Issue Tracker, Recent Newsletters) are present in the current pointer-only index structure, so there is no structural row accumulation to collapse. Logged and stopped per the skill's "if clean" branch; no notification sent.
+
 ## Summary
-
-Ran `memory-structural-dedupe` on 2026-12-12. None of the six single-canonical sections the skill targets (`## Recent Articles`, `## Skills Built`, `## Lessons Learned`, `## Wallet`, `## Issue Tracker`, `## Recent Newsletters`) exist in the current pointer-only `memory/MEMORY.md` — its sections are `## Current focus`, `## Topics`, `## Conventions`, `## Pointers`, `## Action queue`, all intentionally multi-line and outside this skill's scope.
-
-- **Drift detected:** none
-- **Sections rewritten:** 0
-- **Pointer dedupe (`./scripts/memory-dedupe --fix`):** skipped per step-5 gating (only runs after structural rewrite)
-- **Notification:** suppressed per step-3 (no drift → no notify)
-- **Files created:** `memory/logs/2026-12-12.md` with `MEMORY_STRUCTURAL_DEDUPE_OK` marker
-
-Follow-up: the skill's single-canonical section list is legacy — it predates the pointer-only index refactor and currently has nothing to bind to. Worth flagging on the next memory-flush whether the skill should be retired or re-scoped to the active section set (e.g. defensively verifying `## Topics` and `## Action queue` structural integrity), but no action is owed from this run.
+- **Skill executed:** `memory-structural-dedupe`
+- **Result:** `MEMORY_STRUCTURAL_DEDUPE_OK` — all sections clean (zero drift)
+- **Files created:** `memory/logs/2026-12-16.md`
+- **Files modified:** none
+- **Pointer dedupe:** skipped (no structural rewrite triggered)
+- **Notification:** none sent (clean-state branch)
+- **Follow-up:** none — MEMORY.md's current pointer-only index structure doesn't expose any of the single-canonical sections this skill guards; if a future `reflect`/`memory-flush` cycle reintroduces `## Recent Articles` or `## Skills Built`, this skill will detect drift on the next 06:10Z Thu/Sat dispatch.
