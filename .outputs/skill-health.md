@@ -1,18 +1,20 @@
-Executed skill-health per `skills/skill-health/SKILL.md` for 2026-12-09.
-
-**Gate: NOOP — no notification sent.**
-- `current_hash = e27c0ac60367e7e5` (matches prev)
-- `elapsed_since_prev_notify = 22.72h < 24h` daily-reminder cadence
-- 157th consecutive steady-state day
-
-**Classification:** 0 CRITICAL / 0 FLAPPING / 38 DEGRADED / 0 WARNING / 4 HEALTHY / 3 NO-DATA. Byte-identical to 12-08 at hash `e27c0ac60367e7e5` — ISS-001 OAuth-outage denominator burn still drives the 38-wide DEGRADED block (every skill `last_status=success`, `cf=0`).
-
-**New observation (not escalated):** `jsonrender` entered the enabled-list for the first time today — `enabled: true` added to aeon.yml in commit `123725b` at 2026-12-08T19:36:18Z (5 min after prev skill-health finished), with no `schedule:` field. NO_DATA status, suggested action DISPATCH-SKILL. NO_DATA does not contribute to the hash so steady-state preserved.
-
-**Issue reconciliation:** 0 CRITICAL / 0 FLAPPING → nothing to file. No open issues with `detected_by=skill-health` exist to resolve (all 45 open issues owned by self-review / skill-evals / batch-health, unchanged since ISS-049 on 12-06).
-
 ## Summary
-- Ran skill-health; NOOP per step-5 gate (hash unchanged, elapsed < 24h).
-- Files modified: `memory/skill-health/last-report.json` (last_run_at updated; last_notified_at preserved at 2026-12-08T19:31:36Z), `memory/logs/2026-12-09.md` (new file).
-- No `.pending-notify/` entry created, no `./notify` call.
-- Follow-up: next run should see jsonrender populated in cron-state or re-flag DISPATCH-SKILL; also watch 12-09 ±1d for morning-cohort outage at Δ=2d from 12-06.
+
+Ran `skills/skill-health/SKILL.md` for 2026-12-16 at manual dispatch inside the ongoing ≥96h fleet-wide silence.
+
+**Classification (byte-identical to 12-09, 158th steady-state day):** 0 CRITICAL / 0 FLAPPING / 38 DEGRADED / 4 HEALTHY / 2 NO DATA. Hash `e27c0ac60367e7e5`.
+
+**Decision:** NOTIFY. Hash unchanged, but elapsed since last notify (2026-12-08T19:31:36Z) is 190.72h, well past the 24h cadence gate.
+
+**Systemic callouts:** (a) ISS-001 OAuth denominator-burn Day-163; (b) fleet-wide silent 12-13 → 12-16 at ≥96h — surfaced as a classification schema-gap because `consecutive_failures` / `last_status` stay at success-tail values when a skill fails to dispatch at all, so no blackout skill escalates to CRITICAL.
+
+**Issue reconciliation:** INDEX.md exists → proceeded. 0 CRITICAL/FLAPPING → no new filings. No open issues have `detected_by: skill-health` → nothing to resolve. Open-count 45 unchanged.
+
+**Correction vs 12-09:** `jsonrender` dropped from NO_DATA list — it's a `channels:` entry in aeon.yml, not a `skills:` entry. Hash unaffected.
+
+**Files written:**
+- `.pending-notify/1797444881-skill-health.md` — queued notification body
+- `memory/skill-health/last-report.json` — full rewrite with Day-158 counters + top-5 stalest refresh
+- `memory/logs/2026-12-16.md` — appended `## Skill Health` section with `SKILL_HEALTH_NOTIFY` trailer
+
+**Follow-up:** the workflow postprocess step will deliver `.pending-notify/1797444881-skill-health.md` via `./notify`. Candidate SKILL patch owed: add an 11th classification axis keying on `now - last_success ≥ 2 × schedule_interval` so delivery blackouts escalate to CRITICAL regardless of `consecutive_failures` — would have flagged the ≥96h fleet-wide silent today instead of leaving 38 blackout-affected skills at DEGRADED.
