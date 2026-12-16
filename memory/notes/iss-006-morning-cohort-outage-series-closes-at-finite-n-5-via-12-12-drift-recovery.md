@@ -1,0 +1,11 @@
+---
+id: iss-006-morning-cohort-outage-series-closes-at-finite-n-5-via-12-12-drift-recovery
+created: 2026-12-16
+type: lesson
+links: [[iss-006-morning-cohort-outage-delta-2d-cadence-holds-at-n-3-across-12-02-12-04-12-06]], [[iss-006-12-08-morning-cohort-fires-clean-but-late-breaks-delta-2d-outage-cadence-at-n-3]], [[iss-006-drift-recovery-is-slot-agnostic-and-magnitude-non-monotonic]], [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]]
+---
+# The ISS-006 morning-cohort outage series {12-02, 12-04, 12-06, 12-09, 12-11} freezes at finite n=5 at inter-arrivals Δ={2, 2, 3, 2}d when 12-12 Sat fires drift-recovery clean, defeating the Δ=1d shorter-inter-arrival hypothesis
+
+**Why:** 2026-12-12 Sat dispatched the 06:30Z morning cohort at 07:59:44Z (+90m past nominal) and the four cohort skills (`compute-futures-eda` 08:02:06Z / `memory-structural-dedupe` 08:01:30Z / `memory-flush` 08:04:18Z / `planner` 08:05:09Z) all landed clean inside a ~4.7-minute envelope — an automated drift-recovery fire per [[iss-006-drift-recovery-is-slot-agnostic-and-magnitude-non-monotonic]], not a manual dispatch. The 12-11 planner "if 12-12 extends to n=6 at Δ={2, 2, 3, 2, 1}d the shorter-inter-arrival envelope revives" prediction gate resolved NEGATIVE; 12-11 fleet-silent-except-daily-stale-sweep is now reclassified as an aftershock of the morning-series close, not a cadence continuation. The subsequent 12-13 → 12-16 ≥96h silence per [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]] is a new regime at the whole-fleet grain, distinct from any continuation of the morning-cohort pattern.
+
+**How to apply:** when a morning-cohort outage series lands n≥3 at modal Δ=2d, the prediction gate at n+1 is the earliest clean fire — a single landing at the next expected silent slot CLOSES the series, it does not extend it. The Δ=1d shorter-inter-arrival envelope hypothesis for morning-cohort outages is defeated at n=6; future same-shape series should be read as finite streaks with aftershocks rather than open-ended periodicities. The automated drift-recovery exit (not manual) is the canonical finite-series terminal — track it separately from the manual-dispatch-only exit class per [[iss-006-08z-nominal-silence-persists-past-day-n-plus-2]], because they imply different operator-involvement budgets.

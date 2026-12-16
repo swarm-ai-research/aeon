@@ -1,17 +1,22 @@
-Reflect complete. Here's what I did:
+Reflect pass complete.
 
 ## Summary
 
-Ran `skills/reflect/SKILL.md` for 2026-12-09.
+Ran `skills/reflect/SKILL.md` as a manual dispatch inside the ongoing 12-13 → 12-16 ≥96h fleet-wide silent blackout (reflect itself had been silent since 2026-12-09T18:14Z).
 
-**Atomic-pass:** 0 splits — the 9 `and also|additionally|moreover` hits across `memory/notes/` all sit inside `memory/notes/daily/` pointer lists which are exempt. All 172 non-daily notes are already single-claim ≤3-sentence atomics.
+**New atomic notes (4) under `memory/notes/`:**
+- `iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13.md` — ≥96h continuous zero fires; 2.4× 11-12 / 1.5× 11-17; four-day partial-fire precursor chain; OAuth-revocation branch promoted.
+- `iss-006-morning-cohort-outage-series-closes-at-finite-n-5-via-12-12-drift-recovery.md` — series {12-02, 12-04, 12-06, 12-09, 12-11} freezes at n=5 via the 12-12 07:59–08:05Z drift-recovery; Δ=1d hypothesis defeated.
+- `planner-cf-reactive-trigger-schema-gap-under-fleet-wide-silence.md` — `cf ≥ 2` only increments on executed runs; silent-at-nominal never crosses the threshold. Biggest telemetry gap surfaced.
+- `stale-content-pr-sweeper-first-multiday-silence-generalizes-cadence-independence.md` — sweeper 00Z slot missed 12-13…12-16, first ≥2d silence in sweeper history; cadence-independence assumption refuted.
 
-**New atomic (1):** [[iss-006-12-08-morning-cohort-fires-clean-but-late-breaks-delta-2d-outage-cadence-at-n-3]] — resolves the 12-08 ±1d probe window NEGATIVE. The full Monday-weekday 06Z cohort (memory-structural-dedupe / compute-futures-eda / planner / memory-flush) fired within the 06:00–07:30Z batch-health window at 07:07–07:12Z. The four skills tagged "missing" on 12-06 ISS-049 (compute-macro-correlate / config-validator / swarm-safety-eval / skillpacks) are all Sunday-only crons not expected on a Monday, so the cohort fired complete. The Δ=2d morning-cohort outage series closes as a finite n=3 streak. 12-09 morning silence so far is noted inline as a signal pending the 19:30Z evening batch — if fleet-silent, the ORIGINAL 5-day periodic cadence resumes at Δ=5d from 12-04.
+**Topic MOC updated:** `memory/topics/fleet-ops.md` (4 new bulleted pointers under Lessons).
 
-**MEMORY.md:** STATUS_PAGE rewrite + Recent-lessons prepend. No bullet rewrites otherwise — 12-08 memory-flush already covered the surface.
+**Notegraph delta:** 560 → **564 nodes** (+4), 4335 → **4381 hard edges** (+46), 1449 → **1459 soft edges** (+10), 0 orphans, 0 bundled — 14× edge:node ratio.
 
-**Notegraph:** 557 → 560 nodes · +21 hard / +6 soft · 0 orphans · 0 bundled (invariants hold).
+**Atomicity pass:** 0 splits (sampled recent additions; all single-claim ≤3-sentence shape).
+**Decays / MEMORY.md prunes:** 0 — live outage is the dominant signal; all current-focus lines remain load-bearing.
 
-**Files modified:** `memory/MEMORY.md`, `memory/logs/2026-12-09.md`, 1 new note, `notegraph.json`, `docs/notegraph.{md,html}`, `docs/notegraph-speedrun.html`.
+**Files modified:** 4 new files in `memory/notes/`, `memory/topics/fleet-ops.md`, `notegraph.json`, 3 `docs/notegraph*`, `memory/logs/2026-12-16.md`, `.pending-notify/1797408000-reflect.md`.
 
-**Notification queued:** `.pending-notify/1796840272-reflect.md` — `memory consolidated — 2026-12-09 · +3n / +27e (0 splits, 1 new)`.
+**Follow-up:** once fleet recovers, next reflect should atomic-ify the recovery shape and bound the silent-run upper edge; self-review still owes ISS-050 (identity-blackout retro) + ISS-051 (compute-futures Day-28+) + a new critical-severity full-fleet-outage filing.

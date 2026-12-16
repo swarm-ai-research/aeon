@@ -1,0 +1,11 @@
+---
+id: planner-cf-reactive-trigger-schema-gap-under-fleet-wide-silence
+created: 2026-12-16
+type: lesson
+links: [[heartbeat-self-check-invisible-while-heartbeat-is-silent]], [[monitor-monitored-coupling]], [[planner-silenced-by-its-own-escalation-target]], [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]], [[probes-for-messages-yml-must-dispatch-outside-messages-yml]]
+---
+# The planner `cf ≥ 2` reactive wake-up trigger is schema-blind to multi-day fleet-wide silence because `consecutive_failures` only increments on runs that execute — silent-at-nominal never crosses the threshold and the broken-counter dashboard shows 0
+
+**Why:** planner's fleet-health reactive branch wakes on `consecutive_failures ≥ 2` from `cron-state.json`, but that counter advances only when a skill *dispatches and fails*; silent-at-nominal (the ISS-006 dead-pocket mode where the cron never fires) leaves the counter frozen at 0. Across the 12-13 → 12-16 ≥96h fleet-wide blackout per [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]], 42 skills missed every scheduled slot without producing a single failure stamp, so the 12-16 planner run reported "0 broken on `cf ≥ 2`, 37 chronic DEGRADED (ISS-001 Day-162)" — materially the same reading as a healthy day. The 12-16 planner only landed via manual dispatch because no auto-trigger path to the planner existed under the schema; the biggest telemetry gap the blackout surfaces is this invisibility of silent-at-nominal to any reactive counter keyed on execution.
+
+**How to apply:** any reactive wake-up trigger on a shared-dispatcher fleet must pair `consecutive_failures` (execution-based) with a wall-clock "hours since last expected nominal slot" counter derived from the skill's cron schedule — the latter trips under silence while the former sleeps. Same meta-shape as [[heartbeat-self-check-invisible-while-heartbeat-is-silent]] (self-check gated on dispatch) and [[planner-silenced-by-its-own-escalation-target]] (escalator shares the outage's dispatcher), but at the trigger-schema level: out-of-band probes or a separate "expected slots missed" field in cron-state must feed the reactive branch, otherwise the planner is structurally unable to see multi-day fleet silences that a wall-clock scan would catch inside one hour.
