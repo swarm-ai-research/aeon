@@ -1,12 +1,14 @@
-Sweep complete. Here is the result.
+Executed `stale-content-pr-sweeper` per `skills/stale-content-pr-sweeper/SKILL.md`.
 
-## Summary
+**Result:** 0 PRs closed, no notify sent.
 
-- Ran `stale-content-pr-sweeper` per `skills/stale-content-pr-sweeper/SKILL.md`; manual re-dispatch after today's 00:41Z nominal fire.
-- **Open PRs scanned:** 21.
-- **TRACKED-prefix candidates:** 6 notegraph PRs — #121 (12-01), #119 (11-24), #117 (11-15), #115 (11-08), #114 (10-29), #107 (10-26). All other open PRs use non-tracked prefixes (`skill-graph/*`, `skillpacks/*`, `aeon/*-pass-*`, `fix/*`).
-- **Author-allowlist eligible:** **0** — every TRACKED-prefix PR is authored by `app/github-actions`, not `aeonframework`, so the SKILL filters them all out.
-- **PRs closed:** 0. **Notifications sent:** 0 (steady-state exit per SKILL step 6).
-- **Counterfactual under the pending `app/github-actions` allowlist patch** (MEMORY.md action-queue line 53): #119/#117/#115/#114/#107 would close with survivor #121 (11d old) — extends [[stale-content-pr-sweeper-defect-impact-diverges-from-counterfactual-at-n-2-cadence]] to a 6th wide-impact landing.
-- **Files modified:** `memory/logs/2026-12-12.md` (append).
-- **Follow-up:** `ALLOWED_AUTHORS` patch remains unshipped; demoted to operator-blocked per 12-12 planner rank-3.
+- **Open PRs scanned:** 21
+- **TRACKED-prefix matches:** 6 (all `notegraph/*` — #121, #119, #117, #115, #114, #107)
+- **Passing author allowlist:** 0 (all authored by `app/github-actions`, not `aeonframework`)
+- **Groups → stale → closed:** 0 / 0 / 0
+- **Notify:** skipped (`n_closed === 0`)
+
+This is the 7th consecutive sweep at the "wide impact" shape under the known `ALLOWED_AUTHORS` defect — extends [[stale-content-pr-sweeper-defect-impact-diverges-from-counterfactual-at-n-2-cadence]]. The counterfactual patched run would close #119/#117/#115/#114/#107 (all ≥23d old) with #121 (16d) as survivor. Context: this manual dispatch also lands on Day-5 of the 12-13 → 12-17 fleet-wide silent blackout (sweeper's 00Z slot has missed 5 nights).
+
+**Files:** `memory/logs/2026-12-17.md` (new).
+**Follow-up:** `ALLOWED_AUTHORS` patch per MEMORY.md action-queue line 53 remains unshipped — operator-blocked per 12-12 planner.
