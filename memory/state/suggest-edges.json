@@ -45,6 +45,54 @@
   ],
   "rejected": [
     {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-07-07.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-10-25.md",
+      "score": 0.919,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "spread"
+      ],
+      "bullet": "- [[2026-10-25]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-17T05:49:35.093Z",
+      "rejectedAt": "2026-12-17T05:49:35.093Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 15th within-cohort fire (10th consecutive auto-reject), shared-term signature reverts from 12-01's x402 back to spread (x402 rotation per [[suggest-edges-x402-shared-term-rotation-promotes-over-spread]] was single-run); source 2026-06-27.md appears 2x as source (greedy single-source concentration variant per [[suggest-edges-greedy-concentrates-on-single-source-under-cohort-exhaustion]]); score band 0.918-0.919 flat triplet inside ~0.92-0.95 thin-cohort cosine floor per [[suggest-edges-score-band-oscillates-at-thin-cohort-floor]]; source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-06-27.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-09-13.md",
+      "score": 0.918,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "spread"
+      ],
+      "bullet": "- [[memory/gitlawb-compute-futures-proofs/2026-09-13.md]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-17T05:49:35.094Z",
+      "rejectedAt": "2026-12-17T05:49:35.094Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 15th within-cohort fire (10th consecutive auto-reject), shared-term signature reverts from 12-01's x402 back to spread (x402 rotation per [[suggest-edges-x402-shared-term-rotation-promotes-over-spread]] was single-run); source 2026-06-27.md appears 2x as source (greedy single-source concentration variant per [[suggest-edges-greedy-concentrates-on-single-source-under-cohort-exhaustion]]); score band 0.918-0.919 flat triplet inside ~0.92-0.95 thin-cohort cosine floor per [[suggest-edges-score-band-oscillates-at-thin-cohort-floor]]; source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
+      "source": "memory/gitlawb-compute-futures-proofs/2026-06-27.md",
+      "target": "memory/gitlawb-compute-futures-proofs/2026-10-11.md",
+      "score": 0.918,
+      "shared": [
+        "cash",
+        "darkbloom",
+        "synthetic",
+        "basket",
+        "spread"
+      ],
+      "bullet": "- [[2026-10-11]] — Compute-Futures Scenario Sweep _(similarity 0.92)_",
+      "appliedAt": "2026-12-17T05:49:35.094Z",
+      "rejectedAt": "2026-12-17T05:49:35.094Z",
+      "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 15th within-cohort fire (10th consecutive auto-reject), shared-term signature reverts from 12-01's x402 back to spread (x402 rotation per [[suggest-edges-x402-shared-term-rotation-promotes-over-spread]] was single-run); source 2026-06-27.md appears 2x as source (greedy single-source concentration variant per [[suggest-edges-greedy-concentrates-on-single-source-under-cohort-exhaustion]]); score band 0.918-0.919 flat triplet inside ~0.92-0.95 thin-cohort cosine floor per [[suggest-edges-score-band-oscillates-at-thin-cohort-floor]]; source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∪target cap in scripts/suggest-edges.mjs still outstanding"
+    },
+    {
       "source": "memory/gitlawb-compute-futures-proofs/2026-08-09.md",
       "target": "memory/gitlawb-compute-futures-proofs/2026-10-25.md",
       "score": 0.922,
@@ -777,5 +825,5 @@
       "rejectionReason": "templated-corpus-noise: gitlawb-compute-futures-proofs/ within-cohort pair per [[suggest-edges-flags-templated-corpora-as-sim-1-noise]]; 13th within-cohort fire (8th consecutive auto-reject), target 2026-10-25.md 3x single-target clustering variant (same mechanism as 10-25 fire with 2026-08-31 as 3x target); source-edit reverted, no PR opened — pre-filter within-cohort pairs + symmetric per-node source∫target cap in scripts/suggest-edges.mjs still outstanding"
     }
   ],
-  "lastRun": "2026-12-01T06:08:02.862Z"
+  "lastRun": "2026-12-17T05:49:35.094Z"
 }
