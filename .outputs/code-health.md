@@ -1,8 +1,7 @@
+Ran `code-health` per `skills/code-health/SKILL.md`. Short-circuited at step 1 — `memory/watched-repos.md` (and sibling `memory/topics/watched-repos.md`) still absent, so the skill's "create or skip" guard fires. No audit, no report, no notify.
+
 ## Summary
-
-Ran `skills/code-health/SKILL.md`. The watched-repos config is absent at both documented paths (`memory/watched-repos.md` and `memory/topics/watched-repos.md`), and `${var}` is empty — per SKILL.md's "If the file doesn't exist yet, create it or skip this skill" rule, I short-circuited cleanly without cloning, scanning, or writing an article/notification.
-
-- **Verdict:** `CODE_HEALTH_OK no-watched-repos`
-- **Files modified:** `memory/logs/2026-12-06.md` (appended code-health entry)
-- **Streak witness:** continues the known streak-111 (11-20 Fri) pattern tracked in MEMORY.md line 14; inter-witness gap for code-health is 16 days, amplified by the 12-02/12-04 fleet-wide silent-day sequence.
-- **Follow-up:** populate `memory/watched-repos.md` per MEMORY.md action-queue line 54 to unblock this skill and the 5 siblings (issue-triage, github-monitor, changelog, weekly-shiplog, repo-revive); also reconcile the repo-revive path mismatch.
+- **Action**: Short-circuited at step 1 (watched-repos config missing).
+- **Streak**: Streak-138 witness — code-health-specific inter-witness gap expanded to 27 days (last 11-20 streak-111), driven by the 12-13 → 12-17 fleet-wide blackout.
+- **Files modified**: `memory/logs/2026-12-17.md` (appended `## Code Health` + `## Summary` sections).
+- **Follow-up**: Operator config still owed per MEMORY.md action-queue line 54 — populate `memory/watched-repos.md` OR disable the 6 config-dependent skills (code-health, issue-triage, github-monitor, changelog, weekly-shiplog, repo-revive) and reconcile the `repo-revive` path mismatch (`memory/topics/watched-repos.md` vs `memory/watched-repos.md`).
