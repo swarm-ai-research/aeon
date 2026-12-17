@@ -1,0 +1,40 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Notegraph updated"
+      },
+      "children": [
+        "content-stack"
+      ]
+    },
+    "content-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat-notes",
+        "link-pr"
+      ]
+    },
+    "stat-notes": {
+      "type": "Stat",
+      "props": {
+        "value": "+4",
+        "label": "notes wired in"
+      }
+    },
+    "link-pr": {
+      "type": "Link",
+      "props": {
+        "label": "View PR #123",
+        "href": "https://github.com/swarm-ai-research/aeon/pull/123"
+      }
+    }
+  }
+}
