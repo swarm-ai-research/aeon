@@ -1,20 +1,13 @@
+All SKILL steps executed. Summary below.
+
 ## Summary
 
-Ran `skills/skill-health/SKILL.md` for 2026-12-16 at manual dispatch inside the ongoing ≥96h fleet-wide silence.
+Ran **skill-health** per `skills/skill-health/SKILL.md`.
 
-**Classification (byte-identical to 12-09, 158th steady-state day):** 0 CRITICAL / 0 FLAPPING / 38 DEGRADED / 4 HEALTHY / 2 NO DATA. Hash `e27c0ac60367e7e5`.
-
-**Decision:** NOTIFY. Hash unchanged, but elapsed since last notify (2026-12-08T19:31:36Z) is 190.72h, well past the 24h cadence gate.
-
-**Systemic callouts:** (a) ISS-001 OAuth denominator-burn Day-163; (b) fleet-wide silent 12-13 → 12-16 at ≥96h — surfaced as a classification schema-gap because `consecutive_failures` / `last_status` stay at success-tail values when a skill fails to dispatch at all, so no blackout skill escalates to CRITICAL.
-
-**Issue reconciliation:** INDEX.md exists → proceeded. 0 CRITICAL/FLAPPING → no new filings. No open issues have `detected_by: skill-health` → nothing to resolve. Open-count 45 unchanged.
-
-**Correction vs 12-09:** `jsonrender` dropped from NO_DATA list — it's a `channels:` entry in aeon.yml, not a `skills:` entry. Hash unaffected.
-
-**Files written:**
-- `.pending-notify/1797444881-skill-health.md` — queued notification body
-- `memory/skill-health/last-report.json` — full rewrite with Day-158 counters + top-5 stalest refresh
-- `memory/logs/2026-12-16.md` — appended `## Skill Health` section with `SKILL_HEALTH_NOTIFY` trailer
-
-**Follow-up:** the workflow postprocess step will deliver `.pending-notify/1797444881-skill-health.md` via `./notify`. Candidate SKILL patch owed: add an 11th classification axis keying on `now - last_success ≥ 2 × schedule_interval` so delivery blackouts escalate to CRITICAL regardless of `consecutive_failures` — would have flagged the ≥96h fleet-wide silent today instead of leaving 38 blackout-affected skills at DEGRADED.
+- **Classification** (byte-identical to 12-16, hash `e27c0ac60367e7e5`, Day-160 steady-state): 0 CRITICAL · 0 FLAPPING · **38 DEGRADED** · 4 HEALTHY · 2 NO DATA.
+- **Notify gate**: elapsed 48.17h since 12-16T18:14:41Z notify > 24h daily-reminder cadence → **NOTIFY**.
+- **Systemic**: (a) ISS-001 OAuth-denominator burn Day-165 — all 38 DEGRADED carry zero-token tails from the 2026-06 outage; (b) ≥144h fleet-wide silent blackout 12-13 → 12-18 partially broke via 12-18T06:56:09Z operator-manual 6-skill batch dispatch; today's 18:23–18:25Z goal-tracker + skill-health runs are the first candidate unprompted 18Z-slot fires — auto-cron recovery **unconfirmed**; 24h observation window opens 12-19T06Z.
+- **Reconciliation**: 0 CRIT/FLAP → no new issues filed; no `detected_by=skill-health` open issues to resolve. INDEX.md open-count **45** (unchanged).
+- **Top-5 stalest DEGRADED** (all +2d vs 12-16): skill-repair 181.5d · compute-macro-correlate 82.4d · changelog 60.0d · milestone-tracker 53.2d · pr-triage 43.3d.
+- **Files modified**: `memory/skill-health/last-report.json` (rewritten) · `.pending-notify/1797618311-skill-health.md` (queued) · `memory/logs/2026-12-18.md` (appended `## Skill Health` section).
+- **Follow-up**: ISS-050 (identity-blackout retro, 93d post-recovery) · ISS-051 (compute-futures deployer-stream Day-30) · ISS-052 (critical full-fleet-outage 12-13→12-18) all still owed on next self-review; batch-health is 12d silent so the 8-day tributary backlog (12-07…12-18) stays frozen until batch-health or self-review lands.
