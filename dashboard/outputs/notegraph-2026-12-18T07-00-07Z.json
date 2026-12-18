@@ -1,0 +1,24 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Notegraph updated",
+        "description": "+4 notes wired in"
+      },
+      "children": [
+        "link-pr"
+      ]
+    },
+    "link-pr": {
+      "type": "Link",
+      "props": {
+        "label": "PR #124",
+        "href": "https://github.com/swarm-ai-research/aeon/pull/124"
+      },
+      "children": []
+    }
+  }
+}
