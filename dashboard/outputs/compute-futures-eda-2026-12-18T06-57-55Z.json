@@ -1,0 +1,81 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "compute-futures-eda",
+        "description": "Skill execution report"
+      },
+      "children": [
+        "stack-content"
+      ]
+    },
+    "stack-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-skipped",
+        "sep-1",
+        "text-reason",
+        "link-analysis",
+        "sep-2",
+        "text-deployer",
+        "alert-issue"
+      ]
+    },
+    "badge-skipped": {
+      "type": "Badge",
+      "props": {
+        "text": "Skipped",
+        "variant": "outline"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-reason": {
+      "type": "Text",
+      "props": {
+        "text": "Latest CSV 2026-11-18 already analyzed",
+        "variant": "body"
+      }
+    },
+    "link-analysis": {
+      "type": "Link",
+      "props": {
+        "label": "View analysis: memory/topics/compute-futures-eda/2026-11-18.md",
+        "href": "memory/topics/compute-futures-eda/2026-11-18.md"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "text-deployer": {
+      "type": "Alert",
+      "props": {
+        "title": "Deployer stream silent",
+        "message": "No activity for 30 days post-2026-11-18",
+        "type": "warning"
+      }
+    },
+    "alert-issue": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-051 filing overdue",
+        "message": "Overdue by 10+ days",
+        "type": "error"
+      }
+    }
+  }
+}
