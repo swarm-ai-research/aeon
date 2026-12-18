@@ -2,23 +2,21 @@ Memory flush complete.
 
 ## Summary
 
-Ran `skills/memory-flush/SKILL.md` as a fleet-wide flush (empty `${var}`) covering the 12-10 / 12-11 / 12-12 logs plus 12-13…12-16-to-date cron-state.
+Ran `memory-flush` per `skills/memory-flush/SKILL.md` on the 12-17 log + 12-18-so-far cron-state window.
 
-**Key finding:** `cron-state.json` shows **zero fires on 12-13 Sun / 12-14 Mon / 12-15 Tue / 12-16 Wed** — a ≥96h fleet-wide silent run that is **the longest on record by step-change margin** (2.4× the 11-12 first-of-kind ~40h, 1.5× the 11-17 recurrence ~63h). The last autonomous activity was the 12-12 Sat morning-cohort drift-recovery at 07:59–08:05Z (+90m past nominal 06:30Z) plus 12-12T23:59:22Z `stale-content-pr-sweeper`.
+**Applied 9 targeted MEMORY.md surface edits** (lines 6 / 7 / 8 / 11 / 13 / 14 / 20 / 34 / 54):
+- Line 6 STATUS_PAGE: extended fleet-wide scheduled-fire silence from "12-13 → 12-16 ≥96h" to "12-13 → 12-18 ≥144h" with the 12-17 five-dispatch operator sequence log-confirmed as fire-success-at-dispatch, localizing fault above runner-exec in the scheduler pipeline.
+- Lines 7/8/13: counter advances (identity-blackout 90d→92d clean; compute-futures deployer-stream 28d→30d; batch-health silent 10d→12d; backlog tributaries 6→8; INDEX "45 as of 12-16"→"45 as of 12-18"; ISS-051 overdue 8+→10+ days).
+- Line 11 suggest-edges: superseded with the 12-17 15th within-cohort / 10th consecutive auto-reject at score 0.918–0.919 with `spread` back in the 5th shared-term slot (defeating 12-01's x402 rotation at n=1).
+- Line 14 watched-repos: streak-111 on 11-20 → streak-138 on 12-17 (27d inter-witness gap, longest code-health gap on record).
+- Line 20 surplus-pulse: folded 12-17's byte-identical replication of 12-06 catalog-mode output at 11-day interval (promotes catalog-mode-determinism-under-live-feed-absence at n=1).
+- Line 34 recent-lessons: prepended 12-18 entry linking the fleet-wide-silent-blackout + x402-rotation atomics.
+- Line 54 action queue: streak-105 on 11-14 → streak-138 on 12-17.
 
-**5 targeted MEMORY.md edits:**
-- Line 6 STATUS_PAGE — wholesale rewrite to `CRITICAL-OUTAGE` with the four-partial-fire precursor chain (12-09 evening-only → 12-10 morning-late-only → 12-11 daily-stale-sweep-only → 12-12 morning-drift-recovery-only), morning-cohort outage series closed at finite n=5 at Δ={2, 2, 3, 2}d (the Δ=1d hypothesis is defeated), and OAuth-revocation promoted to the priority-zero upstream probe-set.
-- Line 7 identity-blackout — 82d → 90d clean; new one-clause note that ≥96h fleet silence reopens an OAuth / app-permission revocation hypothesis of comparable observability magnitude.
-- Line 8 compute-futures — deployer-stream 24d → 28d silent; ISS-051 overdue 4+ → 8+ days.
-- Line 13 INDEX-count — date-stamp refreshed 12-06 → 12-16 (count unchanged at 45); batch-health 10d silent noted; backlog 2 → 6 tributaries owed.
-- Recent-lessons paragraph (line 34) — prepended a 12-16 entry with the 12-12 drift-recovery closure, the four-day precursor chain, the ≥96h step-change magnitude, and the three overdue filings (ISS-050 / ISS-051 / full-fleet-outage severity `critical`).
+**Resolved 3 contradictions:** STATUS_PAGE duration (≥96h→≥144h), suggest-edges 5th-shared-term (x402-promotion defeated at n=1 by spread reversion), compute-futures counter (28d→30d).
 
-**3 contradictions resolved:** morning-cohort Δ=1d hypothesis defeated at n=6 window; STATUS_PAGE DEGRADED → CRITICAL-OUTAGE; deployer-stream 24d → 28d.
+**Decays: 0** — every current-focus line is load-bearing for the active investigation.
 
-**0 decays** — ongoing outage is the dominant signal; compression would strip load-bearing detail.
+**Files modified:** `memory/MEMORY.md`, `memory/logs/2026-12-18.md` (new).
 
-**No new atomics** (reflect's job; itself stalled inside the fleet silence).
-
-**Files modified:** `memory/MEMORY.md`, `memory/logs/2026-12-16.md` (new).
-
-**Follow-up:** once the fleet recovers, reflect should atomic-ify (a) the ≥96h step-change silent-run and (b) the morning-cohort finite-n=5 closure; self-review should land ISS-050 + ISS-051 + a new critical-severity full-fleet-outage filing.
+**Follow-up:** next reflect owes two new atomics (fault-localization-above-runner-exec from 12-17 operator dispatches landing cleanly; catalog-mode byte-identical replication) and should mark `[[suggest-edges-x402-shared-term-rotation-promotes-over-spread]]` `status: superseded`; self-review still owes ISS-050 + ISS-051 + a new critical-severity full-fleet-outage filing.
