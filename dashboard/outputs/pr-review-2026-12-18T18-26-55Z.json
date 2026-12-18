@@ -1,0 +1,242 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review — 2026-12-18"
+      },
+      "children": [
+        "stack-summary",
+        "sep1",
+        "stack-pr",
+        "sep2",
+        "stack-ci",
+        "sep3",
+        "stack-notes"
+      ]
+    },
+    "stack-summary": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-reviewed",
+        "stat-skipped",
+        "stat-bot"
+      ]
+    },
+    "stat-reviewed": {
+      "type": "Stat",
+      "props": {
+        "label": "Reviewed",
+        "value": "1"
+      }
+    },
+    "stat-skipped": {
+      "type": "Stat",
+      "props": {
+        "label": "Skipped",
+        "value": "1"
+      }
+    },
+    "stat-bot": {
+      "type": "Stat",
+      "props": {
+        "label": "Bot",
+        "value": "1"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-pr": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-pr",
+        "stack-pr-details"
+      ]
+    },
+    "heading-pr": {
+      "type": "Heading",
+      "props": {
+        "text": "PR Details",
+        "level": "h3"
+      }
+    },
+    "stack-pr-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-pr",
+        "text-commit",
+        "badge-verdict"
+      ]
+    },
+    "storylink-pr": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#670",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/670",
+        "source": "GitHub"
+      }
+    },
+    "text-commit": {
+      "type": "Text",
+      "props": {
+        "text": "Commit: 79bcd00e",
+        "variant": "caption"
+      }
+    },
+    "badge-verdict": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE 5/5",
+        "variant": "secondary"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-ci": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-ci",
+        "stat-ci",
+        "stack-ci-checks",
+        "text-ci-notes"
+      ]
+    },
+    "heading-ci": {
+      "type": "Heading",
+      "props": {
+        "text": "CI Results",
+        "level": "h3"
+      }
+    },
+    "stat-ci": {
+      "type": "Stat",
+      "props": {
+        "label": "CI Checks Passing",
+        "value": "23/23",
+        "trend": "up"
+      }
+    },
+    "stack-ci-checks": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-typecheck",
+        "badge-py-versions",
+        "badge-codeql",
+        "badge-invariants",
+        "badge-memory"
+      ]
+    },
+    "badge-typecheck": {
+      "type": "Badge",
+      "props": {
+        "text": "type-check",
+        "variant": "outline"
+      }
+    },
+    "badge-py-versions": {
+      "type": "Badge",
+      "props": {
+        "text": "3 Python versions",
+        "variant": "outline"
+      }
+    },
+    "badge-codeql": {
+      "type": "Badge",
+      "props": {
+        "text": "CodeQL",
+        "variant": "outline"
+      }
+    },
+    "badge-invariants": {
+      "type": "Badge",
+      "props": {
+        "text": "Invariants",
+        "variant": "outline"
+      }
+    },
+    "badge-memory": {
+      "type": "Badge",
+      "props": {
+        "text": "Memory tests",
+        "variant": "outline"
+      }
+    },
+    "text-ci-notes": {
+      "type": "Text",
+      "props": {
+        "text": "Production change is additive and RNG-preserving",
+        "variant": "body"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack-notes": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-notes",
+        "text-consecutive",
+        "alert-post"
+      ]
+    },
+    "heading-notes": {
+      "type": "Heading",
+      "props": {
+        "text": "Additional Notes",
+        "level": "h3"
+      }
+    },
+    "text-consecutive": {
+      "type": "Text",
+      "props": {
+        "text": "4th consecutive clean verdict on unchanged head",
+        "variant": "body"
+      }
+    },
+    "alert-post": {
+      "type": "Alert",
+      "props": {
+        "title": "Post Status",
+        "message": "403 (swarm app-perm block) — 36th full-skip-post cycle",
+        "type": "info"
+      }
+    }
+  }
+}
