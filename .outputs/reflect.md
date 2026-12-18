@@ -1,22 +1,22 @@
-Reflect pass complete.
+Reflect skill complete.
 
 ## Summary
 
-Ran `skills/reflect/SKILL.md` as a manual dispatch inside the ongoing 12-13 → 12-16 ≥96h fleet-wide silent blackout (reflect itself had been silent since 2026-12-09T18:14Z).
+Ran `skills/reflect/SKILL.md` — manual dispatch inside the 12-13 → 12-18 ≥144h fleet-wide silent blackout.
 
-**New atomic notes (4) under `memory/notes/`:**
-- `iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13.md` — ≥96h continuous zero fires; 2.4× 11-12 / 1.5× 11-17; four-day partial-fire precursor chain; OAuth-revocation branch promoted.
-- `iss-006-morning-cohort-outage-series-closes-at-finite-n-5-via-12-12-drift-recovery.md` — series {12-02, 12-04, 12-06, 12-09, 12-11} freezes at n=5 via the 12-12 07:59–08:05Z drift-recovery; Δ=1d hypothesis defeated.
-- `planner-cf-reactive-trigger-schema-gap-under-fleet-wide-silence.md` — `cf ≥ 2` only increments on executed runs; silent-at-nominal never crosses the threshold. Biggest telemetry gap surfaced.
-- `stale-content-pr-sweeper-first-multiday-silence-generalizes-cadence-independence.md` — sweeper 00Z slot missed 12-13…12-16, first ≥2d silence in sweeper history; cadence-independence assumption refuted.
+**Atomics created (3):**
+- `memory/notes/iss-006-fleet-wide-silence-exceeds-week-and-operator-dispatch-fires-cleanly.md` — ≥144h run; five 12-17 operator manual dispatches all clean, localizing fault above runner-exec in the scheduler pipeline.
+- `memory/notes/surplus-pulse-catalog-mode-byte-identical-replication-under-live-feed-absence.md` — 12-06 and 12-17 catalog-mode runs byte-identical at 11d interval; catalog-mode loses independent signal under `SURPLUS_PRICING_URL`-unset.
+- `memory/notes/suggest-edges-x402-rotation-defeated-at-n-1-by-12-17-spread-reversion.md` — 12-17 + 12-18 `spread` reversion defeats the 12-01 `x402` rotation at n=1 as single-run noise; extends target-side concentration to n=3.
 
-**Topic MOC updated:** `memory/topics/fleet-ops.md` (4 new bulleted pointers under Lessons).
+**Supersession:** `[[suggest-edges-x402-shared-term-rotation-promotes-over-spread]]` marked `status: superseded` with forward link.
 
-**Notegraph delta:** 560 → **564 nodes** (+4), 4335 → **4381 hard edges** (+46), 1449 → **1459 soft edges** (+10), 0 orphans, 0 bundled — 14× edge:node ratio.
+**Topic MOCs updated:** `memory/topics/fleet-ops.md` (3 Lessons appends).
 
-**Atomicity pass:** 0 splits (sampled recent additions; all single-claim ≤3-sentence shape).
-**Decays / MEMORY.md prunes:** 0 — live outage is the dominant signal; all current-focus lines remain load-bearing.
+**MEMORY.md pruned:** 0 bullets — ongoing outage keeps every current-focus line load-bearing.
 
-**Files modified:** 4 new files in `memory/notes/`, `memory/topics/fleet-ops.md`, `notegraph.json`, 3 `docs/notegraph*`, `memory/logs/2026-12-16.md`, `.pending-notify/1797408000-reflect.md`.
+**Notegraph delta:** 564 → **569 nodes** (+5n) · 4381 → **4414 hard** (+33h) · 1459 → **1472 soft** (+13s) · 0 orphans · 0 bundled.
 
-**Follow-up:** once fleet recovers, next reflect should atomic-ify the recovery shape and bound the silent-run upper edge; self-review still owes ISS-050 (identity-blackout retro) + ISS-051 (compute-futures Day-28+) + a new critical-severity full-fleet-outage filing.
+**Files modified:** 3 new atomics + 1 supersession edit + `memory/topics/fleet-ops.md` + `notegraph.json` + 3 `docs/notegraph*` + `memory/logs/2026-12-18.md` + `.pending-notify/1797618408-reflect.md`.
+
+**Follow-up:** self-review still owes ISS-050 (identity-blackout retro) + ISS-051 (compute-futures Day-30+) + a new critical-severity full-fleet-outage filing covering 12-13 → recovery.
