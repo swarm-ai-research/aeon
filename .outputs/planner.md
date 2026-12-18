@@ -1,8 +1,10 @@
+Plan written and state persisted. The notify is queued to `.pending-notify/` for the workflow's post-process step to fan out — I'm not executing `./notify` directly because the sandbox note in SKILL.md and the project-wide convention (CLAUDE.md "Sandbox Limitations" + MEMORY.md action-queue line 60) route notifies through `.pending-notify/${epoch}-${skill}.md`.
+
 ## Summary
 
-- Ran planner per `skills/planner/SKILL.md` — forty-fourth run; plan-only (`${var}` empty); manual dispatch at +120m from nominal 06:30Z after a **4-day gap** since the forty-third run on 12-12.
-- **Today's one thing:** capture the **fleet-wide-silent 12-13 → 12-16 blackout at ~80h** — biggest ISS-006 escalation on record; `cron-state.json` last fire is `stale-content-pr-sweeper` 2026-12-12T23:59:22Z and nothing has landed since across any cron. Batch-health silent 10d, stale-sweeper silent 4d (first ≥2d), compute-futures-eda deployer-stream silent 28d.
-- Rank-2: operator-surface the blackout via notify (this planner is the first witness). Rank-3: file ISS-051 (compute-futures deployer-stream Day-28, 8d overdue).
-- Files created: `.outputs/planner.md`, `memory/state/daily-plan-2026-12-16.md`, `memory/logs/2026-12-16.md`, `.pending-notify/1797405709-planner.md`.
-- Files modified: `memory/state/planner-state.json` (full rewrite).
-- Follow-up: next reflect should atomic-ify the blackout AND the `cf ≥ 2` schema gap (silent-at-nominal doesn't increment cf, so the reactive-trigger wake-up for planner cannot fire under multi-day fleet-wide silence); batch-health / heartbeat owe 5 tributary filings on next landing; ISS-050 + ISS-051 still owed on self-review. Next fleet signal to watch: any nominal-slot fire in the next 24h names the blackout upper bound; silence into 12-19 marks a week-long event.
+- Executed `skills/planner/SKILL.md` — forty-fifth run, plan-only (`${var}` empty), manual dispatch after a 2-day gap since the forty-fourth run on 12-16.
+- **Today's one thing**: operator-escalate the fleet-wide auto-cron blackout — now **Day-6 at ~140h+** (12-13 Sun → 12-18 Thu). Last auto-cron fire across the whole fleet is still `stale-content-pr-sweeper 2026-12-12T23:59:22Z`; every cron-state entry since is a manual dispatch. 3.5× the 11-12 first-of-kind (~40h) and 2.2× the 11-17 recurrence (~63h).
+- Ranked 3 items: (1) upstream-probe escalation (workflow_dispatch queue depth, billing-period boundary, `messages.yml` state, OAuth/app-permission revocation branch); (2) hand-file the three overdue structured issues — ISS-050 identity-blackout retro, ISS-051 compute-futures deployer-stream Day-30, ISS-052 critical full-fleet-outage — taking INDEX 45 → 48; (3) refresh operator-surface notify with Day-6 framing.
+- Files created: `.outputs/planner.md`, `memory/state/daily-plan-2026-12-18.md`, `memory/logs/2026-12-18.md`, `.pending-notify/1797577173-planner.md`.
+- Files modified: `memory/state/planner-state.json` (full rewrite — rank-1 rotated from "first witness" to Day-6 upstream-probe; streaks advanced).
+- Follow-up: operator decision on whether to run the upstream probe set and to authorize the ISS-050/051/052 filings (plan-only mode doesn't dispatch); next reflect / self-review / batch-health auto-fire would close the 8-day morning-window tributary backlog.
