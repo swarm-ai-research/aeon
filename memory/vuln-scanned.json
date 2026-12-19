@@ -201,6 +201,17 @@
    "dep_advisories": 3,
    "confirmed_code_vulns": 0,
    "channel": "n/a \u2014 clean audit. No PVR: all 12 semgrep candidates triaged false (2 defused-xml imports of ExpatError class only, 1 CBC decryption of proprietary iOS/Android backup format with upstream HMAC/PBKDF2 checksum integrity, 5 SHA-1 paired-hash lookups for IOC publishers that only ship SHA-1, 1 XML DOCTYPE-rejection pre-parse guard blocking XXE at modules/traces.py:1108, 1 owner-only 0o700 chmod rule mis-fires as weaker than 0o644, 2 release-tooling exec/urllib fed by in-tree allow-lists, 1 synthetic-fixture SHA-1). No public dep-bump PR: cryptography 48.0.1 on Intel-macOS pin has 3 CVEs (GHSA-g6cj-pr64-35w5 PKCS#7 Bleichenbacher, GHSA-jwv3-5hgf-82ww X.509 path-building DoS, GHSA-m2h6-j472-rp4c X.509 wildcard permittedSubtrees), but none reachable \u2014 codebase imports only Cipher/AES/aes_key_unwrap, never pkcs7 or x509.verification \u2014 and no post-48.0.1 Intel-macOS wheel exists upstream. Documented risk-accept in requirements-backups.txt; mirror of 2026-08-22 watermarks-remover pattern. TruffleHog=fail (sandbox blocked both verified-secrets binary + osv-scanner exec); substituted direct api.osv.dev POSTs for 5 direct pins and manual AWS/Google/GitHub/OpenAI token regex pass (0 hits)."
+  },
+  {
+   "repo": "walidboulanouar/freefall",
+   "scanned_at": "2026-12-19T17:40:00Z",
+   "head": "67d375713405aab12cea4bc5eadab121d822af71",
+   "semgrep_candidates": 2,
+   "verified_secrets": 0,
+   "dep_vuln_packages": 0,
+   "dep_advisories": 0,
+   "confirmed_code_vulns": 0,
+   "channel": "n/a \u2014 clean audit. Both semgrep candidates triaged false: (1) ERROR dangerous-subprocess-use-tainted-env-args at app/scripts/bench_pointer.py:52 is a developer-only pointer-benchmark harness fed by FREEFALL_CLIENT env var (dev tooling, not in distributed runtime; falls under `bench/` drop rule); (2) WARNING httpsconnection-detected at src/freefall/update.py:164 is a dated rule about Python < 3.4.3 cert-verify defaults \u2014 pyproject pins requires-python >=3.11, _tls_context() explicitly builds ssl.create_default_context(cafile=certifi.where()), every URL + redirect enforces scheme=https + host\u2208GITHUB_HOSTS, Ed25519 manifest signature verified against keys shipped in-build (update_keys.json), SHA-256 of installer must match signed manifest, hard streaming size cap, downgrade refused, loopback-only test-feed guard via ipaddress.ip_address().is_loopback. Among the best hand-rolled updater code audited. 4th consecutive exceptionally-hardened codebase (OpenBot 08-29 + AIHOT 10-03 + OpenDots 10-17 + Zero-Breach-Toolkit 11-07 + freefall now). 0 verified secrets across tree (manual regex pass for AKIA/ghp_/sk-/AIza/xox/PGP-OPENSSH-RSA-EC PRIVATE KEY; .env.example ships only variable names; TruffleHog binary not installed; depth-1 clone \u2014 repo 4d old). 0 OSV advisories across 51 PyPI pins via api.osv.dev/v1/querybatch (osv-scanner binary not installed; runtime + voice + local-stt + dev extras all queried). No PR, no PVR, no .pending-disclosure/ draft \u2014 nothing to publish."
   }
  ]
 }
