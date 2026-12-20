@@ -1,9 +1,8 @@
-Skill ran cleanly through pre-flight and terminated at the empty-fleet branch — nothing emitted to notification channels.
+Pre-flight stopped the run: `memory/gitlawb-fleet.json` is absent (and `memory/gitlawb-metrics.jsonl` likewise). Per SKILL.md step 2, an empty/missing fleet is not news — logged and stopped without notifying.
 
 ## Summary
-
-- Executed `skills/gitlawb-fleet-metrics/SKILL.md`.
-- Pre-flight: `node --version` = v22.23.5 (OK); `memory/gitlawb-fleet.json` **absent** → triggers `GLMETRICS_EMPTY`.
-- Per step 2, stopped silently without running the CLI and without notifying (empty fleet is not news).
-- Logged the verdict to `memory/logs/2026-12-06.md` (new file for today).
-- No follow-up actions. If/when the GitLawb safety layer is bootstrapped and `memory/gitlawb-fleet.json` + `memory/gitlawb-metrics.jsonl` start getting written, the next 08Z fire will begin emitting real snapshots.
+- **Skill:** gitlawb-fleet-metrics
+- **Verdict:** `GLMETRICS_EMPTY` — no fleet state to report, silent stop (no `./notify` call per the "empty fleet is not news" rule).
+- **Pre-flight checks:** node v22.24.0 present ✓ ; `memory/gitlawb-fleet.json` missing ✗ (hence the empty verdict).
+- **Files modified:** created `memory/logs/2026-12-20.md` with the required log stanza.
+- **Follow-up:** none owed by this skill — no fleet means the Phase 5 observability surface has nothing to cover yet. Fleet state is produced by the companion `gitlawb-fleet` skill (mint/renew/kill); when that first writes `memory/gitlawb-fleet.json`, this metrics skill will begin emitting non-empty snapshots.
