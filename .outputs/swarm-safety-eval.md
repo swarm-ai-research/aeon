@@ -1,11 +1,5 @@
-Done. Pre-flight stopped cleanly at step 3.
-
 ## Summary
 
-**Verdict: `SSE_EMPTY` — silent stop, no notification sent.**
+**Result: `SSE_EMPTY` — silent stop, no notification.**
 
-- Python 3.14.4 ✓
-- `swarm.bridges.aeon` importable ✓
-- `memory/agent-first/` absent — no ledger files to score
-
-An idle fleet with no agent-first ledger data is not news, so the skill exits without notifying per spec. Logged to `memory/logs/2026-11-29.md`.
+Pre-flight passed for Python (3.14.4) and the swarm-safety bridge (importable), but `memory/agent-first/` does not exist — no ledger data means no fleet activity to grade. Per the skill spec, this is not news. Logged to `memory/logs/2026-12-20.md` and stopped without notifying.
