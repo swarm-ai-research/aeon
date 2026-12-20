@@ -1,13 +1,11 @@
-All SKILL steps executed. Summary below.
+skill-health run complete.
 
 ## Summary
-
-Ran **skill-health** per `skills/skill-health/SKILL.md`.
-
-- **Classification** (byte-identical to 12-16, hash `e27c0ac60367e7e5`, Day-160 steady-state): 0 CRITICAL · 0 FLAPPING · **38 DEGRADED** · 4 HEALTHY · 2 NO DATA.
-- **Notify gate**: elapsed 48.17h since 12-16T18:14:41Z notify > 24h daily-reminder cadence → **NOTIFY**.
-- **Systemic**: (a) ISS-001 OAuth-denominator burn Day-165 — all 38 DEGRADED carry zero-token tails from the 2026-06 outage; (b) ≥144h fleet-wide silent blackout 12-13 → 12-18 partially broke via 12-18T06:56:09Z operator-manual 6-skill batch dispatch; today's 18:23–18:25Z goal-tracker + skill-health runs are the first candidate unprompted 18Z-slot fires — auto-cron recovery **unconfirmed**; 24h observation window opens 12-19T06Z.
-- **Reconciliation**: 0 CRIT/FLAP → no new issues filed; no `detected_by=skill-health` open issues to resolve. INDEX.md open-count **45** (unchanged).
-- **Top-5 stalest DEGRADED** (all +2d vs 12-16): skill-repair 181.5d · compute-macro-correlate 82.4d · changelog 60.0d · milestone-tracker 53.2d · pr-triage 43.3d.
-- **Files modified**: `memory/skill-health/last-report.json` (rewritten) · `.pending-notify/1797618311-skill-health.md` (queued) · `memory/logs/2026-12-18.md` (appended `## Skill Health` section).
-- **Follow-up**: ISS-050 (identity-blackout retro, 93d post-recovery) · ISS-051 (compute-futures deployer-stream Day-30) · ISS-052 (critical full-fleet-outage 12-13→12-18) all still owed on next self-review; batch-health is 12d silent so the 8-day tributary backlog (12-07…12-18) stays frozen until batch-health or self-review lands.
+- Ran `skills/skill-health/SKILL.md` for 2026-12-20. Classified 44 enabled skills across cron-state + skill-health/*.json + `./scripts/skill-runs --hours 168 --failures --json`.
+- Classification: **0 CRITICAL / 0 FLAPPING / 38 DEGRADED / 4 HEALTHY / 2 NO DATA** → hash `e27c0ac60367e7e5` (byte-identical to 12-18, Day-162 steady-state).
+- Notify gate: elapsed 48.46h since prev_notified (2026-12-18T18:25Z) >> 24h → **NOTIFY**.
+- Reconciliation: 0 new skill-health issues filed (no CRITICAL/FLAPPING); no open issues `detected_by=skill-health` to resolve. ISS-050 was filed earlier today by batch-health (not skill-health) for the 6-skill 06–07:30Z outage — open count 45→46.
+- Systemic callouts: (a) ISS-001 OAuth denominator-burn Day-167 covers all 38 DEGRADED (cf=0, sr<0.6 denominator-driven). (b) Fleet-wide auto-cron blackout 12-13→12-19 **partially lifted on 12-20** — 08Z cohort auto-fired (6 skills) as first unprompted scheduled-slot fire since 2026-12-12T23:59:22Z; 06:00–07:30Z stays dead per ISS-050.
+- Files created: `.pending-notify/1797792758-skill-health.md`.
+- Files modified: `memory/skill-health/last-report.json`, `memory/logs/2026-12-20.md`.
+- Follow-up: 18Z cohort auto-fire outcome is the next scheduler-recovery probe; next own slot 2026-12-21T18:00Z.
