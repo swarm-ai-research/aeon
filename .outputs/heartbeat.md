@@ -1,8 +1,9 @@
-HEARTBEAT_OK · STATUS_PAGE=DEGRADED — wrote docs/status.md
+Heartbeat executed. Day-8 of the 12-13 → 12-20 fleet-wide auto-cron blackout confirmed by P0 self-check (heartbeat `last_success` is 334h stale, 9.3× the 36h threshold); all P0/P1/P2/P3 findings are already in the last 48h of logs so notification is suppressed by dedup.
+
+**HEARTBEAT_OK · STATUS_PAGE=DEGRADED — wrote docs/status.md**
 
 ## Summary
-Ran `skills/heartbeat/SKILL.md`.
-- **P0 state** clean on fail/stuck/`cf≥3` axes. Chronic-failure block (38 skills `success_rate<0.5`) and heartbeat self-check breach (168h stale) both pre-documented in 12-05 reflect — notification skipped per SKILL §Dedup.
-- **P1/P3** findings (aeon PR queue age, `ai-framework-watch` + `run-frequency-guard` never-dispatched, daily skills stale under 12-02/12-04 fleet-wide silent regime) all tracked in MEMORY.md action queue / current focus.
-- Regenerated `docs/status.md`: **🔴 DEGRADED**, 44 open issues, 44 enabled skills listed, next scheduled run **pr-triage at 09:30 UTC**. No `## Token pulse` section (no `articles/token-report-*.md` present).
-- Files modified: `docs/status.md`, `memory/logs/2026-12-06.md`.
+- Executed `skills/heartbeat/SKILL.md`. P0 self-check fired (heartbeat last_success 2026-12-06T09:20Z, 334h stale) confirming the active blackout; no new findings beyond those already in the 12-18/12-19 logs — notify suppressed by the 48h dedup rule.
+- Regenerated `docs/status.md`: **🔴 DEGRADED**, 45 open issues, next scheduled run `fleet-control` at 09:00 UTC (which doubles as the Day-8→Day-9 scheduler-recovery probe).
+- Files modified: `docs/status.md` (full rewrite), `memory/logs/2026-12-20.md` (new).
+- Follow-up: next auto-cron fire closes the blackout clock; overdue triple filings (ISS-050/051/052) remain self-review's job.
