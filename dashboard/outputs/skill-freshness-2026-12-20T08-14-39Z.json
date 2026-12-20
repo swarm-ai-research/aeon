@@ -1,0 +1,121 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-20"
+      },
+      "children": [
+        "alert-main",
+        "sep1",
+        "heading-worst",
+        "table-deps",
+        "sep2",
+        "heading-action",
+        "stack-actions",
+        "sep3",
+        "link-full"
+      ]
+    },
+    "alert-main": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "🔴 FRESHNESS_STALE",
+        "message": "2 of 2 deps flagged across 2 of 44 enabled consumers"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-worst": {
+      "type": "Heading",
+      "props": {
+        "text": "Worst Cases",
+        "level": "h2"
+      }
+    },
+    "table-deps": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Consumer",
+          "Dependency File",
+          "Age",
+          "Type",
+          "Status"
+        ],
+        "rows": [
+          [
+            "weekly-shiplog",
+            "articles/skill-analytics-2026-11-25.md",
+            "600 h old",
+            "weekly-article",
+            "STALE"
+          ],
+          [
+            "self-review",
+            "articles/skill-evals-2026-12-06.md",
+            "336 h old",
+            "weekly-article",
+            "WARN"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "heading-action": {
+      "type": "Heading",
+      "props": {
+        "text": "Action Required",
+        "level": "h2"
+      }
+    },
+    "stack-actions": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-1",
+        "action-2"
+      ]
+    },
+    "action-1": {
+      "type": "Text",
+      "props": {
+        "text": "Check `skill-analytics` run history — 3 missed Wednesdays (12-03, 12-10, 12-17)"
+      }
+    },
+    "action-2": {
+      "type": "Text",
+      "props": {
+        "text": "skill-evals WARN will clear if 12-21 Sun 09Z fires clean"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "link-full": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Freshness Report",
+        "href": "articles/skill-freshness-2026-12-20.md"
+      }
+    }
+  }
+}
