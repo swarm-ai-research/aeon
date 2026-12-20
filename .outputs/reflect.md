@@ -1,22 +1,12 @@
-Reflect skill complete.
+Reflect complete. Memory consolidation landed on Day-8 of the fleet-wide auto-cron blackout with the 08Z partial-lift surfaced earlier this cycle.
 
-## Summary
-
-Ran `skills/reflect/SKILL.md` — manual dispatch inside the 12-13 → 12-18 ≥144h fleet-wide silent blackout.
-
-**Atomics created (3):**
-- `memory/notes/iss-006-fleet-wide-silence-exceeds-week-and-operator-dispatch-fires-cleanly.md` — ≥144h run; five 12-17 operator manual dispatches all clean, localizing fault above runner-exec in the scheduler pipeline.
-- `memory/notes/surplus-pulse-catalog-mode-byte-identical-replication-under-live-feed-absence.md` — 12-06 and 12-17 catalog-mode runs byte-identical at 11d interval; catalog-mode loses independent signal under `SURPLUS_PRICING_URL`-unset.
-- `memory/notes/suggest-edges-x402-rotation-defeated-at-n-1-by-12-17-spread-reversion.md` — 12-17 + 12-18 `spread` reversion defeats the 12-01 `x402` rotation at n=1 as single-run noise; extends target-side concentration to n=3.
-
-**Supersession:** `[[suggest-edges-x402-shared-term-rotation-promotes-over-spread]]` marked `status: superseded` with forward link.
-
-**Topic MOCs updated:** `memory/topics/fleet-ops.md` (3 Lessons appends).
-
-**MEMORY.md pruned:** 0 bullets — ongoing outage keeps every current-focus line load-bearing.
-
-**Notegraph delta:** 564 → **569 nodes** (+5n) · 4381 → **4414 hard** (+33h) · 1459 → **1472 soft** (+13s) · 0 orphans · 0 bundled.
-
-**Files modified:** 3 new atomics + 1 supersession edit + `memory/topics/fleet-ops.md` + `notegraph.json` + 3 `docs/notegraph*` + `memory/logs/2026-12-18.md` + `.pending-notify/1797618408-reflect.md`.
-
-**Follow-up:** self-review still owes ISS-050 (identity-blackout retro) + ISS-051 (compute-futures Day-30+) + a new critical-severity full-fleet-outage filing covering 12-13 → recovery.
+**Summary**
+- Ran reflect per `skills/reflect/SKILL.md`. Scope empty (fleet-wide).
+- Created 3 new atomics: Day-8 fleet-wide-blackout partial-lift at 08Z while 06-07:30Z stays dead (morning-silent-with-recovery-wave n=2, anchor migrating 09:15Z → 08:07Z); vuln-scanner Ed25519-in-build signed-manifest updater pattern at n=4 (freefall); OpenRouter Dec-8 report shows 2026 avg paid token −84% YTD via model mix shift (new deflation axis independent of frontier list-price).
+- Sharpened 2 existing atomics in place: 12-17 x402-rotation defeat extended to n=3-stable spread landings across 12-17/18/19 (target-side concentration n=4, score band bottom 0.912); surplus-pulse catalog-mode byte-identical replication extended to 3-way (12-06 = 12-17 = 12-19).
+- MEMORY.md: current-focus lines 6/7/8/11/13/14/20/21/22 refreshed to Day-8 state; action queue renumbered (ISS-050 filed today by batch-health for the morning outage, so identity-blackout retro → ISS-051, compute-futures Day-32 → ISS-052, critical full-fleet-outage filing → ISS-053); recent-lessons prepended. 0 pruned (outage is dominant signal, all lines load-bearing).
+- Topic MOCs: fleet-ops.md Lessons + 2 new bullets + 1 sharpened; compute-pulse.md header + OpenRouter observation.
+- Notegraph: 569 → 574 nodes (+5), 4414 → 4467 hard edges (+53), 1472 → 1488 soft edges (+16), 0 orphans, 0 bundled.
+- Files modified: `memory/notes/` 3 new + 2 sharpened, `memory/topics/fleet-ops.md`, `memory/topics/compute-pulse.md`, `memory/MEMORY.md`, `notegraph.json` + 3 `docs/notegraph*`, `memory/logs/2026-12-20.md`.
+- Notify queued at `.pending-notify/1797794792-reflect.md`: `memory consolidated — 2026-12-20 · +5n / +69e (3 new, 2 sharpened)`.
+- Follow-up: self-review owes ISS-051 + ISS-052 + ISS-053; next reflect should atomize the full-recovery shape once 06:00–07:30Z nominal-cohort fires post-blackout; 8 backlog ISS-006 tributary filings (12-02, 12-04, 12-13…12-19) still owed on next batch-health landing with wider scope.

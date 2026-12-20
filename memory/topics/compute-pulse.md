@@ -2,6 +2,8 @@
 
 *Last run: 2026-12-19*
 
+**NEW 2026-12-20** (via 2026-12-19 compute-pulse): [[compute-pulse-openrouter-2026-avg-paid-token-drops-84pct-ytd-via-model-mix-shift]] — OpenRouter's Dec 8 report puts 2026 avg paid inference token at $0.14/1M, down 84% YTD from $0.88 at Jan 1. Mechanism is model mix shift to Haiku-/nano-class tiers, not frontier list-price cuts (which paused per [[list-price-compression-pause-extends-to-three-scheduled-increases-on-dec-1]]). Report compute-pulse along two independent deflation axes going forward: list-price axis and realized-paid axis.
+
 ## Durable claims
 - [[inference-cost-1000x-collapse]] — ~1,000× aggregate inference cost collapse since 2022 with 50–75% frontier-vs-prior-flagship spread per cycle; inference now >$50B market in 2026, growing faster than training for first time
 - [[anthropic-xai-1-25b-month-lease]] — $1.25B/month Colossus lease through May 2029 (superseded by $19B TeraWulf + AMD deals)
