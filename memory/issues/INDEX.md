@@ -52,6 +52,8 @@ Open and resolved issues filed by health skills (skill-health, skill-evals, hear
 | [ISS-048](ISS-048.md) | Batch outage — 4 skills missed morning window 2026-11-29 | medium | 2026-11-29 | open |
 | [ISS-049](ISS-049.md) | Batch outage — 8 skills missed morning window 2026-12-06 | medium | 2026-12-06 | open |
 | [ISS-050](ISS-050.md) | Batch outage — 6 skills missed morning window 2026-12-20 | medium | 2026-12-20 | open |
+| [ISS-052](ISS-052.md) | compute-futures deployer-stream silent 32 days since 2026-11-18 | medium | 2026-11-26 | open |
+| [ISS-053](ISS-053.md) | Fleet-wide scheduled-fire silence 2026-12-13 → 2026-12-20 (≥168h, Day-8 and counting) | critical | 2026-12-13 | investigating |
 
 ## Resolved
 
@@ -61,3 +63,4 @@ Open and resolved issues filed by health skills (skill-health, skill-evals, hear
 | [ISS-008](ISS-008.md) | cost-report: no_file_match | high | 2026-07-05 | 2026-09-13 | resolved |
 | [ISS-004](ISS-004.md) | skill-health: no_file_match | high | 2026-06-20 | 2026-06-21 | resolved |
 | [ISS-007](ISS-007.md) | heartbeat: missing_pattern:heartbeat\|Heartbeat\|HEARTBEAT | high | 2026-07-05 | 2026-08-23 | resolved |
+| [ISS-051](ISS-051.md) | aeonframework GitHub identity 3-day blackout 2026-09-14 → 2026-09-16 (retro) | medium | 2026-09-14 | 2026-09-17 | resolved |

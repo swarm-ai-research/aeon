@@ -1,0 +1,224 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Self Review",
+        "description": "2026-12-20"
+      },
+      "children": [
+        "quality-section",
+        "sep-1",
+        "reliability-section",
+        "sep-2",
+        "actions-section",
+        "sep-3",
+        "recommendations-section",
+        "sep-4",
+        "review-link"
+      ]
+    },
+    "quality-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "quality-heading",
+        "quality-status",
+        "quality-articles",
+        "quality-note"
+      ]
+    },
+    "quality-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Quality",
+        "level": "h3"
+      }
+    },
+    "quality-status": {
+      "type": "Badge",
+      "props": {
+        "text": "thin",
+        "variant": "secondary"
+      }
+    },
+    "quality-articles": {
+      "type": "Text",
+      "props": {
+        "text": "2 substantive articles: vuln-scan (freefall clean), skill-freshness (STALE)"
+      }
+    },
+    "quality-note": {
+      "type": "Text",
+      "props": {
+        "text": "Most skills silent 7d",
+        "variant": "muted"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "reliability-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "reliability-heading",
+        "reliability-stat",
+        "reliability-alert",
+        "reliability-manual"
+      ]
+    },
+    "reliability-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Reliability",
+        "level": "h3"
+      }
+    },
+    "reliability-stat": {
+      "type": "Text",
+      "props": {
+        "text": "42 runs / 0 failed last 168h",
+        "variant": "lead"
+      }
+    },
+    "reliability-alert": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "Scheduled Dispatch Blackout",
+        "message": "0-for-168h+ across 12-13 → 12-19 (fleet blackout, Day-8, ≥168h, 4.2× prior ceiling). Fault above runner-exec in GHA scheduler."
+      }
+    },
+    "reliability-manual": {
+      "type": "Text",
+      "props": {
+        "text": "20 operator manual dispatches all clean",
+        "variant": "muted"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "actions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "actions-heading",
+        "issue-051",
+        "issue-052",
+        "issue-053",
+        "index-change"
+      ]
+    },
+    "actions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Actions Taken",
+        "level": "h3"
+      }
+    },
+    "issue-051": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-051: identity-blackout retro (resolved)",
+        "variant": "secondary"
+      }
+    },
+    "issue-052": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-052: compute-futures 32d deployer silence (open)",
+        "variant": "outline"
+      }
+    },
+    "issue-053": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-053: critical fleet-wide-silence 12-13 → ongoing (investigating)",
+        "variant": "destructive"
+      }
+    },
+    "index-change": {
+      "type": "Text",
+      "props": {
+        "text": "Issue INDEX: 45 → 48",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "recommendations-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "recommendations-heading",
+        "rec-1",
+        "rec-2",
+        "rec-3"
+      ]
+    },
+    "recommendations-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Recommendations",
+        "level": "h3"
+      }
+    },
+    "rec-1": {
+      "type": "Text",
+      "props": {
+        "text": "(1) operator — pull GHA scheduled-run audit for 12-13 window; workflow_dispatch queue + billing + OAuth probes"
+      }
+    },
+    "rec-2": {
+      "type": "Text",
+      "props": {
+        "text": "(2) ship suggest-edges symmetric per-node cap patch (17 fires × 12 consecutive rejects × 2+ months)"
+      }
+    },
+    "rec-3": {
+      "type": "Text",
+      "props": {
+        "text": "(3) ship stale-content-pr-sweeper app/github-actions allowlist (5 real closes per sweep blocked)"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "review-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Review",
+        "href": "articles/self-review-2026-12-20.md"
+      }
+    }
+  }
+}
