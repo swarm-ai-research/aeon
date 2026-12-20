@@ -1,0 +1,145 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review",
+        "description": "2026-12-20"
+      },
+      "children": [
+        "summary-stack",
+        "separator-1",
+        "pr-details-container"
+      ]
+    },
+    "summary-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-reviewed",
+        "stat-skipped-group"
+      ]
+    },
+    "stat-reviewed": {
+      "type": "Stat",
+      "props": {
+        "label": "Reviewed",
+        "value": "1"
+      }
+    },
+    "stat-skipped-group": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-skipped",
+        "text-skipped-note"
+      ]
+    },
+    "stat-skipped": {
+      "type": "Stat",
+      "props": {
+        "label": "Skipped",
+        "value": "1"
+      }
+    },
+    "text-skipped-note": {
+      "type": "Text",
+      "props": {
+        "text": "bot: 1",
+        "variant": "caption"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-details-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr-item"
+      ]
+    },
+    "pr-item": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "storylink-pr",
+        "status-badge",
+        "metrics-row",
+        "notes-text"
+      ]
+    },
+    "storylink-pr": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#670",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/670",
+        "source": "GitHub"
+      }
+    },
+    "status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      }
+    },
+    "metrics-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-score",
+        "stat-critical",
+        "stat-issues"
+      ]
+    },
+    "stat-score": {
+      "type": "Stat",
+      "props": {
+        "label": "Score",
+        "value": "5/5"
+      }
+    },
+    "stat-critical": {
+      "type": "Stat",
+      "props": {
+        "label": "Critical",
+        "value": "0"
+      }
+    },
+    "stat-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Issues",
+        "value": "0"
+      }
+    },
+    "notes-text": {
+      "type": "Text",
+      "props": {
+        "text": "post 403 blocked, Day-83; verdict recorded locally",
+        "variant": "caption"
+      }
+    }
+  }
+}
