@@ -1,0 +1,318 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Scheduler Recovery Status & Priority Work",
+        "description": "Partial recovery 12-20 closes full-fleet-blackout; morning cohort still silent; Rank-2 shipping suggest-edges fix, Rank-3 sharpening ISS-053"
+      },
+      "children": [
+        "alert-recovery",
+        "sep1",
+        "section-recovery",
+        "sep2",
+        "section-focus",
+        "sep3",
+        "section-priorities",
+        "sep4",
+        "section-yesterday",
+        "sep5",
+        "section-holding"
+      ]
+    },
+    "alert-recovery": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "Partial Recovery 12-20 Closes Full-Fleet-Blackout",
+        "message": "08Z + 18Z cohorts auto-fired 12 skills. 06:00–07:30Z remains silent, unresponsive at 07:22Z on 12-21."
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-recovery": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-recovery",
+        "row-recovered",
+        "alert-broken"
+      ]
+    },
+    "heading-recovery": {
+      "type": "Heading",
+      "props": {
+        "text": "Recovery Status",
+        "level": "h3"
+      }
+    },
+    "row-recovered": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "text-recovered",
+        "badge-08z",
+        "badge-18z",
+        "stat-skills"
+      ]
+    },
+    "text-recovered": {
+      "type": "Text",
+      "props": {
+        "text": "Recovered:",
+        "variant": "lead"
+      }
+    },
+    "badge-08z": {
+      "type": "Badge",
+      "props": {
+        "text": "08Z cohort",
+        "variant": "default"
+      }
+    },
+    "badge-18z": {
+      "type": "Badge",
+      "props": {
+        "text": "18Z cohort",
+        "variant": "default"
+      }
+    },
+    "stat-skills": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills auto-fired",
+        "value": "12"
+      }
+    },
+    "alert-broken": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Still Silent",
+        "message": "06:00–07:30Z window unresponsive. Last check 07:22Z on 12-21."
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-focus": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-focus",
+        "text-focus",
+        "row-cases"
+      ]
+    },
+    "heading-focus": {
+      "type": "Heading",
+      "props": {
+        "text": "Current Focus",
+        "level": "h3"
+      }
+    },
+    "text-focus": {
+      "type": "Text",
+      "props": {
+        "text": "Narrowing operator probe set to morning-cohort-only fault diagnosis",
+        "variant": "body"
+      }
+    },
+    "row-cases": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-cases",
+        "badge-dates"
+      ]
+    },
+    "stat-cases": {
+      "type": "Stat",
+      "props": {
+        "label": "Morning-silent cases",
+        "value": "3"
+      }
+    },
+    "badge-dates": {
+      "type": "Badge",
+      "props": {
+        "text": "12-06, 12-20, 12-21",
+        "variant": "outline"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-priorities": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-priorities",
+        "priority-rank2",
+        "priority-rank3"
+      ]
+    },
+    "heading-priorities": {
+      "type": "Heading",
+      "props": {
+        "text": "Priority Work",
+        "level": "h3"
+      }
+    },
+    "priority-rank2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-rank2",
+        "text-rank2",
+        "stat-backlog"
+      ]
+    },
+    "badge-rank2": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank-2",
+        "variant": "secondary"
+      }
+    },
+    "text-rank2": {
+      "type": "Text",
+      "props": {
+        "text": "Ship suggest-edges symmetric per-node cap + within-cohort pre-filter",
+        "variant": "body"
+      }
+    },
+    "stat-backlog": {
+      "type": "Stat",
+      "props": {
+        "label": "Longest-running unshipped",
+        "value": "17 × 12"
+      }
+    },
+    "priority-rank3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-rank3",
+        "text-rank3"
+      ]
+    },
+    "badge-rank3": {
+      "type": "Badge",
+      "props": {
+        "text": "Rank-3",
+        "variant": "secondary"
+      }
+    },
+    "text-rank3": {
+      "type": "Text",
+      "props": {
+        "text": "Sharpen ISS-053 with partial-recovery evidence",
+        "variant": "body"
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-yesterday": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-yesterday",
+        "text-yesterday",
+        "stat-index"
+      ]
+    },
+    "heading-yesterday": {
+      "type": "Heading",
+      "props": {
+        "text": "Yesterday's Progress",
+        "level": "h3"
+      }
+    },
+    "text-yesterday": {
+      "type": "Text",
+      "props": {
+        "text": "Triple ISS filing completed",
+        "variant": "body"
+      }
+    },
+    "stat-index": {
+      "type": "Stat",
+      "props": {
+        "label": "Issue INDEX",
+        "value": "47"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-holding": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-holding",
+        "alert-holding"
+      ]
+    },
+    "heading-holding": {
+      "type": "Heading",
+      "props": {
+        "text": "On Hold",
+        "level": "h3"
+      }
+    },
+    "alert-holding": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "message": "All long-held carryovers held until morning cohort recovers"
+      }
+    }
+  }
+}
