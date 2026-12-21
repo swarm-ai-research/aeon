@@ -1,0 +1,182 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Cost Report — 2026-12-21",
+        "description": "Last 7 days"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stats-row",
+        "sep1",
+        "alert-burn",
+        "sep2",
+        "expenses-heading",
+        "expenses-table",
+        "sep3",
+        "baseline-text",
+        "sep4",
+        "projection-section",
+        "sep5",
+        "full-report"
+      ]
+    },
+    "stats-row": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-cost",
+        "stat-runs",
+        "stat-anomalies"
+      ]
+    },
+    "stat-cost": {
+      "type": "Stat",
+      "props": {
+        "label": "Total Cost",
+        "value": "$76.57",
+        "delta": "↑70.1% WoW",
+        "trend": "up"
+      }
+    },
+    "stat-runs": {
+      "type": "Stat",
+      "props": {
+        "label": "Runs",
+        "value": "13"
+      }
+    },
+    "stat-anomalies": {
+      "type": "Stat",
+      "props": {
+        "label": "Anomalies",
+        "value": "0"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert-burn": {
+      "type": "Alert",
+      "props": {
+        "title": "Projected Monthly Burn",
+        "message": "$328.15 — outage-recovery artifact only. 5 of 7 days active; prior steady-state ~$175/month",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "expenses-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top 3 by Cost",
+        "level": "h3"
+      }
+    },
+    "expenses-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Cost",
+          "Runs"
+        ],
+        "rows": [
+          [
+            "vuln-scanner",
+            "$19.78",
+            "1"
+          ],
+          [
+            "reflect",
+            "$17.80",
+            "2"
+          ],
+          [
+            "memory-flush",
+            "$12.54",
+            "2"
+          ]
+        ]
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "baseline-text": {
+      "type": "Text",
+      "props": {
+        "text": "No optimization levers found this week."
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "projection-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "projection-heading",
+        "projection-detail"
+      ]
+    },
+    "projection-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "30-Day Projection",
+        "level": "h3"
+      }
+    },
+    "projection-detail": {
+      "type": "Text",
+      "props": {
+        "text": "$328.15 — outage-recovery artifact (only 5 of 7 days active; prior steady-state ~$175/month)",
+        "variant": "muted"
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "full-report": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Report",
+        "href": "articles/cost-report-2026-12-21.md"
+      }
+    }
+  }
+}
