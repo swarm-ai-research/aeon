@@ -1,0 +1,68 @@
+{
+  "root": "card_root",
+  "state": {},
+  "elements": {
+    "card_root": {
+      "type": "Card",
+      "props": {
+        "title": "compute-futures-eda"
+      },
+      "children": [
+        "skip_section",
+        "metrics_section",
+        "issue_section"
+      ]
+    },
+    "skip_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "skip_alert",
+        "analysis_path"
+      ]
+    },
+    "skip_alert": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "Skipped",
+        "message": "Latest CSV 2026-11-18.csv already analyzed"
+      }
+    },
+    "analysis_path": {
+      "type": "Text",
+      "props": {
+        "text": "memory/topics/compute-futures-eda/2026-11-18.md",
+        "variant": "caption"
+      }
+    },
+    "metrics_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "silence_stat"
+      ]
+    },
+    "silence_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Deployer stream silent (2026-11-18 → 2026-12-21)",
+        "value": "33 days"
+      }
+    },
+    "issue_section": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "ISS-052 Filing Overdue",
+        "message": "13+ days overdue"
+      }
+    }
+  }
+}
