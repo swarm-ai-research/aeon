@@ -1,7 +1,14 @@
-Ran `code-health` per `skills/code-health/SKILL.md`.
-
 ## Summary
-- **Short-circuited at step 1** — both `memory/watched-repos.md` and sibling `memory/topics/watched-repos.md` still absent, so no repos to audit, no report written, no notify sent. Standard steady-state exit for this skill (same path as 12-17 streak-138 and every prior streak witness).
-- **Streak-140 witness** (+2d since 12-17 Thu streak-138); code-health-specific inter-witness gap narrows 27d → 2d because today is the second operator manual-dispatch code-health inside the 12-13 → 12-19 fleet-wide auto-cron blackout (Day-7, ≥168h, first week-long auto-cron outage on record).
-- Files modified: `memory/logs/2026-12-19.md` (Code Health section + Summary appended).
-- Follow-up unchanged: MEMORY.md action-queue line 54 — populate `memory/watched-repos.md` or disable the 6 dependents, and reconcile the `memory/topics/watched-repos.md` path divergence at the repo-revive SKILL.md level.
+
+Ran **code-health** per `skills/code-health/SKILL.md` on 2026-12-21 Mon under operator manual dispatch.
+
+**Outcome: short-circuit, no-watched-repos.** Both config paths (`memory/watched-repos.md` and `memory/topics/watched-repos.md`) are still absent — SKILL step-1 guard "If the file doesn't exist yet, create it or skip this skill" fires. **Streak-142 witness** (+2d over 12-19 Sat streak-140, which was +2d over 12-17 Thu streak-138). Code-health has no auto-slot in `aeon.yml`, so today's morning-cohort scheduler fault is orthogonal to this skill's chronic config-missing class.
+
+Steady-state exit path matching every prior streak witness: no audit performed, no `articles/code-health-2026-12-21.md` written, no `./notify` sent (adding daily notify on a chronic config-missing condition would be thrash per the standing stance).
+
+**Files modified:**
+- `memory/logs/2026-12-21.md` — appended `### code-health` section documenting the streak-142 witness.
+
+**Follow-up (unchanged action-queue items):**
+- Populate `memory/watched-repos.md` OR disable the 6 dependents (MEMORY action-queue line 59).
+- Reconcile the two-path divergence: `repo-revive` → `memory/topics/watched-repos.md`; other five SKILLs → `memory/watched-repos.md`.
