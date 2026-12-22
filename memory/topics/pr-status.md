@@ -143,6 +143,8 @@ No closed-no-merge entries in the top-60 window.
 
 ## Historical atomics referenced
 
+- [[pr-tracker-maintainer-rebase-overwrites-aeon-commit-email]] (12-22) — Pillow #10953 first MERGED PR whose final-SHA commit email is maintainer rebase email, not aeon bot identity
+- [[pr-tracker-maintainer-twin-merge-of-main-plus-backport-promotes-cross-repo-at-n-2]] (12-22) — wicket 12-01 + opencart 12-15 sub-60-second maintainer-collapses of main+backport PR pairs
 - [[pr-tracker-x402-same-day-batch-open-and-partial-merge-cohort]] (12-05) — 3 same-day prefix-match merges, now rolled to 25d age, still within 30d
 - [[pr-tracker-axis-7-exogenous-maintainer-comment-attractor-exit]] (12-05) — n=1 → n=2 today via rack #2573
 - [[pr-tracker-bucket-tuple-role-swap-within-identical-composition]] (11-28) — demoted to pre-x402-burst-era attractor; `(0, 1, 0, 1)` n=5 run now fully superseded

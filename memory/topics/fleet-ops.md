@@ -18,6 +18,7 @@ Cross-cutting operational lessons and constraints for the Aeon fleet: credential
 - **workflow-security-audit BOOTSTRAP** (2026-07-19 first run) — 85 findings surfaced (3C / 36H / 15M / 31L). 3 Critical `zizmor/unpinned-uses` in aeon.yml (checkout@v5 ×2, setup-node@v5). 36 High `zizmor/secrets-outside-env` (fleet-runner.yml 5× GITLAWB_*_PEM + CLAUDE_CODE_OAUTH_TOKEN + GH_GLOBAL; messages.yml 23 findings). All Critical/High flagged Manual per skill step-7 rule. Branch `fix/workflow-security-audit-2026-07-19` staged (versioned because 2026-06-20 branch already existed). Report: `articles/workflow-security-audit-2026-07-19.md`.
 
 ## Lessons (durable)
+- [[iss-006-morning-cohort-stays-dead-day-2-post-partial-recovery-on-12-21]] — morning-silent-with-recovery-wave shape now n=3 at {12-06, 12-20, 12-21}; 06:00–07:30Z is scheduler-tier-distinct from the rest of the fleet post-partial-recovery
 - [[oauth-outage-zero-token-signature]] — zero-token `result_json` = missing CLI auth, not a model error
 - [[monitor-monitored-coupling]] — a monitor sharing a dependency with the monitored fleet can't catch outages of that dependency
 - [[github-actions-cannot-create-prs]] — default Actions token cannot open PRs; surface compare links instead

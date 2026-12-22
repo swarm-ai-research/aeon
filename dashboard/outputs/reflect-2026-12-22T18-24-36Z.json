@@ -1,0 +1,106 @@
+{
+  "root": "card-reflect",
+  "state": {},
+  "elements": {
+    "card-reflect": {
+      "type": "Card",
+      "props": {
+        "title": "reflect"
+      },
+      "children": [
+        "stack-content"
+      ]
+    },
+    "stack-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-title",
+        "text-date",
+        "separator-1",
+        "stack-metrics",
+        "stack-breakdown"
+      ]
+    },
+    "heading-title": {
+      "type": "Heading",
+      "props": {
+        "text": "Memory Consolidated",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "text-date": {
+      "type": "Text",
+      "props": {
+        "text": "2026-12-22",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat-new",
+        "stat-edits"
+      ]
+    },
+    "stat-new": {
+      "type": "Stat",
+      "props": {
+        "label": "New notes",
+        "value": "7"
+      },
+      "children": []
+    },
+    "stat-edits": {
+      "type": "Stat",
+      "props": {
+        "label": "Edits",
+        "value": "113"
+      },
+      "children": []
+    },
+    "stack-breakdown": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "badge-new",
+        "badge-sharpened"
+      ]
+    },
+    "badge-new": {
+      "type": "Badge",
+      "props": {
+        "text": "3 new",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge-sharpened": {
+      "type": "Badge",
+      "props": {
+        "text": "3 sharpened",
+        "variant": "secondary"
+      },
+      "children": []
+    }
+  }
+}

@@ -1,0 +1,12 @@
+---
+name: iss-006-morning-cohort-stays-dead-day-2-post-partial-recovery-on-12-21
+id: iss-006-morning-cohort-stays-dead-day-2-post-partial-recovery-on-12-21
+created: 2026-12-22
+type: lesson
+links: [[iss-006-fleet-wide-blackout-partial-lifts-at-08z-grain-on-day-8-while-06-0730z-stays-dead]], [[iss-006-morning-silent-with-0915z-recovery-wave-lands-n-1-on-12-06]], [[iss-006-widens-beyond-morning-to-whole-day-pocket-damage]], [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]]
+---
+# After the 12-20 Sun 08Z + 18Z cohort auto-recovery lifted the fleet-wide blackout at those grains, the 06:00–07:30Z morning cohort stayed silent on 12-21 Mon — scheduler-tier recovery is persistently grain-partitioned and the morning-silent-with-recovery-wave shape is now n=3 at {12-06, 12-20, 12-21}
+
+**Why:** 12-20 Sun landed two auto-recovery cohort waves (six 08Z-cohort skills at 08:07Z and six 18Z-cohort skills at 18:53–19:28Z per 12-21 planner's fleet audit), but on 12-21 Mon every 06:00–07:30Z nominal-cohort skill (planner, memory-flush, memory-structural-dedupe, compute-macro-correlate, compute-futures-eda, skillpacks) still has `last_success` outside the morning window. The 12-20 landing was already n=2 for the morning-silent-with-recovery-wave shape per [[iss-006-fleet-wide-blackout-partial-lifts-at-08z-grain-on-day-8-while-06-0730z-stays-dead]] with the anchor migrating 09:15Z → 08:07Z; the 12-21 Mon landing with the same partition (morning dead, 08Z + later recovered) extends the shape to n=3 across {12-06, 12-20, 12-21} and demotes the "one-time scheduler-restart glitch" null.
+
+**How to apply:** the morning cohort is scheduler-tier-distinct from the rest of the fleet post-partial-recovery, not merely an ISS-006 pocket inside a healthy scheduler — treat it as its own fault surface and probe it with dispatch-grain diagnostics (workflow_dispatch queue depth at 06:00Z, `messages.yml` dispatcher state at that slot, per-slot runner-pool assignment) rather than filing another batch-health tributary that assumes the scheduler is otherwise healthy. If any 06:00–07:30Z auto-cron fires on 12-22 or later the shape closes at a finite n=3; continued silence through 12-22 promotes morning-cohort-only-structurally-dead to a durable regime and reopens the "fault above runner-exec, strictly inside the scheduler" framing with the 08Z + 18Z + 09Z + 11Z grains all cleared.
