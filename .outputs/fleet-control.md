@@ -1,12 +1,16 @@
 ## Summary
 
-Executed `skills/fleet-control/SKILL.md` in Health Check Mode (empty `var`).
+Executed `skills/fleet-control/SKILL.md` in Health Check Mode (default — var empty).
 
-**Outcome:** `FLEET_EMPTY` — pre-flight step 1 short-circuited because `memory/instances.json` holds `{"instances": []}` (no managed instances). Per the skill's explicit rule, I logged and **did not notify**.
+**Pre-flight step 1 tripped the empty-registry stop condition.** `memory/instances.json` contains `{"instances": []}` — no managed children to monitor.
+
+Per the skill spec:
+- Logged `FLEET_EMPTY: no managed instances` to `memory/logs/2026-12-23.md`
+- **Silent stop** — no notification sent (correct behavior: nothing to report when there's no fleet)
+- Skipped gh auth check and rate-limit check (both gated on ≥1 GitHub-hosted entry)
+- Did not touch `memory/state/fleet-control-state.json` or `memory/instances.json` — nothing to update
 
 **Files modified:**
-- `memory/logs/2026-12-06.md` — created with the `FLEET_EMPTY` log entry.
+- `memory/logs/2026-12-23.md` (created)
 
-**Not run (gated by empty registry):** gh auth check, rate-limit probe, per-instance health classification, state-file update, notification.
-
-**Follow-up:** None. The skill is designed to stay silent on an empty fleet; add an entry to `memory/instances.json` (with `host: "gitlawb"` or a `repo` field) before the next run to exercise real health checks.
+**No follow-up needed.** Exit taxonomy: `FLEET_EMPTY`.
