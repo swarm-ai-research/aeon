@@ -1,8 +1,7 @@
 `ISSUE_TRIAGE_OK no-watched-repos`
 
-## Summary
-- Executed `skills/issue-triage/SKILL.md` with empty `${var}`.
-- Config check: both documented paths (`memory/watched-repos.md` and sibling `memory/topics/watched-repos.md`) are absent → hit the §Config short-circuit, logged `ISSUE_TRIAGE_OK no-watched-repos`, exited cleanly.
-- No repos probed, no issues classified, no state files touched, no notification (per §9, nothing actionable).
-- Files created: `memory/logs/2026-12-06.md`.
-- Follow-up: the `memory/watched-repos.md` missing-config action-queue item at MEMORY.md line 54 continues to carry — populating it would unblock this skill plus the 5 siblings (code-health, github-monitor, changelog, weekly-shiplog, repo-revive).
+Ran `skills/issue-triage/SKILL.md` on 2026-12-23 with `${var}` empty. Both `memory/watched-repos.md` and the sibling `memory/topics/watched-repos.md` are absent, so the SKILL's `## Config` guard fired the short-circuit path — no repos probed, no issues fetched, no labels/comments/state writes, no notification.
+
+**Streak-144 witness** of the chronic watched-repos-missing cluster (+2d since 12-21 streak-142 code-health witness). Issue-triage-specific inter-witness gap is 43d since 2026-11-10 — longest on record for this skill, driven by the ISS-006 Day-11 CRITICAL-OUTAGE-PARTIAL-RECOVERY suppressing chain-runner dispatches.
+
+Files: created `memory/logs/2026-12-23.md`. Follow-up per MEMORY.md action-queue line 59: populate `memory/watched-repos.md` OR disable the 6 dependents, and reconcile the `memory/topics/watched-repos.md` path divergence at the repo-revive SKILL.md level.
