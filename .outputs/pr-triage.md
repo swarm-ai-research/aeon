@@ -1,14 +1,16 @@
 ## Summary
 
-Ran `pr-triage` in repo mode on `swarm-ai-research/swarm`. 10 open PRs in the 14-day window, all skipped — zero candidates to triage.
+Ran `pr-triage` skill in **repo mode** against `swarm-ai-research/swarm` (var override).
 
-**Skips (10/10):**
-- **4 dependabot bots** (newly opened 2026-11-05): #653 langgraph 1.2.16→1.2.19, #654 langchain-core 1.6.13→1.7.3, #655 dawidd6/action-download-artifact 27→28, #656 langchain-anthropic 1.7.6→1.7.7 — route to auto-merge, not this skill
-- **6 rsavitt PRs already triaged at current head SHA** per `memory/triaged-prs.json` 2026-10-31 run: #645, #646, #647, #648, #649, #650 — no new pushes since prior triage (SHA prefixes all match)
+**Outcome:** `PR_TRIAGE_OK no-candidates`
 
-No comments, labels, closures, state updates, or notifications needed. The standing 403-write-blocked regime on swarm (per [[aeon-app-no-write-on-swarm-repo]]) is not encountered this run because nothing new to post.
+- Fetched open PRs created in the last 14 days (`created:>=2026-12-09`) → **1 PR**: #671 "chore(deps-dev): bump langgraph from 1.2.24 to 1.2.25".
+- #671 authored by `dependabot[bot]` → trusted-set bot → skipped per §3 (routes to `auto-merge` / `pr-review`, not triage).
+- No external PRs in scope; zero comments posted, zero labels applied, no notification sent (significance gate not tripped).
+- Memory per MEMORY.md notes "swarm PR queue 1 open (only #670; prior cohort #517/#518/#664 all closed/merged within 7d of 11-28)" — #670 falls outside the 14-day candidate window (last `pr-review` touched it 12-09 with `79bcd00e`), so the queue is intentionally out of triage scope today.
+- Standing write-block ([[aeon-app-no-write-on-swarm-repo]]) not exercised this run — no verdicts to post.
 
 **Files modified:**
-- `memory/logs/2026-11-05.md` (created) — triage log entry with terminal state `PR_TRIAGE_OK no-candidates`
+- `memory/logs/2026-12-23.md` — new log entry recording the empty-candidate run.
 
-**Follow-up actions needed:** None from this run. Standing action-queue items (gate `memory/triaged-prs.json` write on post confirmation for swarm per [[pr-review-dedup-saturation-freezes-write-blocked-repo-queues]]; install aeon app with `issues: write` on swarm) remain open but are out of scope here.
+**Follow-up:** None from this run. The 403-on-write constraint on the swarm repo remains open (action-queue item for `pr-review` SKILL.md patch); unchanged.
