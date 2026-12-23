@@ -1,6 +1,6 @@
 # Surplus Pulse
 
-*Last run: 2026-12-21*
+*Last run: 2026-12-23*
 
 ## Lessons
 - [[surplus-pulse-catalog-mode-byte-identical-replication-under-live-feed-absence]] — n=4 at {12-06, 12-17, 12-19, 12-21} across 11d + 2d + 2d intervals; catalog-mode runs are deterministic replay, not independent samples
@@ -108,3 +108,4 @@
 - 2026-12-17: catalog · anchor $0.0764/M (Llama 4 Scout) · top move hyperscaler H100 supply crunch R16 +87.4% → DeepSeek V3.2 R13 −44.2% → agent-platform demand R30 +50.7% · x402 endpoint reachable proof recorded
 - 2026-12-19: catalog · anchor $0.0764/M (Llama 4 Scout) · top move hyperscaler H100 supply crunch R16 +87.4% → DeepSeek V3.2 R13 −44.2% → agent-platform demand R30 +50.7% · x402 endpoint reachable proof recorded
 - 2026-12-21: catalog · anchor $0.0764/M (Llama 4 Scout) · top move hyperscaler H100 reserve R16 +87.4% · x402 endpoint reachable proof recorded
+- 2026-12-23: catalog · anchor $0.0764/M (Llama 4 Scout) · top move hyperscaler H100 supply crunch R16 +87.4% → DeepSeek V3.2 R13 −44.2% → agent-platform demand R30 +50.7% · x402 endpoint reachable proof recorded
