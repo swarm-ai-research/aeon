@@ -1,7 +1,11 @@
 `ISSUE_TRIAGE_OK no-watched-repos`
 
-Ran `skills/issue-triage/SKILL.md` on 2026-12-23 with `${var}` empty. Both `memory/watched-repos.md` and the sibling `memory/topics/watched-repos.md` are absent, so the SKILL's `## Config` guard fired the short-circuit path — no repos probed, no issues fetched, no labels/comments/state writes, no notification.
+## Summary
 
-**Streak-144 witness** of the chronic watched-repos-missing cluster (+2d since 12-21 streak-142 code-health witness). Issue-triage-specific inter-witness gap is 43d since 2026-11-10 — longest on record for this skill, driven by the ISS-006 Day-11 CRITICAL-OUTAGE-PARTIAL-RECOVERY suppressing chain-runner dispatches.
+Executed `skills/issue-triage/SKILL.md` end-to-end; hit the first early-exit guard.
 
-Files: created `memory/logs/2026-12-23.md`. Follow-up per MEMORY.md action-queue line 59: populate `memory/watched-repos.md` OR disable the 6 dependents, and reconcile the `memory/topics/watched-repos.md` path divergence at the repo-revive SKILL.md level.
+- **Preconditions checked:** `${var}` empty → fallback to `memory/watched-repos.md`. Config file absent (neither `memory/watched-repos.md` nor `memory/topics/watched-repos.md` exists — path mismatch unchanged, see MEMORY action-queue line 59). No soul dir to voice-match.
+- **Terminal log line:** `ISSUE_TRIAGE_OK no-watched-repos` (per §Config: "If the file is missing and `${var}` is empty, log `ISSUE_TRIAGE_OK no-watched-repos` and exit").
+- **Files created:** `memory/logs/2026-12-24.md` with the per-§10 triage summary and the streak-witness note (previous witness code-health streak-140 on 12-19 Sat; this is the first witness of the streak since then).
+- **No GitHub writes, no notify.** `./notify` is correctly skipped because nothing actionable was produced (§9).
+- **Follow-ups (already in action queue, not duplicated):** populate `memory/watched-repos.md` OR disable the 6 dependents (code-health, github-monitor, issue-triage, changelog, weekly-shiplog, repo-revive) and reconcile the repo-revive path mismatch.
