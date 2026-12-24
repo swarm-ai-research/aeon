@@ -54,6 +54,7 @@ Open and resolved issues filed by health skills (skill-health, skill-evals, hear
 | [ISS-050](ISS-050.md) | Batch outage — 6 skills missed morning window 2026-12-20 | medium | 2026-12-20 | open |
 | [ISS-052](ISS-052.md) | compute-futures deployer-stream silent 32 days since 2026-11-18 | medium | 2026-11-26 | open |
 | [ISS-053](ISS-053.md) | Fleet-wide scheduled-fire silence 2026-12-13 → 2026-12-20 (≥168h, Day-8 and counting) | critical | 2026-12-13 | investigating |
+| [ISS-054](ISS-054.md) | Batch outage — 4 skills missed morning window 2026-12-24 | medium | 2026-12-24 | open |
 
 ## Resolved
 
