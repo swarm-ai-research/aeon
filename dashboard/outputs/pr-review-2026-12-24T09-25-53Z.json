@@ -1,0 +1,165 @@
+{
+  "root": "main-card",
+  "state": {},
+  "elements": {
+    "main-card": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review — 2026-12-24"
+      },
+      "children": [
+        "summary-text",
+        "sep1",
+        "pr-section",
+        "sep2",
+        "stats-section",
+        "sep3",
+        "files-section",
+        "post-alert"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "Reviewed 1, skipped 1 (dependabot bot)"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr-link",
+        "pr-badges"
+      ]
+    },
+    "pr-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#670",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/670",
+        "source": "GitHub"
+      }
+    },
+    "pr-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "sha-badge",
+        "approve-badge",
+        "policy-badge"
+      ]
+    },
+    "sha-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "SHA: 79bcd00e",
+        "variant": "outline"
+      }
+    },
+    "approve-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE 5/5",
+        "variant": "default"
+      }
+    },
+    "policy-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "merge-gate",
+        "variant": "secondary"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats-section": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "critical-stat",
+        "issues-stat",
+        "ci-stat"
+      ]
+    },
+    "critical-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Critical Issues",
+        "value": "0"
+      }
+    },
+    "issues-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Issues",
+        "value": "0"
+      }
+    },
+    "ci-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "CI Checks",
+        "value": "23/23",
+        "trend": "up"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "files-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "files-label",
+        "files-text"
+      ]
+    },
+    "files-label": {
+      "type": "Text",
+      "props": {
+        "text": "Production Changes",
+        "variant": "lead"
+      }
+    },
+    "files-text": {
+      "type": "Text",
+      "props": {
+        "text": "swarm/detection/degradation.py — opt-in hardening defaulting to RNG-equivalent no-ops",
+        "variant": "body"
+      }
+    },
+    "post-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Post Status",
+        "message": "Post blocked by app-perm 403 (n=37)",
+        "type": "warning"
+      }
+    }
+  }
+}
