@@ -1,9 +1,9 @@
-*Skill Freshness — 2026-12-20*
+*Skill Freshness — 2026-12-24*
 🔴 FRESHNESS_STALE — 2 of 2 deps flagged across 2 of 44 enabled consumers
 
 Worst:
-- weekly-shiplog ← articles/skill-analytics-2026-11-25.md (600 h old, weekly-article, STALE)
-- self-review ← articles/skill-evals-2026-12-06.md (336 h old, weekly-article, WARN)
+- self-review ← articles/skill-evals-2026-12-06.md (18d old, articles/weekly, STALE) ← escalated WARN→STALE
+- weekly-shiplog ← articles/skill-analytics-2026-11-25.md (29d old, articles/weekly, STALE) ← chronic, first flagged 12-06
 
-Action: Check `skill-analytics` run history — 3 missed Wednesdays (12-03, 12-10, 12-17); skill-evals WARN will clear if 12-21 Sun 09Z fires clean.
-Full: articles/skill-freshness-2026-12-20.md
+Action: Both producers silent since before the 12-13→12-20 fleet blackout — skill-evals last ran 12-06, skill-analytics last ran 11-25. Run each manually or await scheduler recovery.
+Full: articles/skill-freshness-2026-12-24.md

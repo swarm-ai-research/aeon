@@ -1,0 +1,182 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Freshness — 2026-12-24",
+        "description": "Dependency staleness report for enabled consumers"
+      },
+      "children": [
+        "status-section",
+        "sep1",
+        "stale-deps-section",
+        "sep2",
+        "action-section",
+        "sep3",
+        "full-report-link"
+      ]
+    },
+    "status-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "status-badge",
+        "stat-deps-flagged",
+        "stat-consumers"
+      ]
+    },
+    "status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "🔴 FRESHNESS_STALE",
+        "variant": "destructive"
+      }
+    },
+    "stat-deps-flagged": {
+      "type": "Stat",
+      "props": {
+        "label": "Flagged Dependencies",
+        "value": "2 of 2"
+      }
+    },
+    "stat-consumers": {
+      "type": "Stat",
+      "props": {
+        "label": "Affected Consumers",
+        "value": "2 of 44"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stale-deps-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stale-heading",
+        "deps-table"
+      ]
+    },
+    "stale-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stale Dependencies (Worst)",
+        "level": "h3"
+      }
+    },
+    "deps-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Consumer",
+          "Dependency Source",
+          "Age",
+          "Category",
+          "Status",
+          "Notes"
+        ],
+        "rows": [
+          [
+            "self-review",
+            "articles/skill-evals-2026-12-06.md",
+            "18d old",
+            "articles/weekly",
+            "STALE",
+            "escalated WARN→STALE"
+          ],
+          [
+            "weekly-shiplog",
+            "articles/skill-analytics-2026-11-25.md",
+            "29d old",
+            "articles/weekly",
+            "STALE",
+            "chronic, first flagged 12-06"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "action-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "action-heading",
+        "action-alert",
+        "producer-details"
+      ]
+    },
+    "action-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Action Required",
+        "level": "h3"
+      }
+    },
+    "action-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Producer Silence",
+        "message": "Both producers have been silent since before the 12-13→12-20 fleet blackout. Run each manually or await scheduler recovery.",
+        "type": "warning"
+      }
+    },
+    "producer-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "producer-line-1",
+        "producer-line-2"
+      ]
+    },
+    "producer-line-1": {
+      "type": "Text",
+      "props": {
+        "text": "skill-evals last ran: 2026-12-06",
+        "variant": "muted"
+      }
+    },
+    "producer-line-2": {
+      "type": "Text",
+      "props": {
+        "text": "skill-analytics last ran: 2026-11-25",
+        "variant": "muted"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "full-report-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "Full Freshness Report",
+        "href": "articles/skill-freshness-2026-12-24.md",
+        "source": "aeon"
+      }
+    }
+  }
+}
