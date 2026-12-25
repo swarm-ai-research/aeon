@@ -1,1 +1,1 @@
--f
+batch gap 2026-12-25: 2 scheduled skills didnt run (06:00-07:30 UTC) - planner, compute-futures-eda. WARN under SKILL thresholds. Morning cohort silent 5th consecutive day (12-21 to 12-25); Day-12 of ISS-053. Tracked under ISS-054 + ISS-053, no new filing.

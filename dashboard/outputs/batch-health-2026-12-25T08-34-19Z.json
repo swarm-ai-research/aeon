@@ -1,0 +1,191 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "batch-health",
+        "description": "2026-12-25 batch scheduling status"
+      },
+      "children": [
+        "alert-gap",
+        "sep-1",
+        "batch-info",
+        "sep-2",
+        "cohort-status",
+        "sep-3",
+        "issue-tracking"
+      ]
+    },
+    "alert-gap": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Batch Gap Detected",
+        "message": "2 scheduled skills did not run during 06:00–07:30 UTC window"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "batch-info": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-affected",
+        "skills-badges",
+        "heading-status",
+        "status-text"
+      ]
+    },
+    "heading-affected": {
+      "type": "Heading",
+      "props": {
+        "text": "Affected Skills",
+        "level": "h3"
+      }
+    },
+    "skills-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-planner",
+        "badge-compute"
+      ]
+    },
+    "badge-planner": {
+      "type": "Badge",
+      "props": {
+        "text": "planner",
+        "variant": "outline"
+      }
+    },
+    "badge-compute": {
+      "type": "Badge",
+      "props": {
+        "text": "compute-futures-eda",
+        "variant": "outline"
+      }
+    },
+    "heading-status": {
+      "type": "Heading",
+      "props": {
+        "text": "Threshold Status",
+        "level": "h3"
+      }
+    },
+    "status-text": {
+      "type": "Text",
+      "props": {
+        "text": "WARN under SKILL thresholds",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "cohort-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-cohort",
+        "cohort-text",
+        "consecutive-text"
+      ]
+    },
+    "heading-cohort": {
+      "type": "Heading",
+      "props": {
+        "text": "Morning Cohort",
+        "level": "h3"
+      }
+    },
+    "cohort-text": {
+      "type": "Text",
+      "props": {
+        "text": "Silent 5th consecutive day",
+        "variant": "body"
+      }
+    },
+    "consecutive-text": {
+      "type": "Text",
+      "props": {
+        "text": "Period: 2026-12-21 to 2026-12-25",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "issue-tracking": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-issues",
+        "issues-stack",
+        "filing-note"
+      ]
+    },
+    "heading-issues": {
+      "type": "Heading",
+      "props": {
+        "text": "Issue Tracking",
+        "level": "h3"
+      }
+    },
+    "issues-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "issue-053",
+        "issue-054"
+      ]
+    },
+    "issue-053": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ISS-053 (Day 12)",
+        "href": "#ISS-053"
+      }
+    },
+    "issue-054": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ISS-054",
+        "href": "#ISS-054"
+      }
+    },
+    "filing-note": {
+      "type": "Text",
+      "props": {
+        "text": "No new filing",
+        "variant": "caption"
+      }
+    }
+  }
+}
