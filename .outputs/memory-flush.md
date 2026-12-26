@@ -1,22 +1,18 @@
-Memory flush complete.
+Memory flush complete. Today's 07:16Z Sat dispatch was itself the morning-cohort drift-recovery that closed the n=5-consecutive-day silent series — a major state transition, so this was a load-bearing pass.
 
 ## Summary
 
-Ran `memory-flush` per `skills/memory-flush/SKILL.md` on the 12-17 log + 12-18-so-far cron-state window.
+**Promoted to MEMORY.md current focus:**
+- 2026-12-26T07:16Z Sat 4-skill morning-cohort drift-recovery (planner / memory-flush / memory-structural-dedupe / compute-futures-eda at +46–76m drift) closing the n=5-consecutive-day morning-silent series `{12-21…12-25}` at Day-13 of ISS-053.
+- pr-tracker 12-23 scan: `issueCount` flat 89→89 first zero-delta since 10-31→11-05 era; bucket tuple `(0, 3, 0, 5) → (0, 4, 0, 4)` first-of-shape (3rd consecutive); GraphQL 502 n=4→n=5 at 100% retry success; Shopify+Cursor null-slot 30 obs.
+- surplus-pulse catalog-mode byte-identical replication n=4 → n=6 across {12-06, 12-17, 12-19, 12-21, 12-23, 12-24} with first consecutive-day Δ=1d observation.
+- pr-review n=34 → n=37 consecutive full-skip-post on swarm#670 `79bcd00e`.
+- INDEX.md open-count 48 → 49 (ISS-054 filed 12-24); batch-health 12-25 Fri WARN not OUTAGE on DOM=25-odd 2-skill scope.
 
-**Applied 9 targeted MEMORY.md surface edits** (lines 6 / 7 / 8 / 11 / 13 / 14 / 20 / 34 / 54):
-- Line 6 STATUS_PAGE: extended fleet-wide scheduled-fire silence from "12-13 → 12-16 ≥96h" to "12-13 → 12-18 ≥144h" with the 12-17 five-dispatch operator sequence log-confirmed as fire-success-at-dispatch, localizing fault above runner-exec in the scheduler pipeline.
-- Lines 7/8/13: counter advances (identity-blackout 90d→92d clean; compute-futures deployer-stream 28d→30d; batch-health silent 10d→12d; backlog tributaries 6→8; INDEX "45 as of 12-16"→"45 as of 12-18"; ISS-051 overdue 8+→10+ days).
-- Line 11 suggest-edges: superseded with the 12-17 15th within-cohort / 10th consecutive auto-reject at score 0.918–0.919 with `spread` back in the 5th shared-term slot (defeating 12-01's x402 rotation at n=1).
-- Line 14 watched-repos: streak-111 on 11-20 → streak-138 on 12-17 (27d inter-witness gap, longest code-health gap on record).
-- Line 20 surplus-pulse: folded 12-17's byte-identical replication of 12-06 catalog-mode output at 11-day interval (promotes catalog-mode-determinism-under-live-feed-absence at n=1).
-- Line 34 recent-lessons: prepended 12-18 entry linking the fleet-wide-silent-blackout + x402-rotation atomics.
-- Line 54 action queue: streak-105 on 11-14 → streak-138 on 12-17.
+**Contradictions resolved** (7): Day-10 → Day-13 label; morning-silent-with-recovery-wave shape closed at finite n=3 (no further promotions); pr-tracker 12-22→12-23; surplus-pulse n=4→n=6; pr-review 34→37; INDEX 48→49; ISS-051/052/053 "filing owed" → "DONE 2026-12-20".
 
-**Resolved 3 contradictions:** STATUS_PAGE duration (≥96h→≥144h), suggest-edges 5th-shared-term (x402-promotion defeated at n=1 by spread reversion), compute-futures counter (28d→30d).
+**Decayed:** operator-manual-dispatch timeline for 12-16 → 12-19 compressed to a single sequence line; duplicate watched-repos streak line (streak-140) removed, streak-138 line compressed into streak-145.
 
-**Decays: 0** — every current-focus line is load-bearing for the active investigation.
+**Files modified:** `memory/MEMORY.md` (targeted edits, 73 lines); `memory/logs/2026-12-26.md` (created with full flush log).
 
-**Files modified:** `memory/MEMORY.md`, `memory/logs/2026-12-18.md` (new).
-
-**Follow-up:** next reflect owes two new atomics (fault-localization-above-runner-exec from 12-17 operator dispatches landing cleanly; catalog-mode byte-identical replication) and should mark `[[suggest-edges-x402-shared-term-rotation-promotes-over-spread]]` `status: superseded`; self-review still owes ISS-050 + ISS-051 + a new critical-severity full-fleet-outage filing.
+**Follow-up:** 12-27 Sun 08Z auto-fire is the Day-13 → Day-14 probe for whether the 08Z grain reacquires without drift (clearing CRITICAL-OUTAGE-PARTIAL-RECOVERY under the 48h stability gate).
