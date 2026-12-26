@@ -1,0 +1,70 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "reflect"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_consolidated",
+        "text_date",
+        "stack_metrics"
+      ]
+    },
+    "heading_consolidated": {
+      "type": "Heading",
+      "props": {
+        "text": "memory consolidated",
+        "level": "h3"
+      }
+    },
+    "text_date": {
+      "type": "Text",
+      "props": {
+        "text": "2026-12-26",
+        "variant": "caption"
+      }
+    },
+    "stack_metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat_notes",
+        "stat_entries"
+      ]
+    },
+    "stat_notes": {
+      "type": "Stat",
+      "props": {
+        "label": "notes",
+        "value": "26",
+        "delta": "+26",
+        "trend": "up"
+      }
+    },
+    "stat_entries": {
+      "type": "Stat",
+      "props": {
+        "label": "entries",
+        "value": "256",
+        "delta": "+256",
+        "trend": "up"
+      }
+    }
+  }
+}
