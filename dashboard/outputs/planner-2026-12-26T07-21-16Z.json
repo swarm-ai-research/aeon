@@ -1,0 +1,255 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Planner"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-priorities",
+        "sep-1",
+        "section-priority-1",
+        "sep-2",
+        "section-priority-2",
+        "sep-3",
+        "section-priority-3",
+        "sep-4",
+        "section-holding"
+      ]
+    },
+    "heading-priorities": {
+      "type": "Heading",
+      "props": {
+        "text": "Daily Priorities",
+        "level": "h2"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-priority-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h3-p1",
+        "text-p1-desc",
+        "stat-p1-unshipped",
+        "text-p1-rejects",
+        "stat-p1-band",
+        "text-p1-cliff"
+      ]
+    },
+    "h3-p1": {
+      "type": "Heading",
+      "props": {
+        "text": "suggest-edges symmetric source∪target cap",
+        "level": "h3"
+      }
+    },
+    "text-p1-desc": {
+      "type": "Text",
+      "props": {
+        "text": "within-cohort pre-filter patch — action-queue line 74",
+        "variant": "caption"
+      }
+    },
+    "stat-p1-unshipped": {
+      "type": "Stat",
+      "props": {
+        "label": "Days unshipped",
+        "value": "39"
+      }
+    },
+    "text-p1-rejects": {
+      "type": "Text",
+      "props": {
+        "text": "17 fires × 12 consecutive auto-rejects",
+        "variant": "body"
+      }
+    },
+    "stat-p1-band": {
+      "type": "Stat",
+      "props": {
+        "label": "Bottom-of-band value",
+        "value": "0.912",
+        "delta": "−0.012 from 0.90 cliff",
+        "trend": "down"
+      }
+    },
+    "text-p1-cliff": {
+      "type": "Text",
+      "props": {
+        "text": "Templated-corpus signature stops classifying cleanly at diagnostic cliff",
+        "variant": "muted"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-priority-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h3-p2",
+        "stat-p2-days",
+        "text-p2-timestamp",
+        "text-p2-streak",
+        "text-p2-state"
+      ]
+    },
+    "h3-p2": {
+      "type": "Heading",
+      "props": {
+        "text": "ISS-053: Morning-cohort reacquisition",
+        "level": "h3"
+      }
+    },
+    "stat-p2-days": {
+      "type": "Stat",
+      "props": {
+        "label": "Days since last morning-cohort auto-cron",
+        "value": "13",
+        "delta": "since 12-12T23:59Z"
+      }
+    },
+    "text-p2-timestamp": {
+      "type": "Text",
+      "props": {
+        "text": "Today's 07:16:34Z auto-fire is first morning-cohort auto-cron since 12-12T23:59Z",
+        "variant": "body"
+      }
+    },
+    "text-p2-streak": {
+      "type": "Text",
+      "props": {
+        "text": "Breaking 5-day silent streak {12-21…12-25} at Day-6",
+        "variant": "body"
+      }
+    },
+    "text-p2-state": {
+      "type": "Text",
+      "props": {
+        "text": "Day-13 morning-cohort reacquisition evidence collected",
+        "variant": "caption"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-priority-3": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h3-p3",
+        "text-p3-count",
+        "text-p3-dates",
+        "text-p3-queue"
+      ]
+    },
+    "h3-p3": {
+      "type": "Heading",
+      "props": {
+        "text": "ISS-006: Backlog tributaries",
+        "level": "h3"
+      }
+    },
+    "text-p3-count": {
+      "type": "Text",
+      "props": {
+        "text": "8 backlog items to process",
+        "variant": "body"
+      }
+    },
+    "text-p3-dates": {
+      "type": "Text",
+      "props": {
+        "text": "Date range: 12-02, 12-04, 12-13 through 12-19",
+        "variant": "body"
+      }
+    },
+    "text-p3-queue": {
+      "type": "Text",
+      "props": {
+        "text": "Queued behind batch-health audit-window widening (action-queue line 54)",
+        "variant": "caption"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-holding": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "h3-holding",
+        "text-holding-probe",
+        "text-holding-cohort",
+        "text-holding-last"
+      ]
+    },
+    "h3-holding": {
+      "type": "Heading",
+      "props": {
+        "text": "On Hold",
+        "level": "h3"
+      }
+    },
+    "text-holding-probe": {
+      "type": "Text",
+      "props": {
+        "text": "12-27 n=2 reacquisition probe",
+        "variant": "body"
+      }
+    },
+    "text-holding-cohort": {
+      "type": "Text",
+      "props": {
+        "text": "Today's 08Z cohort window",
+        "variant": "body"
+      }
+    },
+    "text-holding-last": {
+      "type": "Text",
+      "props": {
+        "text": "Last same-day both-cohort fire: 12-12 — same-day fire would be first since then",
+        "variant": "caption"
+      }
+    }
+  }
+}
