@@ -1,0 +1,249 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review — 2026-12-27"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "pr674",
+        "sep2",
+        "pr675"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "Reviewed 2, skipped 1 (bot: 1 dependabot).",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "pr674": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr674-link",
+        "pr674-status",
+        "pr674-details",
+        "pr674-ci",
+        "pr674-post"
+      ]
+    },
+    "pr674-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#674",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/674",
+        "source": "GitHub"
+      }
+    },
+    "pr674-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pr674-approve",
+        "pr674-score",
+        "pr674-crit",
+        "pr674-issues"
+      ]
+    },
+    "pr674-approve": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      }
+    },
+    "pr674-score": {
+      "type": "Badge",
+      "props": {
+        "text": "5/5",
+        "variant": "secondary"
+      }
+    },
+    "pr674-crit": {
+      "type": "Badge",
+      "props": {
+        "text": "0 critical",
+        "variant": "outline"
+      }
+    },
+    "pr674-issues": {
+      "type": "Badge",
+      "props": {
+        "text": "0 issues",
+        "variant": "outline"
+      }
+    },
+    "pr674-details": {
+      "type": "Text",
+      "props": {
+        "text": "quality_gap direction fix",
+        "variant": "body"
+      }
+    },
+    "pr674-ci": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pr674-ci-text",
+        "pr674-ci-badge"
+      ]
+    },
+    "pr674-ci-text": {
+      "type": "Text",
+      "props": {
+        "text": "CI:",
+        "variant": "caption"
+      }
+    },
+    "pr674-ci-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "23 green",
+        "variant": "default"
+      }
+    },
+    "pr674-post": {
+      "type": "Alert",
+      "props": {
+        "title": "Post Status",
+        "message": "Post 403 (swarm write-block, n=38)",
+        "type": "warning"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "pr675": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "pr675-link",
+        "pr675-status",
+        "pr675-details",
+        "pr675-ci",
+        "pr675-post",
+        "pr675-merge"
+      ]
+    },
+    "pr675-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#675",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/675",
+        "source": "GitHub"
+      }
+    },
+    "pr675-status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pr675-approve",
+        "pr675-score",
+        "pr675-crit",
+        "pr675-issues"
+      ]
+    },
+    "pr675-approve": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      }
+    },
+    "pr675-score": {
+      "type": "Badge",
+      "props": {
+        "text": "5/5",
+        "variant": "secondary"
+      }
+    },
+    "pr675-crit": {
+      "type": "Badge",
+      "props": {
+        "text": "0 critical",
+        "variant": "outline"
+      }
+    },
+    "pr675-issues": {
+      "type": "Badge",
+      "props": {
+        "text": "0 issues",
+        "variant": "outline"
+      }
+    },
+    "pr675-details": {
+      "type": "Text",
+      "props": {
+        "text": "Loader refactor to model_fields",
+        "variant": "body"
+      }
+    },
+    "pr675-ci": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "pr675-ci-text",
+        "pr675-ci-badge"
+      ]
+    },
+    "pr675-ci-text": {
+      "type": "Text",
+      "props": {
+        "text": "CI:",
+        "variant": "caption"
+      }
+    },
+    "pr675-ci-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "23 green",
+        "variant": "default"
+      }
+    },
+    "pr675-post": {
+      "type": "Alert",
+      "props": {
+        "title": "Post Status",
+        "message": "Post 403 (n=39)",
+        "type": "warning"
+      }
+    },
+    "pr675-merge": {
+      "type": "Alert",
+      "props": {
+        "title": "Merge Guidance",
+        "message": "Merge after #674 per author guidance",
+        "type": "info"
+      }
+    }
+  }
+}
