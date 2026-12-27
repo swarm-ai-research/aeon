@@ -1,15 +1,10 @@
 ## Summary
 
-**Exit:** `GLMETRICS_EMPTY` — silent stop (no notify).
-
-**Pre-flight result:**
-- Node present (`v22.24.0`) ✓
-- `memory/gitlawb-fleet.json` **missing** ✗ (also `memory/gitlawb-metrics.jsonl` missing)
-- Per SKILL step 2: an empty fleet is not news — stop without notifying.
+Ran the `gitlawb-fleet-metrics` skill. Pre-flight step 2 tripped — `memory/gitlawb-fleet.json` is missing (and `memory/gitlawb-metrics.jsonl` likewise absent), so there is no fleet to report. Per the skill, this is a silent stop: logged `GLMETRICS_EMPTY` to `memory/logs/2026-12-27.md` and did not call `./notify`.
 
 **Files modified:**
-- Created `memory/logs/2026-12-25.md` with the `GLMETRICS_EMPTY` log entry.
+- `memory/logs/2026-12-27.md` (created)
 
-**Not executed:** `fleet-cli.mjs metrics` (no state to read), `./notify` (correct silent-exit path).
+**Exit:** `GLMETRICS_EMPTY`
 
-**Follow-ups:** None from this skill — an empty fleet is the designed silent case. If the GitLawb safety layer is expected to be live, a separate investigation into `prototypes/gitlawb-safety/` (fleet bootstrap / registry creation) would be required, but that is outside this skill's read-only scope.
+**Follow-up:** None owed by this skill. The absent fleet state is the expected empty-case; it would only need investigation if the operator believes a GitLawb fleet should currently be registered (in which case `gitlawb-fleet` is the minting/renewing skill to look at, not this read-only observability one).
