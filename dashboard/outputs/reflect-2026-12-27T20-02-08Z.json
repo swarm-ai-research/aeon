@@ -1,0 +1,118 @@
+{
+  "root": "card_reflect",
+  "state": {},
+  "elements": {
+    "card_reflect": {
+      "type": "Card",
+      "props": {
+        "title": "reflect",
+        "description": "Memory consolidation report"
+      },
+      "children": [
+        "stack_main"
+      ]
+    },
+    "stack_main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_main",
+        "stack_metrics_section",
+        "separator_1",
+        "stack_status_section"
+      ]
+    },
+    "heading_main": {
+      "type": "Heading",
+      "props": {
+        "text": "memory consolidated — 2026-12-27",
+        "level": "h2"
+      }
+    },
+    "stack_metrics_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stack_metrics",
+        "text_breakdown"
+      ]
+    },
+    "stack_metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "lg"
+      },
+      "children": [
+        "stat_n",
+        "stat_e"
+      ]
+    },
+    "stat_n": {
+      "type": "Stat",
+      "props": {
+        "label": "Nodes",
+        "value": "+1n"
+      }
+    },
+    "stat_e": {
+      "type": "Stat",
+      "props": {
+        "label": "Entities",
+        "value": "+9e"
+      }
+    },
+    "text_breakdown": {
+      "type": "Text",
+      "props": {
+        "text": "0 splits, 2 new atoms",
+        "variant": "caption"
+      }
+    },
+    "separator_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stack_status_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_issue",
+        "text_stability",
+        "text_note"
+      ]
+    },
+    "badge_issue": {
+      "type": "Badge",
+      "props": {
+        "text": "Day-14 ISS-053",
+        "variant": "secondary"
+      }
+    },
+    "text_stability": {
+      "type": "Text",
+      "props": {
+        "text": "08Z crosses 48h stability at +8m",
+        "variant": "body"
+      }
+    },
+    "text_note": {
+      "type": "Text",
+      "props": {
+        "text": "morning grain reverts silent after 12-26 single-day blip",
+        "variant": "caption"
+      }
+    }
+  }
+}
