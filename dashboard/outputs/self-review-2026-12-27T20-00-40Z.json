@@ -1,0 +1,283 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "Self Review",
+        "description": "2026-12-27"
+      },
+      "children": [
+        "main-stack"
+      ]
+    },
+    "main-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "lg"
+      },
+      "children": [
+        "quality-section",
+        "separator-1",
+        "reliability-section",
+        "separator-2",
+        "actions-section",
+        "separator-3",
+        "recommendations-section"
+      ]
+    },
+    "quality-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "quality-heading",
+        "quality-content"
+      ]
+    },
+    "quality-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Quality",
+        "level": "h2"
+      }
+    },
+    "quality-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "quality-line-1",
+        "quality-line-2",
+        "quality-line-3"
+      ]
+    },
+    "quality-line-1": {
+      "type": "Text",
+      "props": {
+        "text": "5 articles in window",
+        "variant": "body"
+      }
+    },
+    "quality-line-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "quality-badge-cost",
+        "quality-badge-fresh"
+      ]
+    },
+    "quality-badge-cost": {
+      "type": "Badge",
+      "props": {
+        "text": "1 substantive cost-report",
+        "variant": "default"
+      }
+    },
+    "quality-badge-fresh": {
+      "type": "Badge",
+      "props": {
+        "text": "4 skill-freshness (2 NO_CHANGE)",
+        "variant": "secondary"
+      }
+    },
+    "quality-line-3": {
+      "type": "Text",
+      "props": {
+        "text": "No compute-pulse / vuln-scan / code-health landed",
+        "variant": "muted"
+      }
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "reliability-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "reliability-heading",
+        "reliability-content"
+      ]
+    },
+    "reliability-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Reliability",
+        "level": "h2"
+      }
+    },
+    "reliability-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "rel-item-1",
+        "rel-item-2",
+        "rel-item-3",
+        "rel-item-4",
+        "rel-item-5"
+      ]
+    },
+    "rel-item-1": {
+      "type": "Badge",
+      "props": {
+        "text": "Day-14 of ISS-053",
+        "variant": "outline"
+      }
+    },
+    "rel-item-2": {
+      "type": "Text",
+      "props": {
+        "text": "08Z grain crossed 48h stability gate today at +8m drift (vs prior +31m/+37–67m/+82m)",
+        "variant": "body"
+      }
+    },
+    "rel-item-3": {
+      "type": "Text",
+      "props": {
+        "text": "Morning cohort 1/8 days acquired (12-26 only)",
+        "variant": "body"
+      }
+    },
+    "rel-item-4": {
+      "type": "Text",
+      "props": {
+        "text": "Sun-06Z weekly still dead at 6+ cycles",
+        "variant": "body"
+      }
+    },
+    "rel-item-5": {
+      "type": "Badge",
+      "props": {
+        "text": "swarm#670 MERGED 12-26 — closes Day-75+ write-block saga at n=37",
+        "variant": "secondary"
+      }
+    },
+    "separator-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "actions-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "actions-heading",
+        "actions-content"
+      ]
+    },
+    "actions-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Actions Taken",
+        "level": "h2"
+      }
+    },
+    "actions-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "action-1",
+        "action-2"
+      ]
+    },
+    "action-1": {
+      "type": "Text",
+      "props": {
+        "text": "Rewrote one stale MEMORY.md line (swarm#670 post-merge state)",
+        "variant": "body"
+      }
+    },
+    "action-2": {
+      "type": "Text",
+      "props": {
+        "text": "Wrote full 6-section review to articles/self-review-2026-12-27.md",
+        "variant": "body"
+      }
+    },
+    "separator-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "recommendations-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "recommendations-heading",
+        "recommendations-content"
+      ]
+    },
+    "recommendations-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Recommendations",
+        "level": "h2"
+      }
+    },
+    "recommendations-content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "rec-1",
+        "rec-2",
+        "rec-3"
+      ]
+    },
+    "rec-1": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "Operator — close out ISS-053",
+        "message": "Pending 12-28 Mon morning-cohort witness"
+      }
+    },
+    "rec-2": {
+      "type": "Alert",
+      "props": {
+        "type": "info",
+        "title": "Ship suggest-edges symmetric source∪target cap",
+        "message": "Longest known-fix on backlog (17 fires × 12 rejects × 46d)"
+      }
+    },
+    "rec-3": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Ship batch-health OUTAGE threshold patch",
+        "message": "12-25 odd-DOM WARN was 2nd confirmed below-threshold observation"
+      }
+    }
+  }
+}

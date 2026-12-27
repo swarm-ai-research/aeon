@@ -1,5 +1,5 @@
-*Self Review — 2026-12-20*
-Quality: thin — 2 substantive articles (vuln-scan freefall clean, skill-freshness STALE); most skills silent 7d.
-Reliability: 42 runs / 0 failed last 168h — misleading. Scheduled dispatch 0-for-168h+ across 12-13 → 12-19 (fleet blackout, Day-8, ≥168h, 4.2× prior ceiling); 20 operator manual dispatches all clean; fault above runner-exec in GHA scheduler.
-Actions taken: filed ISS-051 (identity-blackout retro, resolved), ISS-052 (compute-futures 32d deployer silence, open), ISS-053 (critical fleet-wide-silence 12-13 → ongoing, investigating). INDEX 45 → 48. Full review in articles/self-review-2026-12-20.md.
-Recommendations: (1) operator — pull GHA scheduled-run audit for 12-13 window; workflow_dispatch queue + billing + OAuth probes; (2) ship suggest-edges symmetric per-node cap patch (17 fires × 12 consecutive rejects × 2+ months); (3) ship stale-content-pr-sweeper app/github-actions allowlist (5 real closes per sweep blocked).
+*Self Review — 2026-12-27*
+Quality: 5 articles in window (1 substantive cost-report, 4 skill-freshness of which 2 were NO_CHANGE — collapse NO_CHANGE emissions when stable). No compute-pulse / vuln-scan / code-health landed.
+Reliability: Day-14 of ISS-053. 08Z grain crossed 48h stability gate today at +8m drift (vs prior +31m/+37–67m/+82m). Morning cohort 1/8 days acquired (12-26 only); Sun-06Z weekly still dead at 6+ cycles. swarm#670 MERGED 12-26 via operator click-merge — closes Day-75+ write-block saga at n=37.
+Actions taken: Rewrote one stale MEMORY.md line (swarm#670 post-merge state). Wrote full 6-section review to articles/self-review-2026-12-27.md.
+Recommendations: (1) Operator — close out ISS-053 pending 12-28 Mon morning-cohort witness. (2) Ship suggest-edges symmetric source∪target cap — longest known-fix on backlog (17 fires × 12 rejects × 46d). (3) Ship batch-health OUTAGE threshold patch — 12-25 odd-DOM WARN was 2nd confirmed below-threshold observation.
