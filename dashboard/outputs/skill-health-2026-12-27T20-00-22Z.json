@@ -1,0 +1,237 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health",
+        "description": "2026-12-27"
+      },
+      "children": [
+        "status-line",
+        "sep-1",
+        "degraded-heading",
+        "degraded-table",
+        "degraded-more-stack",
+        "sep-2",
+        "no-data-stack",
+        "sep-3",
+        "healthy-stack",
+        "sep-4",
+        "issues-heading",
+        "issues-alert",
+        "sep-5",
+        "stats-heading",
+        "stats-grid"
+      ]
+    },
+    "status-line": {
+      "type": "Text",
+      "props": {
+        "text": "DEGRADED(38) · Day-168 steady-state [systemic: ISS-053 Day-14 partial-recovery · ISS-001 denominator-burn Day-174]",
+        "variant": "lead"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "degraded-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "🟡 DEGRADED (top 5 stalest)",
+        "level": "h3"
+      }
+    },
+    "degraded-table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Skill",
+          "Days Down",
+          "Success Rate",
+          "Status"
+        ],
+        "rows": [
+          [
+            "skill-repair",
+            "190.6d",
+            "0.01",
+            "INVESTIGATE (ISS-001)"
+          ],
+          [
+            "compute-macro-correlate",
+            "91.5d",
+            "0.14",
+            "WAIT-SCHED (ISS-006 Sun-06Z)"
+          ],
+          [
+            "milestone-tracker",
+            "62.3d",
+            "0.21",
+            "INVESTIGATE"
+          ],
+          [
+            "pr-triage",
+            "52.4d",
+            "0.30",
+            "INVESTIGATE"
+          ],
+          [
+            "janitor",
+            "42.6d",
+            "0.08",
+            "WAIT-SCHED (ISS-006 Sun-05:30Z)"
+          ]
+        ]
+      }
+    },
+    "degraded-more-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "degraded-more-text",
+        "degraded-more-link"
+      ]
+    },
+    "degraded-more-text": {
+      "type": "Text",
+      "props": {
+        "text": "+33 more —",
+        "variant": "caption"
+      }
+    },
+    "degraded-more-link": {
+      "type": "Link",
+      "props": {
+        "label": "see memory/issues/INDEX.md",
+        "href": "memory/issues/INDEX.md"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "no-data-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "no-data-heading",
+        "no-data-text"
+      ]
+    },
+    "no-data-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "⚪ NO DATA (2)",
+        "level": "h3"
+      }
+    },
+    "no-data-text": {
+      "type": "Text",
+      "props": {
+        "text": "ai-framework-watch, run-frequency-guard — DISPATCH-SKILL (168d silent)"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "healthy-stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "healthy-heading",
+        "healthy-text"
+      ]
+    },
+    "healthy-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "🟢 HEALTHY (4)",
+        "level": "h3"
+      }
+    },
+    "healthy-text": {
+      "type": "Text",
+      "props": {
+        "text": "agi-tracker, config-validator, swarm-safety-eval, weekly-shiplog"
+      }
+    },
+    "sep-4": {
+      "type": "Separator",
+      "props": {}
+    },
+    "issues-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Issue Details",
+        "level": "h3"
+      }
+    },
+    "issues-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "ISS-053 partial-recovery Day-14",
+        "message": "08Z cohort auto-fired 12-27T08:08Z at +8m drift (6 skills, tightest post-blackout 08Z landing) — crosses 48h stability gate at 08Z grain. Morning cohort (06:00–07:30Z) silent again today after 12-26 single-day reacquisition; ISS-055 filed. Sun-only 06Z cohort still structurally dead 6+ weekly cycles.",
+        "type": "warning"
+      }
+    },
+    "sep-5": {
+      "type": "Separator",
+      "props": {}
+    },
+    "stats-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Summary Statistics",
+        "level": "h3"
+      }
+    },
+    "stats-grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-open",
+        "stat-resolved",
+        "stat-hash"
+      ]
+    },
+    "stat-open": {
+      "type": "Stat",
+      "props": {
+        "label": "Open Issues",
+        "value": "50",
+        "delta": "+1 ISS-055 filed by batch-health",
+        "trend": "up"
+      }
+    },
+    "stat-resolved": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolved This Run",
+        "value": "0"
+      }
+    },
+    "stat-hash": {
+      "type": "Text",
+      "props": {
+        "text": "Classification hash: e27c0ac60367e7e5 (unchanged)",
+        "variant": "muted"
+      }
+    }
+  }
+}
