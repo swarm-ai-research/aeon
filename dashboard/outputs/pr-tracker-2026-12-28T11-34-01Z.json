@@ -1,0 +1,213 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "PR Tracker — 2026-12-28"
+      },
+      "children": [
+        "stats-section",
+        "sep1",
+        "landed-section",
+        "sep2",
+        "stale-section",
+        "sep3",
+        "notes-section"
+      ]
+    },
+    "stats-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-landed-prefix",
+        "stat-landed-all",
+        "stat-stale-open",
+        "stat-closed"
+      ]
+    },
+    "stat-landed-prefix": {
+      "type": "Stat",
+      "props": {
+        "label": "landed (7d, prefix)",
+        "value": "0"
+      }
+    },
+    "stat-landed-all": {
+      "type": "Stat",
+      "props": {
+        "label": "landed (7d, all-author)",
+        "value": "1"
+      }
+    },
+    "stat-stale-open": {
+      "type": "Stat",
+      "props": {
+        "label": "stale open (>7d, prefix)",
+        "value": "5"
+      }
+    },
+    "stat-closed": {
+      "type": "Stat",
+      "props": {
+        "label": "closed no-merge (7d)",
+        "value": "0"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "landed-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "landed-heading",
+        "landed-list"
+      ]
+    },
+    "landed-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Landed (7d, all-author)",
+        "level": "h3"
+      }
+    },
+    "landed-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-pillow"
+      ]
+    },
+    "pr-pillow": {
+      "type": "StoryLink",
+      "props": {
+        "title": "python-pillow/Pillow #10953",
+        "href": "https://github.com/python-pillow/Pillow/pull/10953",
+        "source": "Reject JPEG 2000 components above 16-bit precision (6d, exits window tomorrow)"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stale-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stale-heading",
+        "stale-list"
+      ]
+    },
+    "stale-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stale Open (>7d, prefix)",
+        "level": "h3"
+      }
+    },
+    "stale-list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr-x402",
+        "pr-rack",
+        "pr-protobufjs-1",
+        "pr-protobufjs-2",
+        "pr-ruvnet"
+      ]
+    },
+    "pr-x402": {
+      "type": "StoryLink",
+      "props": {
+        "title": "x402-foundation/x402 #4470",
+        "href": "https://github.com/x402-foundation/x402/pull/4470",
+        "source": "fix(python): require an integer x402Version (10d)"
+      }
+    },
+    "pr-rack": {
+      "type": "StoryLink",
+      "props": {
+        "title": "rack/rack #2573",
+        "href": "https://github.com/rack/rack/pull/2573",
+        "source": "Release upload tempfiles when a multipart parse fails (11d, axis-7 dwell closed)"
+      }
+    },
+    "pr-protobufjs-1": {
+      "type": "StoryLink",
+      "props": {
+        "title": "protobufjs/protobuf.js #2468",
+        "href": "https://github.com/protobufjs/protobuf.js/pull/2468",
+        "source": "fix: Reject truncated UTF-8 sequences (14d)"
+      }
+    },
+    "pr-protobufjs-2": {
+      "type": "StoryLink",
+      "props": {
+        "title": "protobufjs/protobuf.js #2467",
+        "href": "https://github.com/protobufjs/protobuf.js/pull/2467",
+        "source": "fix: Reject field ids above the maximum (14d)"
+      }
+    },
+    "pr-ruvnet": {
+      "type": "StoryLink",
+      "props": {
+        "title": "ruvnet/RuView #1409",
+        "href": "https://github.com/ruvnet/RuView/pull/1409",
+        "source": "fix(deps): bump fastapi >=0.115.0 (157d)"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "notes-section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "notes-heading",
+        "notes-text"
+      ]
+    },
+    "notes-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Notes",
+        "level": "h3"
+      }
+    },
+    "notes-text": {
+      "type": "Text",
+      "props": {
+        "text": "5-day silent inter-scan under ISS-053 Day-14. Prefix tuple (0, 4, 0, 4) → (0, 5, 0, 3) — 4th consecutive first-of-shape, matches 12-23 single-day prediction over 5-day actual window. New axis-8 exogenous-maintainer-APPROVED-review attractor-exit at n=1: x402 #4467 stale → active via mortezashojaei 12-25 APPROVE (5th x402 maintainer face). issueCount flat 89 → 89 (n=2 consecutive zero-delta).",
+        "variant": "body"
+      }
+    }
+  }
+}
