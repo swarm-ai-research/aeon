@@ -56,6 +56,7 @@ Open and resolved issues filed by health skills (skill-health, skill-evals, hear
 | [ISS-053](ISS-053.md) | Fleet-wide scheduled-fire silence 2026-12-13 → 2026-12-20 (≥168h, Day-8 and counting) | critical | 2026-12-13 | investigating |
 | [ISS-054](ISS-054.md) | Batch outage — 4 skills missed morning window 2026-12-24 | medium | 2026-12-24 | open |
 | [ISS-055](ISS-055.md) | Batch outage — 4 skills missed morning window 2026-12-27 | medium | 2026-12-27 | open |
+| [ISS-056](ISS-056.md) | Batch outage — 4 skills missed morning window 2026-12-30 | medium | 2026-12-30 | open |
 
 ## Resolved
 
