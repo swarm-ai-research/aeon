@@ -1,0 +1,189 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Heartbeat Day-17 ISS-053",
+        "description": "Critical system status alert"
+      },
+      "children": [
+        "alert-critical",
+        "sep-1",
+        "section-timing",
+        "sep-2",
+        "section-selfcheck",
+        "sep-3",
+        "section-health"
+      ]
+    },
+    "alert-critical": {
+      "type": "Alert",
+      "props": {
+        "type": "error",
+        "title": "48h Stability Gate DEFEATED",
+        "message": "Critical failure at n=1"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-timing": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-timing",
+        "text-false-top",
+        "text-08z-silent",
+        "text-morning-silent",
+        "text-tue-silent"
+      ]
+    },
+    "heading-timing": {
+      "type": "Heading",
+      "props": {
+        "text": "Timing Issues",
+        "level": "h3"
+      }
+    },
+    "text-false-top": {
+      "type": "Text",
+      "props": {
+        "text": "12-27 Sun 08Z +8m landing was a false top",
+        "variant": "body"
+      }
+    },
+    "text-08z-silent": {
+      "type": "Text",
+      "props": {
+        "text": "08Z cohort silent again 12-28, 12-29, 12-30",
+        "variant": "body"
+      }
+    },
+    "text-morning-silent": {
+      "type": "Text",
+      "props": {
+        "text": "Morning cohort silent 4 consecutive days: 12-28, 12-29, 12-30, pre-nominal 12-30",
+        "variant": "body"
+      }
+    },
+    "text-tue-silent": {
+      "type": "Text",
+      "props": {
+        "text": "12-29 Tue fully silent at auto-cron",
+        "variant": "body"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-selfcheck": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-selfcheck",
+        "stat-stale",
+        "stat-prior-max",
+        "text-dispatch"
+      ]
+    },
+    "heading-selfcheck": {
+      "type": "Heading",
+      "props": {
+        "text": "Heartbeat Self-Check Status",
+        "level": "h3"
+      }
+    },
+    "stat-stale": {
+      "type": "Stat",
+      "props": {
+        "label": "Stale pre-fire",
+        "value": "72h 7m"
+      }
+    },
+    "stat-prior-max": {
+      "type": "Stat",
+      "props": {
+        "label": "Prior maximum",
+        "value": "47.5h"
+      }
+    },
+    "text-dispatch": {
+      "type": "Text",
+      "props": {
+        "text": "Today's dispatch: operator-manual at 08:22Z (+22m past nominal)",
+        "variant": "body"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {}
+    },
+    "section-health": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-health",
+        "badge-degraded",
+        "stat-skills-chronic",
+        "stat-iss-001-age",
+        "stat-open-issues",
+        "stat-stalled-prs"
+      ]
+    },
+    "heading-health": {
+      "type": "Heading",
+      "props": {
+        "text": "System Health",
+        "level": "h3"
+      }
+    },
+    "badge-degraded": {
+      "type": "Badge",
+      "props": {
+        "text": "🔴 DEGRADED",
+        "variant": "destructive"
+      }
+    },
+    "stat-skills-chronic": {
+      "type": "Stat",
+      "props": {
+        "label": "Skills with chronic sr<0.5",
+        "value": "37"
+      }
+    },
+    "stat-iss-001-age": {
+      "type": "Stat",
+      "props": {
+        "label": "ISS-001 Age",
+        "value": "Day-177"
+      }
+    },
+    "stat-open-issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Open issues",
+        "value": "50"
+      }
+    },
+    "stat-stalled-prs": {
+      "type": "Stat",
+      "props": {
+        "label": "Chronic stalled PRs",
+        "value": "25"
+      }
+    }
+  }
+}
