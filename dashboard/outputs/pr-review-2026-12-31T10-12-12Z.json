@@ -1,0 +1,173 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "PR Review",
+        "description": "2026-12-31"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "pr674-container",
+        "sep2",
+        "pr675-container",
+        "sep3",
+        "alert"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "Reviewed 2, skipped 1 (bots: 1)",
+        "variant": "lead"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr674-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr674-link",
+        "pr674-row"
+      ]
+    },
+    "pr674-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#674",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/674"
+      }
+    },
+    "pr674-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "pr674-approve",
+        "pr674-score",
+        "pr674-critical",
+        "pr674-issue"
+      ]
+    },
+    "pr674-approve": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      }
+    },
+    "pr674-score": {
+      "type": "Badge",
+      "props": {
+        "text": "5/5",
+        "variant": "secondary"
+      }
+    },
+    "pr674-critical": {
+      "type": "Stat",
+      "props": {
+        "label": "CRITICAL",
+        "value": "0"
+      }
+    },
+    "pr674-issue": {
+      "type": "Stat",
+      "props": {
+        "label": "ISSUE",
+        "value": "0"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "pr675-container": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "pr675-link",
+        "pr675-row"
+      ]
+    },
+    "pr675-link": {
+      "type": "StoryLink",
+      "props": {
+        "title": "swarm-ai-research/swarm#675",
+        "href": "https://github.com/swarm-ai-research/swarm/pull/675"
+      }
+    },
+    "pr675-row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "pr675-approve",
+        "pr675-score",
+        "pr675-critical",
+        "pr675-issue"
+      ]
+    },
+    "pr675-approve": {
+      "type": "Badge",
+      "props": {
+        "text": "APPROVE",
+        "variant": "default"
+      }
+    },
+    "pr675-score": {
+      "type": "Badge",
+      "props": {
+        "text": "5/5",
+        "variant": "secondary"
+      }
+    },
+    "pr675-critical": {
+      "type": "Stat",
+      "props": {
+        "label": "CRITICAL",
+        "value": "0"
+      }
+    },
+    "pr675-issue": {
+      "type": "Stat",
+      "props": {
+        "label": "ISSUE",
+        "value": "0"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Write-blocked",
+        "message": "Both post-attempts 403 write-blocked (Day-80 saga, n=41 full-skip-post cycles)",
+        "type": "warning"
+      }
+    }
+  }
+}
