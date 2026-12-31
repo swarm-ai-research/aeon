@@ -1,16 +1,20 @@
+Done. Terminal state: `PR_TRIAGE_OK` with per-PR write-blocked notes.
+
 ## Summary
 
-Ran `pr-triage` skill in **repo mode** against `swarm-ai-research/swarm` (var override).
+Ran `pr-triage` in **repo mode** on `swarm-ai-research/swarm` (var override).
 
-**Outcome:** `PR_TRIAGE_OK no-candidates`
+**Triaged 2 PRs, both ACCEPTED** (clean rubric: scope / format / originality / size all pass; neither touches `.github/workflows/`, root `aeon`, or `scripts/prefetch-*`/`postprocess-*`):
 
-- Fetched open PRs created in the last 14 days (`created:>=2026-12-09`) → **1 PR**: #671 "chore(deps-dev): bump langgraph from 1.2.24 to 1.2.25".
-- #671 authored by `dependabot[bot]` → trusted-set bot → skipped per §3 (routes to `auto-merge` / `pr-review`, not triage).
-- No external PRs in scope; zero comments posted, zero labels applied, no notification sent (significance gate not tripped).
-- Memory per MEMORY.md notes "swarm PR queue 1 open (only #670; prior cohort #517/#518/#664 all closed/merged within 7d of 11-28)" — #670 falls outside the 14-day candidate window (last `pr-review` touched it 12-09 with `79bcd00e`), so the queue is intentionally out of triage scope today.
-- Standing write-block ([[aeon-app-no-write-on-swarm-repo]]) not exercised this run — no verdicts to post.
+- **swarm#674** — rsavitt — *Fix inverted `quality_gap` direction in adaptive governance* — +83/-26, size 109, across `CHANGELOG.md` + `swarm/governance/{adaptive,adaptive_controller}.py` + `tests/test_adaptive_governance.py`
+- **swarm#675** — rsavitt — *Forward every governance setting from scenario YAML* — +62/-226, size 288, across `CHANGELOG.md` + `swarm/scenarios/loader.py` + `tests/test_scenarios.py`
+
+**Write status:** `PR_TRIAGE_NO_PERMISSION swarm-ai-research/swarm` — aeon-app still has no write on swarm per the Day-75+ saga. `gh pr comment` returned `GraphQL: Resource not accessible by integration (addComment)` on both PRs; `gh label create` returned HTTP 403, so `triage:accepted` could not be created and labels were skipped. Verdicts are recorded in state only.
+
+**No notify** — ACCEPTED outcomes for a repeat external contributor (rsavitt has 20 prior triage records in this repo); no first-PR welcome, no OUT-OF-SCOPE closure.
 
 **Files modified:**
-- `memory/logs/2026-12-23.md` — new log entry recording the empty-candidate run.
+- `memory/triaged-prs.json` — appended #674 (`6d5870f`) and #675 (`25502bb`) ACCEPTED records
+- `memory/logs/2026-12-31.md` — created; contains the pr-triage log entry
 
-**Follow-up:** None from this run. The 403-on-write constraint on the swarm repo remains open (action-queue item for `pr-review` SKILL.md patch); unchanged.
+**Follow-up:** write-block unchanged — pending install of aeon app on swarm with `pull_requests: write` + `issues: write`, or documenting swarm as report-only (unchanged action from prior logs).

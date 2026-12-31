@@ -22,6 +22,8 @@
     {"n": 647, "sha": "b13ccc9", "at": "2026-10-31", "verdict": "ACCEPTED", "note": "no-permission (write blocked); rsavitt docs/research only (how-i-work-with-agents-lessons + index), +177/-0 size 177"},
     {"n": 648, "sha": "3f6a577", "at": "2026-10-31", "verdict": "DEFER", "note": "no-permission (write blocked); rsavitt null-model audit of collusion evidence, +720/-7 across docs/research/ + experiments/ + swarm/metrics/graph_structural.py + tests/, size 727 no large-ok, no protected paths"},
     {"n": 649, "sha": "ecc31b8", "at": "2026-10-31", "verdict": "ACCEPTED", "note": "no-permission (write blocked); rsavitt docs/research avalon-m1 cross-link/grid fix only, +11/-8 size 19"},
-    {"n": 650, "sha": "31dbe49", "at": "2026-10-31", "verdict": "DEFER", "note": "no-permission (write blocked); rsavitt pace-layers reopen variant +docs +scripts/layer_lag.py +501 +tests +.claude/commands, +978/-0 size 978 no large-ok, no protected paths"}
+    {"n": 650, "sha": "31dbe49", "at": "2026-10-31", "verdict": "DEFER", "note": "no-permission (write blocked); rsavitt pace-layers reopen variant +docs +scripts/layer_lag.py +501 +tests +.claude/commands, +978/-0 size 978 no large-ok, no protected paths"},
+    {"n": 674, "sha": "6d5870f", "at": "2026-12-31", "verdict": "ACCEPTED", "note": "no-permission (write blocked, addComment 403 + labels 403); rsavitt fix inverted quality_gap direction, +83/-26 size 109 across CHANGELOG.md + swarm/governance/{adaptive,adaptive_controller}.py + tests/test_adaptive_governance.py, no protected paths"},
+    {"n": 675, "sha": "25502bb", "at": "2026-12-31", "verdict": "ACCEPTED", "note": "no-permission (write blocked, addComment 403 + labels 403); rsavitt forward every governance setting from scenario YAML, +62/-226 size 288 across CHANGELOG.md + swarm/scenarios/loader.py + tests/test_scenarios.py, no protected paths"}
   ]
 }
