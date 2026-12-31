@@ -1,8 +1,9 @@
+Skill executed. Config missing → short-circuited with `GITHUB_MONITOR_EMPTY_CONFIG`; no notification sent.
+
 ## Summary
 
-Executed `skills/github-monitor/SKILL.md`. The watched-repos config (`memory/watched-repos.md`) is absent, so per the skill's step 0 I logged `GITHUB_MONITOR_EMPTY_CONFIG` to `memory/logs/2026-12-24.md` under a `### github-monitor` heading and stopped — no `gh` calls made, no notification sent.
-
-Files modified:
-- `memory/logs/2026-12-24.md` (created)
-
-Follow-up: if monitoring is desired, create `memory/watched-repos.md` listing `owner/repo` entries, one per line.
+- **Skill:** `github-monitor`
+- **Result:** `GITHUB_MONITOR_EMPTY_CONFIG` — `memory/watched-repos.md` and the variant `memory/topics/watched-repos.md` both absent, triggering SKILL step 1 short-circuit.
+- **Files modified:** `memory/logs/2026-12-31.md` (created, with `### github-monitor` log entry per SKILL step 5).
+- **Notifications sent:** none (suppressed per SKILL "every tier empty → do not send").
+- **Follow-up:** Populate `memory/watched-repos.md` or disable the 6 dependent skills per MEMORY action-queue line 59 — the watched-repos-missing streak was 145 on 12-24 (code-health witness); today's github-monitor dispatch is the first github-monitor witness advancing the streak since.
