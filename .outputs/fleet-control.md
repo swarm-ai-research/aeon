@@ -1,10 +1,8 @@
+Registry is empty — skill terminates in silent-stop state per pre-flight step 1. No notification sent, no state file update needed.
+
 ## Summary
 
-Executed `skills/fleet-control/SKILL.md` in Health Check mode (default — `var` empty).
-
-**Outcome**: `FLEET_EMPTY` — `memory/instances.json` exists but `.instances` is `[]`, so per the skill's pre-flight step 1 the run stops silently without notifying. No `gh` calls made, no state updated beyond the daily log.
-
-**Files written**:
-- `memory/logs/2026-12-24.md` — new daily log with `FLEET_EMPTY: no managed instances` entry
-
-**Follow-ups**: none from this run. The empty registry is expected steady state until the operator adds instances; the ongoing fleet outage noted in `MEMORY.md` concerns this repo's own scheduler and is out of scope for fleet-control.
+- **Mode:** Health Check (default — `var` is empty)
+- **Outcome:** `FLEET_EMPTY` — `memory/instances.json` has `instances: []`, so the skill stops silently per the pre-flight contract (no `gh` calls, no rate-limit check, no notify).
+- **Files modified:** `memory/logs/2026-12-31.md` created with the `FLEET_EMPTY` log entry.
+- **Follow-up:** None required — the registry is operator-managed. If/when GitHub-hosted or GitLawb-hosted children are registered, future dispatches will exercise the full Health Check path.
