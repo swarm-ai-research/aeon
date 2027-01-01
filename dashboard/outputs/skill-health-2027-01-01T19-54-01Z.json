@@ -1,0 +1,252 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "Skill Health — 2027-01-01"
+      },
+      "children": [
+        "alert_status",
+        "stack_content"
+      ]
+    },
+    "alert_status": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "DEGRADED (38)",
+        "message": "Systemic issues: ISS-001 denominator Day-179, ISS-053 fleet-outage Day-19 partial-recovery"
+      }
+    },
+    "stack_content": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading_degraded",
+        "list_degraded",
+        "text_more",
+        "sep1",
+        "section_nodata",
+        "sep2",
+        "stats_section",
+        "sep3",
+        "context_section"
+      ]
+    },
+    "heading_degraded": {
+      "type": "Heading",
+      "props": {
+        "text": "🟡 DEGRADED (38) — Top 5 Stalest",
+        "level": "h2"
+      }
+    },
+    "list_degraded": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "skill_repair",
+        "compute_macro",
+        "milestone",
+        "janitor",
+        "skillpacks"
+      ]
+    },
+    "skill_repair": {
+      "type": "Text",
+      "props": {
+        "text": "skill-repair — 195.6d down — INVESTIGATE (ISS-001 denominator)",
+        "variant": "body"
+      }
+    },
+    "compute_macro": {
+      "type": "Text",
+      "props": {
+        "text": "compute-macro-correlate — 96.5d — INVESTIGATE (Sun-06:30Z dead)",
+        "variant": "body"
+      }
+    },
+    "milestone": {
+      "type": "Text",
+      "props": {
+        "text": "milestone-tracker — 67.3d — INVESTIGATE",
+        "variant": "body"
+      }
+    },
+    "janitor": {
+      "type": "Text",
+      "props": {
+        "text": "janitor — 47.6d — INVESTIGATE (Sun-05:30Z pocket)",
+        "variant": "body"
+      }
+    },
+    "skillpacks": {
+      "type": "Text",
+      "props": {
+        "text": "skillpacks — 47.6d — INVESTIGATE (Sun-06Z pocket)",
+        "variant": "body"
+      }
+    },
+    "text_more": {
+      "type": "Text",
+      "props": {
+        "text": "+33 more — see memory/issues/INDEX.md",
+        "variant": "caption"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section_nodata": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "heading_nodata",
+        "list_nodata",
+        "badge_dispatch"
+      ]
+    },
+    "heading_nodata": {
+      "type": "Heading",
+      "props": {
+        "text": "⚪ NO DATA (2)",
+        "level": "h2"
+      }
+    },
+    "list_nodata": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "nodata_ai",
+        "nodata_run"
+      ]
+    },
+    "nodata_ai": {
+      "type": "Text",
+      "props": {
+        "text": "ai-framework-watch",
+        "variant": "body"
+      }
+    },
+    "nodata_run": {
+      "type": "Text",
+      "props": {
+        "text": "run-frequency-guard",
+        "variant": "body"
+      }
+    },
+    "badge_dispatch": {
+      "type": "Badge",
+      "props": {
+        "text": "DISPATCH-SKILL",
+        "variant": "secondary"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stats_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stats_grid",
+        "new_issue_badge"
+      ]
+    },
+    "stats_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat_healthy",
+        "stat_open_issues",
+        "stat_resolved"
+      ]
+    },
+    "stat_healthy": {
+      "type": "Stat",
+      "props": {
+        "label": "HEALTHY",
+        "value": "4"
+      }
+    },
+    "stat_open_issues": {
+      "type": "Stat",
+      "props": {
+        "label": "Open Issues",
+        "value": "51",
+        "delta": "+1",
+        "trend": "up"
+      }
+    },
+    "stat_resolved": {
+      "type": "Stat",
+      "props": {
+        "label": "Resolved This Run",
+        "value": "0"
+      }
+    },
+    "new_issue_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "ISS-056 filed 12-30 by batch-health",
+        "variant": "outline"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "context_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text_steady",
+        "text_elapsed"
+      ]
+    },
+    "text_steady": {
+      "type": "Text",
+      "props": {
+        "text": "Steady-state Day-173",
+        "variant": "caption"
+      }
+    },
+    "text_elapsed": {
+      "type": "Text",
+      "props": {
+        "text": "Elapsed since prev notify: 119.92h (2nd-longest on record; own 18Z slot silent 4 days under ISS-053)",
+        "variant": "caption"
+      }
+    }
+  }
+}

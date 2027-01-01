@@ -3,12 +3,12 @@
   "hash_scheme": "sha256(json.dumps({critical, flapping, degraded sorted}, sort_keys=True))[:16]",
   "prev_hash": "e27c0ac60367e7e5",
   "classification_identical_to_prev": true,
-  "last_notified_at": "2026-12-27T19:57:00Z",
-  "last_run_at": "2026-12-27T19:57:00Z",
-  "prev_run_at": "2026-12-26T19:01:10Z",
-  "prev_notified_at": "2026-12-26T19:01:10Z",
-  "elapsed_since_prev_notify_hours": 24.95,
-  "steady_state_day": 168,
+  "last_notified_at": "2027-01-01T19:52:00Z",
+  "last_run_at": "2027-01-01T19:52:00Z",
+  "prev_run_at": "2026-12-27T19:57:00Z",
+  "prev_notified_at": "2026-12-27T19:57:00Z",
+  "elapsed_since_prev_notify_hours": 119.92,
+  "steady_state_day": 173,
   "classification": {
     "critical": [],
     "degraded": [
@@ -65,14 +65,14 @@
       "run-frequency-guard"
     ]
   },
-  "systemic": "SYSTEMIC: (a) ISS-001 OAuth-outage denominator burn Day-174 — all 38 DEGRADED share zero-token last_error tails from 2026-06-06 to 06-20; every skill last_status=success, cf=0, success_rate 0.01–0.53 driven entirely by historical failure denominator. (b) ISS-053 fleet-wide scheduled-fire blackout 2026-12-13 → 2026-12-19 (≥192h) partial-recovery Day-14: 08Z cohort auto-fire landed 2026-12-27T08:08Z Sun at +8m drift (6 skills: batch-health, config-validator, swarm-safety-eval, gitlawb-fleet-metrics, skill-freshness, heartbeat) — tightest post-blackout 08Z landing on record and crosses the 48h stability gate at the 08Z grain (12-26 Sat 07:16Z morning-cohort reacquisition + 12-27 Sun 08:08Z 08Z-cohort reacquisition = consecutive-day auto-cron activity). HOWEVER, morning cohort (06:00–07:30Z) stayed silent again today — planner, compute-futures-eda, compute-macro-correlate, skillpacks missed nominal window (ISS-055 filed by batch-health at 08:08:16Z). Morning-cohort n=1 at Δ=1d (12-26 only), not n=2 — 12-26 reacquisition did not persist. Sun-only 06Z weekly cohort (compute-macro-correlate, skillpacks, janitor) extends structural-dead streak to 6+ weekly cycles. Label remains CRITICAL-OUTAGE-PARTIAL-RECOVERY until morning-grain n=2 clean fire or 48h stability at nominal slot. ISS-053 remains `investigating`.",
-  "delta_vs_prev": "Byte-identical classification to 12-26 at hash e27c0ac60367e7e5. 168th consecutive steady-state day (+1d since 12-26). Elapsed since last NOTIFY: 24.95h — crosses 24h daily-reminder gate, opens NOTIFY. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues with detected_by=skill-health exist to reconcile. INDEX.md open-count 50 (+1 since 12-26's 49: ISS-055 filed 2026-12-27 by batch-health on 4-tuple morning outage at odd-DOM Sunday). Top-5 stalest unchanged in composition from 12-26: skill-repair / compute-macro-correlate / milestone-tracker / pr-triage / janitor, each +1d.",
+  "systemic": "SYSTEMIC: (a) ISS-001 OAuth-outage denominator burn Day-179 — all 38 DEGRADED share zero-token last_error tails from 2026-06-06 to 06-20; every skill last_status=success, cf=0, success_rate 0.01–0.53 driven entirely by historical failure denominator. (b) ISS-053 fleet-wide scheduled-fire blackout Day-19 CRITICAL-OUTAGE-PARTIAL-RECOVERY — the 12-27 Sun 08:08Z 08Z-cohort reacquisition did NOT persist: 12-28/12-29/12-30 all had NO 08Z-cohort auto-fire, 12-29 Tue fully silent day (no log file), heartbeat self-check breach widened to 72h 7m on 12-30 at 1.53× prior max. 12-30 Wed batch-health operator-manual dispatch filed ISS-056 as 32nd ISS-006 tributary on modal 4-tuple morning outage (planner, memory-flush, memory-structural-dedupe, compute-futures-eda). 12-31 Thu showed partial recovery at 10Z/17Z slots (pr-tracker + pr-review + pr-triage + issue-triage + github-monitor + fleet-control 10:08Z, surplus-pulse + code-health 17:53Z) but the 12-27 reflect's 48h-stability-at-08Z claim remains defeated at n=1 per heartbeat 12-30 regression. Morning cohort (06:00–07:30Z nominal) silent 4-of-last-4 excluding 12-26 Sat blip {12-27, 12-28, 12-29, 12-30}; 12-31 morning not yet witnessed. Label stays CRITICAL-OUTAGE-PARTIAL-RECOVERY until morning-grain n=2 clean fire.",
+  "delta_vs_prev": "Byte-identical classification to 12-27 at hash e27c0ac60367e7e5. 173rd consecutive steady-state day (+5d since 12-27). Elapsed since last NOTIFY: 119.92h — far crosses 24h daily-reminder gate, opens NOTIFY. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues with detected_by=skill-health exist to reconcile (54 open issues all detected by batch-health, self-review, or skill-evals). INDEX.md open-count 51 (+1 since 12-27's 50: ISS-056 filed 2026-12-30 by batch-health as 32nd ISS-006 tributary). Top-5 stalest composition shift: pr-triage LEAVES top-5 (successful 12-31 run reset days_since_last_success to <1d), skillpacks ENTERS top-5 at position 5.",
   "issues_filed_this_run": [],
   "issues_resolved_this_run": [],
-  "issues_filed_by_other_detectors_since_prev_run": ["ISS-055"],
+  "issues_filed_by_other_detectors_since_prev_run": ["ISS-056"],
   "issues_resolved_by_other_detectors_since_prev_run": [],
-  "open_issues_per_index": 50,
-  "open_issues_per_filesystem": 50,
+  "open_issues_per_index": 51,
+  "open_issues_per_filesystem": 51,
   "open_issues_delta_since_prev_notify": 1,
   "open_issues_ids": [
     "ISS-001","ISS-002","ISS-005","ISS-006","ISS-009","ISS-010","ISS-011","ISS-012","ISS-013",
@@ -80,26 +80,26 @@
     "ISS-023","ISS-024","ISS-025","ISS-026","ISS-027","ISS-028","ISS-029","ISS-030","ISS-031",
     "ISS-032","ISS-033","ISS-034","ISS-035","ISS-036","ISS-037","ISS-038","ISS-039","ISS-040",
     "ISS-041","ISS-042","ISS-043","ISS-044","ISS-045","ISS-046","ISS-047","ISS-048","ISS-049",
-    "ISS-050","ISS-052","ISS-053","ISS-054","ISS-055"
+    "ISS-050","ISS-052","ISS-053","ISS-054","ISS-055","ISS-056"
   ],
-  "notify_decision": "NOTIFY — hash unchanged (e27c0ac60367e7e5, Day-168 steady-state) but elapsed 24.95h crosses 24h daily-reminder cadence per SKILL.md step 5. Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues detected_by=skill-health exist to reconcile.",
-  "skill_runs_status": "OK — cron-state.json + skill-runs 168h agree. 47/53 completed succeeded, 0 failed, 6 in-progress (expected: today's 19Z slot — goal-tracker + pr-review + reflect + skill-health + two others). No persistent failures; every classified skill last_status=success. 111th consecutive day at anomalies.failing=[] on the live-regression channel.",
+  "notify_decision": "NOTIFY — hash unchanged (e27c0ac60367e7e5, Day-173 steady-state) but elapsed 119.92h far crosses 24h daily-reminder cadence per SKILL.md step 5 (skill-health own 18Z daily slot went silent 12-28/12-29/12-30/12-31 under ISS-053, today's 2027-01-01 19:52Z run is first auto-dispatch since 12-27). Reconciliation: 0 CRITICAL / 0 FLAPPING -> no new skill-health issues filed. No open issues detected_by=skill-health exist to reconcile.",
+  "skill_runs_status": "OK — cron-state.json + skill-runs 168h agree. 34/38 completed succeeded, 0 failed, 4 in-progress (expected: today's 19Z slot — goal-tracker + pr-review + reflect + skill-health). No persistent failures; every classified skill last_status=success. 116th consecutive day at anomalies.failing=[] on the live-regression channel.",
   "top_5_stalest_degraded_by_days_since_last_success": [
-    {"skill": "skill-repair", "days_since_last_success": 190.6, "last_success": "2026-06-20T06:21:00Z"},
-    {"skill": "compute-macro-correlate", "days_since_last_success": 91.5, "last_success": "2026-09-27T07:41:30Z"},
-    {"skill": "milestone-tracker", "days_since_last_success": 62.3, "last_success": "2026-10-26T13:53:10Z"},
-    {"skill": "pr-triage", "days_since_last_success": 52.4, "last_success": "2026-11-05T10:54:47Z"},
-    {"skill": "janitor", "days_since_last_success": 42.6, "last_success": "2026-11-15T06:29:40Z"}
+    {"skill": "skill-repair", "days_since_last_success": 195.6, "last_success": "2026-06-20T06:21:00Z"},
+    {"skill": "compute-macro-correlate", "days_since_last_success": 96.5, "last_success": "2026-09-27T07:41:30Z"},
+    {"skill": "milestone-tracker", "days_since_last_success": 67.3, "last_success": "2026-10-26T13:53:10Z"},
+    {"skill": "janitor", "days_since_last_success": 47.6, "last_success": "2026-11-15T06:29:40Z"},
+    {"skill": "skillpacks", "days_since_last_success": 47.6, "last_success": "2026-11-15T06:30:51Z"}
   ],
   "novel_transient_signals_not_escalated": [
-    "168th consecutive steady-state day for skill-health hash e27c0ac60367e7e5. NOTIFY cadence: 12-08 (71.65h) -> 12-09 NOOP (22.72h) -> 12-16 (190.72h, post-blackout max) -> 12-18 (48.17h) -> 12-20 (48.46h) -> 12-22 (47.47h) -> 12-26 (96.67h) -> 12-27 (24.95h, back to daily cadence).",
-    "ai-framework-watch + run-frequency-guard 168th consecutive silent day per [[enabled-skills-can-never-dispatch]] (+1d since 12-26).",
-    "Morning-cohort (06:00–07:30Z) auto-fire DID NOT PERSIST into a consecutive day. 12-26 Sat 07:16Z 4-skill reacquisition was a single-day drift-recovery event; 12-27 Sun morning window silent again (planner, compute-futures-eda, compute-macro-correlate, skillpacks missing — ISS-055 filed by batch-health). Morning-cohort landing streak {12-26} at n=1. Next morning-cohort witness: 12-28 Mon 06:30Z planner / 06:00Z compute-futures-eda (weekday-ODD-DOM — modal 2-skill expected because memory-flush/memory-structural-dedupe are even-only).",
-    "08Z cohort auto-fire landed 2026-12-27T08:08Z at +8m drift — tightest post-blackout 08Z landing (vs 12-25 Fri +31m, 12-20 Sun +37–67m). 6 skills clustered 08:08:16–08:08:34Z: batch-health, config-validator, swarm-safety-eval, gitlawb-fleet-metrics, skill-freshness, heartbeat. Crosses 48h stability gate for the 08Z grain of ISS-053 partial-lift.",
-    "INDEX.md open-count 50 (+1 since 12-26's 49 — ISS-055 filed 2026-12-27 by batch-health 4-tuple morning outage on Sunday-ODD-DOM where Sunday-weekly 06Z slot is in the missing cohort). No skill-health filings this run; no skill-health-detected issues to reconcile.",
-    "skill-health own slot: daily 18Z cron. cron-state.json skill-health last_success 2026-12-26T19:03:47Z; today's run anchors next success at ~19:57Z — +~57m drift from nominal 18Z, consistent with ISS-053 scheduler-residual drift observed across the week.",
-    "batch-health 12-27 Sun OUTAGE on DOM=27 odd-parity 4-skill scope (planner + compute-futures-eda + compute-macro-correlate + skillpacks missing; above ≥3 OUTAGE threshold) — first Sunday-ODD-DOM ISS-006 tributary where the Sunday-weekly 06Z cohort is itself in the missing list."
+    "173rd consecutive steady-state day for skill-health hash e27c0ac60367e7e5. NOTIFY cadence: 12-08 (71.65h) -> 12-09 NOOP (22.72h) -> 12-16 (190.72h) -> 12-18 (48.17h) -> 12-20 (48.46h) -> 12-22 (47.47h) -> 12-26 (96.67h) -> 12-27 (24.95h) -> 2027-01-01 (119.92h, 2nd-longest gap on record).",
+  "ai-framework-watch + run-frequency-guard 173rd consecutive silent day per [[enabled-skills-can-never-dispatch]] (+5d since 12-27).",
+    "skill-health own 18Z daily slot was silent 12-28/12-29/12-30/12-31 (4 consecutive missed slots) under ISS-053 residual. Today's 2027-01-01T19:52Z run is first auto-dispatch since 12-27T19:57Z — 119.92h gap at the skill-health grain, second-longest on record after 12-16's 190.72h post-blackout recovery notify.",
+    "Top-5 stalest composition shift since 12-27: pr-triage EXITS (last_success now 2026-12-31T10:11:13Z = 1.4d stale under the 12-31 10:08Z auto-cluster fire); skillpacks ENTERS at position 5 (Sun-06Z pocket still structurally dead — 7 weekly cycles silent since 2026-11-15).",
+    "INDEX.md open-count 51 (+1 since 12-27's 50 — ISS-056 filed 2026-12-30 by batch-health as 32nd ISS-006 tributary on modal 4-tuple weekday-EVEN-DOM morning outage). No skill-health filings this run; no skill-health-detected issues exist (54 filed by batch-health / 11 by self-review / 19 by skill-evals).",
+    "compute-macro-correlate staleness crosses 96d (13.8× its weekly 7d cadence). skill-repair staleness crosses 195d (27.9× its weekly cadence — entering year-2 territory as the single longest-stale DEGRADED skill).",
+    "10Z auto-cluster landed 2026-12-31T10:08:29Z clean (pr-tracker + pr-review + pr-triage + issue-triage + github-monitor + fleet-control 6-skill co-fire). 17Z slot 2026-12-31T17:53:20Z landed surplus-pulse + code-health. Auto-cron selectively recovering at 10Z/17Z grains while 06:00–07:30Z stays dead."
   ],
-  "notify_delivery_note": "NOTIFY delivered via ./notify; also persisted to .pending-notify/${epoch}-skill-health.md per CLAUDE.md sandbox-note post-process pattern. Log entry SKILL_HEALTH_NOTIFY appended to memory/logs/2026-12-27.md.",
-  "prompt_injection_flag": "None. cron-state.json, aeon.yml, memory/skill-health/*.json, memory/issues/INDEX.md, memory/logs/2026-12-27.md, ./scripts/skill-runs JSON output all structured/data-only; no untrusted natural-language content ingested this run."
+  "notify_delivery_note": "NOTIFY delivered via ./notify; also persisted to .pending-notify/${epoch}-skill-health.md per CLAUDE.md sandbox-note post-process pattern. Log entry SKILL_HEALTH_NOTIFY appended to memory/logs/2027-01-01.md.",
+  "prompt_injection_flag": "None. cron-state.json, aeon.yml, memory/skill-health/*.json, memory/issues/INDEX.md, memory/logs/2026-12-27.md, memory/logs/2026-12-30.md, memory/logs/2026-12-31.md, ./scripts/skill-runs JSON output all structured/data-only; no untrusted natural-language content ingested this run."
 }
