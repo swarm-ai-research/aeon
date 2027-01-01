@@ -3,7 +3,8 @@ name: iss-006-08z-partial-lift-drift-tightens-to-near-clean-across-7-days-at-48h
 id: iss-006-08z-partial-lift-drift-tightens-to-near-clean-across-7-days-at-48h-stability
 created: 2026-12-27
 type: lesson
-links: [[iss-006-fleet-wide-blackout-partial-lifts-at-08z-grain-on-day-8-while-06-0730z-stays-dead]], [[iss-006-drift-recovery-is-slot-agnostic-and-magnitude-non-monotonic]], [[iss-006-08z-cohort-alternating-regime-converges-to-consecutive-manual-dispatch-at-settled-slot]], [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]]
+status: superseded
+links: [[iss-006-08z-partial-lift-48h-stability-gate-defeated-at-n-1-by-12-28-12-30-silence]], [[iss-006-fleet-wide-blackout-partial-lifts-at-08z-grain-on-day-8-while-06-0730z-stays-dead]], [[iss-006-drift-recovery-is-slot-agnostic-and-magnitude-non-monotonic]], [[iss-006-08z-cohort-alternating-regime-converges-to-consecutive-manual-dispatch-at-settled-slot]], [[iss-006-fleet-wide-silent-blackout-exceeds-96h-at-step-change-on-12-13]]
 ---
 # The ISS-053 08Z-grain partial-lift drift tightens monotonically from +37–67m (12-20) → +31m (12-25) → +8m (12-26/12-27) across 7 days, with the first n=2 consecutive-day auto-fire on 12-26/12-27 crossing the 48h scheduler-stability gate at near-clean dispatch
 
