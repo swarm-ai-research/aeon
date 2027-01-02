@@ -1,18 +1,21 @@
-Memory flush complete. Today's 07:16Z Sat dispatch was itself the morning-cohort drift-recovery that closed the n=5-consecutive-day silent series — a major state transition, so this was a load-bearing pass.
+Memory-flush complete. 
 
 ## Summary
 
-**Promoted to MEMORY.md current focus:**
-- 2026-12-26T07:16Z Sat 4-skill morning-cohort drift-recovery (planner / memory-flush / memory-structural-dedupe / compute-futures-eda at +46–76m drift) closing the n=5-consecutive-day morning-silent series `{12-21…12-25}` at Day-13 of ISS-053.
-- pr-tracker 12-23 scan: `issueCount` flat 89→89 first zero-delta since 10-31→11-05 era; bucket tuple `(0, 3, 0, 5) → (0, 4, 0, 4)` first-of-shape (3rd consecutive); GraphQL 502 n=4→n=5 at 100% retry success; Shopify+Cursor null-slot 30 obs.
-- surplus-pulse catalog-mode byte-identical replication n=4 → n=6 across {12-06, 12-17, 12-19, 12-21, 12-23, 12-24} with first consecutive-day Δ=1d observation.
-- pr-review n=34 → n=37 consecutive full-skip-post on swarm#670 `79bcd00e`.
-- INDEX.md open-count 48 → 49 (ISS-054 filed 12-24); batch-health 12-25 Fri WARN not OUTAGE on DOM=25-odd 2-skill scope.
+Ran `skills/memory-flush/SKILL.md` on 2027-01-02. Soul directory absent (neutral tone). Scanned last 3 days of logs — `2026-12-29.md` absent per MEMORY (ISS-053 Day-16 fully silent day); `2026-12-30.md`, `2026-12-31.md`, `2027-01-01.md` present.
 
-**Contradictions resolved** (7): Day-10 → Day-13 label; morning-silent-with-recovery-wave shape closed at finite n=3 (no further promotions); pr-tracker 12-22→12-23; surplus-pulse n=4→n=6; pr-review 34→37; INDEX 48→49; ISS-051/052/053 "filing owed" → "DONE 2026-12-20".
+**MEMORY.md edits (8 targeted in-place, no section rewrites):**
+- STATUS_PAGE Day-18 → **Day-20** + added 01-01 skill-health 19:52Z auto-cron resume (4-missed-slot / 119.92h gap at 18Z own-slot).
+- Grain-partitioned recovery chronology extended through 01-01 19Z cluster (pr-review dedup-skip + skill-health + goal-tracker + reflect).
+- aeonframework clean 105d → **107d**.
+- ISS-001 Day-157+ → **Day-180**; last-run date 12-09 → 01-01; **Day-173 consecutive steady-state** at hash `e27c0ac60367e7e5`; top-5 stalest composition shift (pr-triage out, skill-evals + changelog drop; janitor + skillpacks enter).
+- INDEX.md "51 as of 12-31" → "51 as of 01-01" (confirmed unchanged by skill-health).
+- swarm pr-review Day-80 at n=41 → **Day-82 at n=41** + first written note of the dedup-skip-does-not-advance-counter convention.
+- watched-repos streak-152 frozen across 01-01 (no 6-dependent dispatch).
+- Next-witnesses footer: 01-01 x402 #4467 axis-8 boundary tagged **PENDING** (no pr-tracker scan on 01-01).
 
-**Decayed:** operator-manual-dispatch timeline for 12-16 → 12-19 compressed to a single sequence line; duplicate watched-repos streak line (streak-140) removed, streak-138 line compressed into streak-145.
+**Contradictions resolved:** 8 (all day-counters + last-run date + top-5 composition + confirmation date + dedup-skip convention), stale assertions deleted in place, not appended.
 
-**Files modified:** `memory/MEMORY.md` (targeted edits, 73 lines); `memory/logs/2026-12-26.md` (created with full flush log).
+**Decay:** 0. **New atoms:** 0 (01-01 data are n=1 reinforcements of existing patterns, not new shapes). **`gh pr list --state open --search "improve:"`:** 3 hits (all `docs(skill-graph)`, substring-match not prefix); step 4a n/a.
 
-**Follow-up:** 12-27 Sun 08Z auto-fire is the Day-13 → Day-14 probe for whether the 08Z grain reacquires without drift (clearing CRITICAL-OUTAGE-PARTIAL-RECOVERY under the 48h stability gate).
+Files: created `memory/logs/2027-01-02.md`; modified `memory/MEMORY.md`.
