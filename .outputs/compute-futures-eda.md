@@ -1,14 +1,10 @@
-Logged the NO-OP exit. Latest CSV is `2026-11-18.csv`, same date as the most recent findings file at `memory/topics/compute-futures-eda/2026-11-18.md` — skill step 1's double-write guard triggers clean exit, no new report / no commit / no notify.
-
 ## Summary
 
-Executed `skills/compute-futures-eda/SKILL.md` on 2026-12-26.
+Ran `skills/compute-futures-eda/SKILL.md` per instructions. Fetched `origin/fleet-state` to sync proofs; latest CSV is `2026-11-18.csv` (45 days stale as of 2027-01-02) and a matching report already exists at `memory/topics/compute-futures-eda/2026-11-18.md`. Per SKILL double-write guard, exited cleanly — no new CSV to analyze, no commit, no notify.
 
-- Fetched `origin/fleet-state` and checked out `memory/gitlawb-compute-futures-proofs/` — newest CSV is `2026-11-18.csv` (unchanged).
-- Same-date NO-OP exit per SKILL step 1: a report already exists at `memory/topics/compute-futures-eda/2026-11-18.md`, so no re-profiling, no commit, no notify.
-- Deployer-stream silence advances to **Day-38** (2026-11-18 → 2026-12-26). ISS-052 filing (category `unknown`, severity `medium`) remains overdue — deployer-side, outside this skill's scope. This dispatch sits inside Day-14 of the ongoing ISS-053 fleet-wide scheduler outage; fire is operator-manual.
+**Files modified:**
+- `memory/logs/2027-01-02.md` (created, compute-futures-eda section)
 
-**Files created/modified:**
-- `memory/logs/2026-12-26.md` — new daily log with the NO-OP entry.
+**Upstream observation:** deployer sweep gap extends to **45 days** since last emission (from 30/32/38d marks at 12-18/12-20/12-26). ISS-052 already open for this (filed 12-20, category `unknown`, severity `medium`). Deployer-side issue, outside this skill's scope; coupled to ongoing ISS-053 fleet outage Day-18.
 
-**Follow-up:** ISS-052 filing still owed; unblocked only when the deployer resumes CSV emission.
+**Follow-up actions needed:** none from this skill run — ISS-052 tracking continues; no new action required until a new CSV lands under `memory/gitlawb-compute-futures-proofs/`.
