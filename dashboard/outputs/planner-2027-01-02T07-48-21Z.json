@@ -1,0 +1,371 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "Planner — System Status",
+        "description": "Morning cohort auto-fire event, drift analysis, batch-health bundle, task prioritization"
+      },
+      "children": [
+        "section-event",
+        "sep-1",
+        "section-drift",
+        "sep-2",
+        "section-batch",
+        "sep-3",
+        "section-tasks"
+      ]
+    },
+    "section-event": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-event",
+        "stack-event-details"
+      ]
+    },
+    "heading-event": {
+      "type": "Heading",
+      "props": {
+        "text": "Auto-Fire Event",
+        "level": "h2"
+      }
+    },
+    "stack-event-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-timestamp",
+        "grid-event-stats"
+      ]
+    },
+    "text-timestamp": {
+      "type": "Text",
+      "props": {
+        "text": "07:43Z Saturday morning-cohort",
+        "variant": "lead"
+      }
+    },
+    "grid-event-stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "stat-n",
+        "stat-issue",
+        "badge-dow"
+      ]
+    },
+    "stat-n": {
+      "type": "Stat",
+      "props": {
+        "label": "Sample count",
+        "value": "n=2"
+      }
+    },
+    "stat-issue": {
+      "type": "Stat",
+      "props": {
+        "label": "Evidence",
+        "value": "ISS-053"
+      }
+    },
+    "badge-dow": {
+      "type": "Badge",
+      "props": {
+        "text": "same-DOW",
+        "variant": "outline"
+      }
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-drift": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-drift",
+        "stack-drift-details"
+      ]
+    },
+    "heading-drift": {
+      "type": "Heading",
+      "props": {
+        "text": "Timing Drift Analysis",
+        "level": "h2"
+      }
+    },
+    "stack-drift-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stat-delta",
+        "grid-drift-values",
+        "alert-drift"
+      ]
+    },
+    "stat-delta": {
+      "type": "Stat",
+      "props": {
+        "label": "Time delta from baseline (12-26)",
+        "value": "7d"
+      }
+    },
+    "grid-drift-values": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-drift-prev",
+        "stat-drift-curr"
+      ]
+    },
+    "stat-drift-prev": {
+      "type": "Stat",
+      "props": {
+        "label": "Drift (previous)",
+        "value": "+46m"
+      }
+    },
+    "stat-drift-curr": {
+      "type": "Stat",
+      "props": {
+        "label": "Drift (current)",
+        "value": "+73m",
+        "trend": "up"
+      }
+    },
+    "alert-drift": {
+      "type": "Alert",
+      "props": {
+        "title": "Status",
+        "message": "Drift widening",
+        "type": "warning"
+      }
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-batch": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-batch",
+        "alert-reflect",
+        "stack-batch-details"
+      ]
+    },
+    "heading-batch": {
+      "type": "Heading",
+      "props": {
+        "text": "Batch-Health SKILL.md Bundle",
+        "level": "h2"
+      }
+    },
+    "alert-reflect": {
+      "type": "Alert",
+      "props": {
+        "title": "Action",
+        "message": "Reflect tonight lands the new atomic",
+        "type": "info"
+      }
+    },
+    "stack-batch-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stack-update-1",
+        "stack-update-2",
+        "stat-unblocks"
+      ]
+    },
+    "stack-update-1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-audit",
+        "text-audit"
+      ]
+    },
+    "badge-audit": {
+      "type": "Badge",
+      "props": {
+        "text": "Audit-window",
+        "variant": "secondary"
+      }
+    },
+    "text-audit": {
+      "type": "Text",
+      "props": {
+        "text": "Widening",
+        "variant": "body"
+      }
+    },
+    "stack-update-2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-outage",
+        "text-outage"
+      ]
+    },
+    "badge-outage": {
+      "type": "Badge",
+      "props": {
+        "text": "OUTAGE threshold",
+        "variant": "secondary"
+      }
+    },
+    "text-outage": {
+      "type": "Text",
+      "props": {
+        "text": "Lowering",
+        "variant": "body"
+      }
+    },
+    "stat-unblocks": {
+      "type": "Stat",
+      "props": {
+        "label": "Unblocks",
+        "value": "8 backlog tributaries"
+      }
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "section-tasks": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "heading-tasks",
+        "stack-demotion",
+        "stack-gate"
+      ]
+    },
+    "heading-tasks": {
+      "type": "Heading",
+      "props": {
+        "text": "Task Management",
+        "level": "h2"
+      }
+    },
+    "stack-demotion": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-demotion",
+        "text-reason-cohort",
+        "stat-silent"
+      ]
+    },
+    "text-demotion": {
+      "type": "Text",
+      "props": {
+        "text": "Demote suggest-edges patch to rank-3",
+        "variant": "lead"
+      }
+    },
+    "text-reason-cohort": {
+      "type": "Text",
+      "props": {
+        "text": "Reason: 05:30Z cohort remains silent",
+        "variant": "caption"
+      }
+    },
+    "stat-silent": {
+      "type": "Stat",
+      "props": {
+        "label": "Silent period",
+        "value": "14d"
+      }
+    },
+    "stack-gate": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-gate-title",
+        "grid-gate-details"
+      ]
+    },
+    "text-gate-title": {
+      "type": "Text",
+      "props": {
+        "text": "Holding 01-09 Sat as promotion gate",
+        "variant": "lead"
+      }
+    },
+    "grid-gate-details": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-gate-date",
+        "stat-gate-target"
+      ]
+    },
+    "stat-gate-date": {
+      "type": "Stat",
+      "props": {
+        "label": "Date",
+        "value": "01-09 Saturday"
+      }
+    },
+    "stat-gate-target": {
+      "type": "Stat",
+      "props": {
+        "label": "Target",
+        "value": "n=3 Sat-weekly"
+      }
+    }
+  }
+}
