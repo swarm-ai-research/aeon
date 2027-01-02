@@ -1,26 +1,14 @@
-Clean run — no notification sent per skill spec (step 3).
-
 ## Summary
 
-Ran `memory-structural-dedupe` skill against `memory/MEMORY.md`.
+Ran `memory-structural-dedupe` on `memory/MEMORY.md` for 2027-01-02.
 
-**Result:** CLEAN — no structural drift detected.
+**Result:** Clean — no drift detected.
 
-**What I checked:** The six single-canonical sections per the skill spec:
-- `## Recent Articles`
-- `## Skills Built`
-- `## Lessons Learned`
-- `## Wallet`
-- `## Issue Tracker`
-- `## Recent Newsletters`
+The current `MEMORY.md` is a pointer-only index and contains none of the single-canonical sections this skill watches (`## Recent Articles`, `## Skills Built`, `## Lessons Learned`, `## Wallet`, `## Issue Tracker`, `## Recent Newsletters`). The structure is `## Current focus` / `## Topics` / `## Conventions` / `## Pointers` / `## Action queue`, all of which are intentionally multi-line and excluded from single-canonical checks.
 
-None of these sections exist in the current `MEMORY.md`. The file is a pointer-only index containing only intentionally multi-line sections (Current focus, Topics, Conventions, Pointers, Action queue), none of which are in scope for this skill.
+Per step 3 of the skill: no structural rewrite, no topic-pointer dedup run, no notification sent.
 
 **Files modified:**
-- `memory/logs/2026-12-26.md` (created) — logged `MEMORY_STRUCTURAL_DEDUPE_OK: all sections clean`
-
-**Notification:** Skipped (per skill: no notification when clean).
-
-**Topic-pointer dedupe:** Skipped (per skill: only runs after a structural rewrite).
+- `memory/logs/2027-01-02.md` — created with `MEMORY_STRUCTURAL_DEDUPE_OK` log entry
 
 **Follow-up:** None.
